@@ -28,3 +28,4 @@
 10-app-qibla-later.png mean=0.099 visible same app 20s later
 10-app-quran.png mean=0.107 visible mslm-app quran run directly as muslim
 10-app-quran-later.png mean=0.107 visible same app 20s later
+10-icon-awwab.png mean=0.058 visible kioclient6 exec awwab.desktop
