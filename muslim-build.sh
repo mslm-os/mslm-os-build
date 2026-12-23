@@ -1242,8 +1242,8 @@ for t in hicolor breeze breeze-dark; do
   [ -d "$A/usr/share/icons/$t" ] && gtk-update-icon-cache -f -t -q "$A/usr/share/icons/$t" 2>/dev/null || true
 done
 echo "MSLM MODULE ICONS: $(find $A/usr/share/icons/hicolor -name 'mslm-*.png' 2>/dev/null | wc -l) in hicolor, $(find $A/usr/share/pixmaps -name 'mslm-*.png' 2>/dev/null | wc -l) in pixmaps"
-find "$A/usr/share/icons/hicolor" "$A/usr/share/pixmaps" "$A/usr/share/icons/breeze" "$A/usr/share/icons/breeze-dark" -name 'mslm-*.png' 2>/dev/null | sed "s|^$A||" | sort | head -40
-echo "AWWAB ICON CHECK: $(find $A/usr/share/icons $A/usr/share/pixmaps -name 'mslm-awwab.png' 2>/dev/null | sed "s|^$A||" | tr '\n' ' ')"
+{ find "$A/usr/share/icons" "$A/usr/share/pixmaps" -name 'mslm-*.png' 2>/dev/null || true; } | sed "s|^$A||" | sort | head -40
+echo "AWWAB ICON CHECK: $( { find "$A/usr/share/icons" "$A/usr/share/pixmaps" -name 'mslm-awwab.png' 2>/dev/null || true; } | sed "s|^$A||" | tr '\n' ' ')"
 # .desktop files from manifest.json
 python3 - "$M/modules" "$A/usr/share/applications" <<'PYEOF'
 import json,os,sys
