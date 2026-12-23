@@ -199,4 +199,25 @@ CHK_END
 #                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 3; echo CAL2_prayer; pgrep -a calamare<; echo CAL2_prayer; pgrep -a calamares                                       <; echo CAL2_prayer; pgrep -a calamares | cut -c1-120; echo CAL2_END[?2004l
 CAL2_prayer
 CAL2_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -u muslim -f mslm-app; pkill -u muslim firefox; sleep 4; e<; pkill -u muslim firefox; sleep 4; ec                                       <; pkill -u muslim firefox; sleep 4; echo CLEAN_adhkar[?2004l
+CLEAN_adhkar
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004h(runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY<DG_RUNTIME_DIR=/run/user/1000 DISPLAY=                                       <DG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 WAYLAND_DISPLAY=$(basename $(ls /run< WAYLAND_DISPLAY=$(basename $(ls /run/                                       < WAYLAND_DISPLAY=$(basename $(ls /run/user/1000/wayland-? 2>/dev/null | head <er/1000/wayland-? 2>/dev/null | head -                                       <er/1000/wayland-? 2>/dev/null | head -1)) DBUS_SESSION_BUS_ADDRESS=unix:path=<) DBUS_SESSION_BUS_ADDRESS=unix:path=/                                       <) DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus QT_QPA_PLATFORM=wayla<n/user/1000/bus QT_QPA_PLATFORM=waylan                                       <n/user/1000/bus QT_QPA_PLATFORM=wayland /usr/bin/mslm-app adhkar >/tmp/adhkar</usr/bin/mslm-app adhkar >/tmp/adhkar.                                       </usr/bin/mslm-app adhkar >/tmp/adhkar.out 2>/tmp/adhkar.err &) ; echo LAUNCHE<t 2>/tmp/adhkar.err &) ; echo LAUNCHED                                       <t 2>/tmp/adhkar.err &) ; echo LAUNCHED_adhkar[?2004l
+LAUNCHED_adhkar
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 4; echo CAL_adhkar; pgrep -a calamares<; echo CAL_adhkar; pgrep -a calamares                                        <; echo CAL_adhkar; pgrep -a calamares | cut -c1-120; echo CAL_END[?2004l
+CAL_adhkar
+CAL_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 4; echo CAL_adhkar; pgrep -a calamares<; echo CAL_adhkar; pgrep -a calamares                                        <; echo CAL_adhkar; pgrep -a calamares | cut -c1-120; echo CAL_END[?2004l
+CAL_adhkar
+CAL_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hecho CHK_adhkar; pgrep -a firefox | cut -c1-200; pgrep -af mslm-<irefox | cut -c1-200; pgrep -af mslm-a                                       <irefox | cut -c1-200; pgrep -af mslm-app | cut -c1-200; ss -ltn | grep 17878;< | cut -c1-200; ss -ltn | grep 17878;                                        < | cut -c1-200; ss -ltn | grep 17878; echo OUT; cat /tmp/adhkar.out /tmp/adhk<ho OUT; cat /tmp/adhkar.out /tmp/adhka                                       <ho OUT; cat /tmp/adhkar.out /tmp/adhkar.err | head -15 | cut -c1-220; echo CH<err | head -15 | cut -c1-220; echo CHK                                       <err | head -15 | cut -c1-220; echo CHK_END[?2004l
+CHK_adhkar
+3833 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/adhkar --no-remote --new-window --name mslm-adhkar --class mslm-adhkar http://127.0.0.1:17878/adhkar/index.html
+3825 runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 WAYLAND_DISPLAY=wayland-1 DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus QT_QPA_PLATFORM=wayland /usr/bin/mslm-app adhkar
+3830 python3 /usr/bin/mslm-app adhkar
+LISTEN 0      5          127.0.0.1:17878      0.0.0.0:*
+OUT
+CHK_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 3; echo CAL2_adhkar; pgrep -a calamare<; echo CAL2_adhkar; pgrep -a calamares                                       <; echo CAL2_adhkar; pgrep -a calamares | cut -c1-120; echo CAL2_END[?2004l
+CAL2_adhkar
+CAL2_END
 #                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004h
