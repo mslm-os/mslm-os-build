@@ -1218,6 +1218,9 @@ for d in $M/modules/*/; do
   id=$(basename "$d")
   # a module that ships a ready raster mark (icon.png) is installed as is; anything else is rendered from its SVG
   if [ -f "$d/icon.png" ]; then
+    # 256 as well as 512: every other module lands in 256x256, and a theme that does not list a 512x512
+    # directory would ignore that size and fall back to a generic icon
+    install -Dm644 "$d/icon.png" "$A/usr/share/icons/hicolor/256x256/apps/mslm-$id.png"
     install -Dm644 "$d/icon.png" "$A/usr/share/icons/hicolor/512x512/apps/mslm-$id.png"
   elif [ -f "$d/icon.svg" ]; then
     rsvg-convert -w 256 -h 256 "$d/icon.svg" -o "$A/usr/share/icons/hicolor/256x256/apps/mslm-$id.png" && cp "$A/usr/share/icons/hicolor/256x256/apps/mslm-$id.png" "$d/icon.png"
