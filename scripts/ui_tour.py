@@ -163,11 +163,12 @@ def run(c, wait=3):
 
 def await_marker(start, marker, limit=210):
     """Serial output on a TCG guest can land a minute or more after run() returns, so wait for the marker
-    itself instead of trusting the sleep. Returns everything the console said since `start`."""
+    itself instead of trusting the sleep. The console echoes the command first, so the marker shows up once
+    in the echo and once as real output: wait for the second one. Returns the console text since `start`."""
     end = time.time() + limit
     while time.time() < end:
         t = text()[start:]
-        if marker in t: return t
+        if t.count(marker) >= 2: return t
         time.sleep(3)
     return text()[start:]
 
