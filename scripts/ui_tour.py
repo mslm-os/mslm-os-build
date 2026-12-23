@@ -194,7 +194,7 @@ if shell_ok:
     U = ("runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 "
          "WAYLAND_DISPLAY=$(basename $(ls /run/user/1000/wayland-? 2>/dev/null | head -1)) "
          "DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus QT_QPA_PLATFORM=wayland ")
-    run("echo INV1; ls /run/user/1000/ | tr '\\n' ' '; echo; ls /usr/share/applications | grep -iE 'mslm|muslim|rafiq|calamares|discover|settings|store|dolphin|konsole|firefox' | tr '\\n' ' '; echo; ls /home/muslim/Desktop | tr '\\n' ' '; echo; ls /usr/share/muslim /usr/share/mslm 2>&1 | tr '\\n' ' '; echo INV2", 6)
+    run("echo INV1; ls /run/user/1000/ | tr '\\n' ' '; echo; ls /usr/share/applications | grep -iE 'mslm|muslim|awwab|calamares|discover|settings|store|dolphin|konsole|firefox' | tr '\\n' ' '; echo; ls /home/muslim/Desktop | tr '\\n' ' '; echo; ls /usr/share/muslim /usr/share/mslm 2>&1 | tr '\\n' ' '; echo INV2", 6)
     run("for f in /home/muslim/Desktop/*.desktop; do echo \"== $f\"; grep -E '^(Name|Exec|Icon)' $f; done; echo DESK_DONE", 6)
     run("echo DESKSTAT; stat -c '%U:%G %a %n' /home/muslim/Desktop/*.desktop 2>&1; echo DESKSTAT_END", 6)
     q.mouse(); q.shot("04-desktop-icons", "desktop with its launchers")
@@ -213,7 +213,7 @@ if shell_ok:
         run("echo AZ9; echo '--icon-lookup-failures--'; journalctl -b --no-pager 2>&1 | grep -iE 'icon' | grep -iE 'not found|missing|no such|fallback|failed|cannot' | tail -25; echo '--tray-plugins--'; grep -nE 'plugin=|^\\[Applets\\]\\[' /home/muslim/.config/plasma-org.kde.plasma.desktop-appletsrc 2>&1 | head -40; echo AZ9_END", 20)
         run("echo AZ10; echo '--appletsrc-size--'; wc -l /home/muslim/.config/plasma-org.kde.plasma.desktop-appletsrc 2>&1; echo '--appletsrc-head--'; sed -n '1,110p' /home/muslim/.config/plasma-org.kde.plasma.desktop-appletsrc 2>&1; echo AZ10_END", 25)
         run("echo AZ11; echo '--containments-geometry--'; grep -nE '^\\[Containments\\]|plugin=|geometry=|ItemGeometries|location=|formfactor=|activityId=' /home/muslim/.config/plasma-org.kde.plasma.desktop-appletsrc 2>&1 | head -70; echo AZ11_END", 20)
-        run("echo AZ12; echo '--desktop-icon-files--'; ls -la /home/muslim/Desktop 2>&1; echo '--icon-files-rafiq--'; find /usr/share/icons/MSLM -name 'rafiq*' 2>&1 | head -5; find /usr/share/icons -maxdepth 3 -name 'rafiq*' 2>&1 | head -5; echo '--mslm-install-icon--'; find /usr/share/icons/MSLM -name '*software*' 2>&1 | head -5; echo AZ12_END", 20)
+        run("echo AZ12; echo '--desktop-icon-files--'; ls -la /home/muslim/Desktop 2>&1; echo '--icon-files-awwab--'; find /usr/share/icons/MSLM -name 'awwab*' 2>&1 | head -5; find /usr/share/icons -maxdepth 3 -name 'awwab*' 2>&1 | head -5; echo '--mslm-install-icon--'; find /usr/share/icons/MSLM -name '*software*' 2>&1 | head -5; echo AZ12_END", 20)
         q.mouse(); time.sleep(5); q.shot("12-calamares", "desktop as it stands, Calamares window if it is up")
         run("echo CAL_UP; pgrep -a calamares | cut -c1-100; echo CAL_UP_END", 6)
         time.sleep(20); q.shot("12-calamares-2", "20s later, before killing Calamares")
@@ -240,13 +240,13 @@ if shell_ok:
         time.sleep(25); q.shot("12-desktop-clean-2", "25s later")
         q.stop(); publish("azure final"); log("done (azure)"); sys.exit(0)
     if APPS:
-        # app-mode frames: rafiq and the store launched exactly as their .desktop files launch them, nothing mocked
+        # app-mode frames: awwab and the store launched exactly as their .desktop files launch them, nothing mocked
         W = "WAYLAND_DISPLAY=$(basename $(ls /run/user/1000/wayland-? 2>/dev/null | head -1))"
         E = ("runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 " + W +
              " DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus MOZ_ENABLE_WAYLAND=1")
         # what firefox the image actually ships
         run("echo FFVER; command -v firefox; firefox --version 2>&1 | head -3; pacman -Q firefox 2>&1; grep -m1 -E '^Version' /usr/lib/firefox/application.ini 2>&1; grep -m1 -E '^Version' /usr/lib/firefox/platform.ini 2>&1; echo FFVER_END", 20)
-        # app stage, first and before any probe: rafiq the way the desktop opens it, then one store module
+        # app stage, first and before any probe: awwab the way the desktop opens it, then one store module
         run("rm -f /tmp/winprobe.log; echo IyEvYmluL3NoClRBRz0iJDEiOyBUPSIkMiIKewplY2hvICI9PSAkVEFHIHQrJFQiCmVjaG8gIi0tcGdyZXAtZmlyZWZveC0tIgpwZ3JlcCAtYWYgZmlyZWZveCB8IGN1dCAtYzEtMTQwCmVjaG8gIi0ta3dpbi0tIgppZiBjb21tYW5kIC12IHFkYnVzID4vZGV2L251bGwgMj4mMTsgdGhlbiBxZGJ1cyBvcmcua2RlLktXaW4gL0tXaW4gcXVlcnlXaW5kb3dJbmZvIDI+JjEgfCBoZWFkIC0yMAplbGlmIGNvbW1hbmQgLXYgcWRidXM2ID4vZGV2L251bGwgMj4mMTsgdGhlbiBxZGJ1czYgb3JnLmtkZS5LV2luIC9LV2luIHF1ZXJ5V2luZG93SW5mbyAyPiYxIHwgaGVhZCAtMjAKZWxzZSBlY2hvIE5PUURCVVM7IGZpCmVjaG8gIi0td21jdHJsLS0iCmlmIGNvbW1hbmQgLXYgd21jdHJsID4vZGV2L251bGwgMj4mMTsgdGhlbiB3bWN0cmwgLWwgMj4mMSB8IGhlYWQgLTIwOyBlbHNlIGVjaG8gTk9XTUNUUkw7IGZpCmVjaG8gIi0teGRvdG9vbC0tIgppZiBjb21tYW5kIC12IHhkb3Rvb2wgPi9kZXYvbnVsbCAyPiYxOyB0aGVuIGZvciB3IGluICQoeGRvdG9vbCBzZWFyY2ggLS1uYW1lIC4gMj4vZGV2L251bGwgfCBoZWFkIC0yMCk7IGRvIGVjaG8gIiR3ICQoeGRvdG9vbCBnZXR3aW5kb3duYW1lICR3IDI+L2Rldi9udWxsKSI7IGRvbmU7IGVsc2UgZWNobyBOT1hET1RPT0w7IGZpCn0gPj4gL3RtcC93aW5wcm9iZS5sb2cgMj4mMQpmZj0kKHBzIC1lIC1vIGNvbW09IHwgZ3JlcCAtYyBmaXJlZm94KQp3bT0tMTsgY29tbWFuZCAtdiB3bWN0cmwgPi9kZXYvbnVsbCAyPiYxICYmIHdtPSQod21jdHJsIC1sIDI+L2Rldi9udWxsIHwgd2MgLWwpCnhkPS0xOyBjb21tYW5kIC12IHhkb3Rvb2wgPi9kZXYvbnVsbCAyPiYxICYmIHhkPSQoeGRvdG9vbCBzZWFyY2ggLS1uYW1lIC4gMj4vZGV2L251bGwgfCB3YyAtbCkKZWNobyAiV1AgJFRBRyBmZj0kZmYgd209JHdtIHhkPSR4ZCIK | base64 -d > /tmp/wp.sh; chmod +x /tmp/wp.sh; echo WP_READY", 6)
         run("pkill -u muslim firefox; sleep 4; echo APP_CLEAR; pgrep -a firefox | cut -c1-100; echo APP_CLEAR_END", 8)
         # Mohammed's app-window approach, installed into the live session so it can be tested on this image
@@ -262,33 +262,33 @@ if shell_ok:
         # the first-run autostart is what starts the module server the survey hands over to: check it before
         # anything is launched by hand, so a dead first-run path cannot hide behind a working desktop icon
         run("echo FIRST_RUN; ls -l /home/muslim/.muslim-done 2>&1; pgrep -af 'muslim-first-run|mslm-app' | cut -c1-200; ss -ltn | grep 17878 || echo NO_SERVER_AFTER_LOGIN; tail -5 /tmp/mslm-app.log 2>&1; echo FIRST_RUN_END", 15)
-        # rafiq, exactly as its desktop entry opens it: mslm-app starts the module server on 17878 and opens the page.
-        # This used to open file:///usr/share/muslim/rafiq.html, a file the build stopped writing when the module moved
-        # to modules/rafiq, so the stage could only ever show a Firefox error page and the run still passed.
-        run("echo RAFIQ_DESKTOP; grep -hE '^(Name|Exec|Icon|StartupWMClass)=' /usr/share/applications/mslm-rafiq.desktop /home/muslim/Desktop/rafiq.desktop 2>&1; echo RAFIQ_DESKTOP_END", 10)
-        run("echo RAFIQ_CLEAN; pkill -u muslim -f mslm-app; pkill -u muslim firefox; sleep 4; ss -ltn | grep 17878 || echo PORT_FREE; echo RAFIQ_CLEAN_END", 12)
+        # awwab, exactly as its desktop entry opens it: mslm-app starts the module server on 17878 and opens the page.
+        # The stage used to open file:///usr/share/muslim/rafiq.html, a file the build stopped writing when that page
+        # moved to modules/rafiq, so it could only ever show a Firefox error page and the run still passed.
+        run("echo AWWAB_DESKTOP; grep -hE '^(Name|Exec|Icon|StartupWMClass)=' /usr/share/applications/mslm-awwab.desktop /home/muslim/Desktop/awwab.desktop 2>&1; echo AWWAB_DESKTOP_END", 10)
+        run("echo AWWAB_CLEAN; pkill -u muslim -f mslm-app; pkill -u muslim firefox; sleep 4; ss -ltn | grep 17878 || echo PORT_FREE; echo AWWAB_CLEAN_END", 12)
         _r0 = text()
-        run("echo RAFIQ_LAUNCH; R=$(grep -m1 '^Exec=' /usr/share/applications/mslm-rafiq.desktop | cut -d= -f2- | sed 's/ *%[a-zA-Z]//g'); echo RAFIQ_EXEC=$R; " + E + " sh -c \"$R\" >/tmp/rafiq.out 2>&1 & echo RAFIQ_LAUNCHED", 10)
-        run("echo RAFIQ_SRV; for i in $(seq 1 25); do ss -ltn | grep -q 17878 && break; sleep 2; done; ss -ltn | grep 17878 || echo RAFIQ_NO_SERVER; pgrep -af mslm-app | cut -c1-160; " + HTTP("/rafiq/index.html") + "; echo '--log--'; tail -5 /tmp/mslm-app.log 2>&1; echo '--out--'; head -8 /tmp/rafiq.out 2>&1; echo RAFIQ_SRV_END", 60)
+        run("echo AWWAB_LAUNCH; R=$(grep -m1 '^Exec=' /usr/share/applications/mslm-awwab.desktop | cut -d= -f2- | sed 's/ *%[a-zA-Z]//g'); echo AWWAB_EXEC=$R; " + E + " sh -c \"$R\" >/tmp/awwab.out 2>&1 & echo AWWAB_LAUNCHED", 10)
+        run("echo AWWAB_SRV; for i in $(seq 1 25); do ss -ltn | grep -q 17878 && break; sleep 2; done; ss -ltn | grep 17878 || echo AWWAB_NO_SERVER; pgrep -af mslm-app | cut -c1-160; " + HTTP("/awwab/index.html") + "; echo '--log--'; tail -5 /tmp/mslm-app.log 2>&1; echo '--out--'; head -8 /tmp/awwab.out 2>&1; echo AWWAB_SRV_END", 60)
         _rout = text()[len(_r0):]
-        if "RAFIQ_NO_SERVER" in _rout or "HTTP=200" not in _rout:
-            q.mouse(); q.shot("30-rafiq-FAILED", "rafiq did not serve on 17878")
-            publish("rafiq failed")
-            log("RAFIQ FAILED: rafiq/index.html did not answer 200 on 127.0.0.1:17878. " + _rout[-1200:])
+        if "AWWAB_NO_SERVER" in _rout or "HTTP=200" not in _rout:
+            q.mouse(); q.shot("30-awwab-FAILED", "rafiq did not serve on 17878")
+            publish("awwab failed")
+            log("AWWAB FAILED: awwab/index.html did not answer 200 on 127.0.0.1:17878. " + _rout[-1200:])
             q.stop(); write_index(); sys.exit(1)
         for k in range(9):
-            time.sleep(20); q.mouse(); q.shot(f"30-rafiq-{k:02d}", f"rafiq from its desktop entry +{(k+1)*20}s")
-            run(f"/tmp/wp.sh rafiq {(k+1)*20}", 6)
-        run("echo RAFIQ_OUT; pgrep -af 'mslm-app|rafiq' | cut -c1-200; ss -ltn | grep 17878 || echo RAFIQ_NO_SERVER; " + HTTP("/rafiq/index.html") + "; head -8 /tmp/rafiq.out 2>&1; echo RAFIQ_OUT_END", 15)
+            time.sleep(20); q.mouse(); q.shot(f"30-awwab-{k:02d}", f"awwab from its desktop entry +{(k+1)*20}s")
+            run(f"/tmp/wp.sh awwab {(k+1)*20}", 6)
+        run("echo AWWAB_OUT; pgrep -af 'mslm-app|awwab' | cut -c1-200; ss -ltn | grep 17878 || echo AWWAB_NO_SERVER; " + HTTP("/awwab/index.html") + "; head -8 /tmp/awwab.out 2>&1; echo AWWAB_OUT_END", 15)
         # second launch of the same module through the same entry: the double-click case main asked to prove
-        run("echo RAFIQ_2ND; R=$(grep -m1 '^Exec=' /usr/share/applications/mslm-rafiq.desktop | cut -d= -f2- | sed 's/ *%[a-zA-Z]//g'); (" + E + " sh -c \"$R\" >/tmp/rafiq2.out 2>&1; echo RC=$? >/tmp/rafiq2.rc) & sleep 18; echo '--rc--'; cat /tmp/rafiq2.rc 2>&1; echo '--procs--'; pgrep -af 'mslm-app|rafiq' | cut -c1-200; echo '--out--'; head -14 /tmp/rafiq2.out 2>&1; echo RAFIQ_2ND_END", 30)
-        q.mouse(); q.shot("32-rafiq-second-launch", "second rafiq launch while the first is still open")
-        publish("rafiq second launch")
+        run("echo AWWAB_2ND; R=$(grep -m1 '^Exec=' /usr/share/applications/mslm-awwab.desktop | cut -d= -f2- | sed 's/ *%[a-zA-Z]//g'); (" + E + " sh -c \"$R\" >/tmp/awwab2.out 2>&1; echo RC=$? >/tmp/awwab2.rc) & sleep 18; echo '--rc--'; cat /tmp/awwab2.rc 2>&1; echo '--procs--'; pgrep -af 'mslm-app|awwab' | cut -c1-200; echo '--out--'; head -14 /tmp/awwab2.out 2>&1; echo AWWAB_2ND_END", 30)
+        q.mouse(); q.shot("32-awwab-second-launch", "second awwab launch while the first is still open")
+        publish("awwab second launch")
         # what the compositor calls these windows: on Wayland the app id is what groups them
         run("echo APPID; for c in 'qdbus6 org.kde.KWin /KWin org.kde.KWin.getWindowInfo' 'qdbus6 org.kde.KWin /KWin supportInformation' 'busctl --user call org.kde.KWin /KWin org.kde.KWin getWindowInfo'; do echo \"== $c\"; eval $c 2>&1 | head -30; done; echo '--cmdlines--'; for p in $(pgrep -f 'mslm-app|rafiq'); do tr '\\0' ' ' < /proc/$p/cmdline; echo; done; echo APPID_END", 40)
-        publish("rafiq second launch and app id")
-        publish("rafiq from the desktop entry")
-        run("pkill -u muslim firefox; sleep 5; echo RAFIQ_KILLED; pgrep -a firefox | cut -c1-80; echo RAFIQ_KILLED_END", 8)
+        publish("awwab second launch and app id")
+        publish("awwab from the desktop entry")
+        run("pkill -u muslim firefox; sleep 5; echo AWWAB_KILLED; pgrep -a firefox | cut -c1-80; echo AWWAB_KILLED_END", 8)
         run("X=$(grep -m1 '^Exec=' /usr/share/applications/mslm-store.desktop | cut -d= -f2- | sed 's/ *%[a-zA-Z]//g'); echo STORE_EXEC=$X; " + E + " sh -c \"$X\" >/tmp/store.log 2>&1 & echo STORE_LAUNCHED", 8)
         _s0 = text()
         run("for i in $(seq 1 25); do ss -ltn | grep -q 17878 && break; sleep 2; done; echo STORE_SRV; ss -ltn | grep 17878 || echo STORE_NO_SERVER; pgrep -af mslm-app | cut -c1-160; " + HTTP("/store/index.html") + "; pkill -u muslim firefox; sleep 3; echo STORE_FF_CLEARED; pgrep -a firefox | cut -c1-80; echo STORE_SRV_END", 70)
@@ -388,9 +388,9 @@ if shell_ok:
             shutil.copy(f"{out}/03-desktop-final.png", f"{out}/desktop.png")
             q.stop(); publish("direct2 final"); log("done (direct2)"); sys.exit(0)
         run("pkill -u muslim -f mslm-app; pkill -u muslim firefox; sleep 3; echo RAFIQ_TRY", 8)
-        send(f"({U}kioclient6 exec /home/muslim/Desktop/rafiq.desktop >/tmp/rafiq.out 2>&1 &) ; echo LAUNCHED_rafiq")
+        send(f"({U}kioclient6 exec /home/muslim/Desktop/rafiq.desktop >/tmp/awwab.out 2>&1 &) ; echo LAUNCHED_rafiq")
         time.sleep(75); q.mouse(); q.shot("10-icon-rafiq", "kioclient6 exec rafiq.desktop")
-        run("echo CHK_rafiq; grep -E '^(Exec|Icon)' /home/muslim/Desktop/rafiq.desktop; pgrep -a firefox | cut -c1-200; cat /tmp/rafiq.out | head -10; echo CHK_END", 8)
+        run("echo CHK_rafiq; grep -E '^(Exec|Icon)' /home/muslim/Desktop/rafiq.desktop; pgrep -a firefox | cut -c1-200; cat /tmp/awwab.out | head -10; echo CHK_END", 8)
         shutil.copy(f"{out}/03-desktop-final.png", f"{out}/desktop.png")
         q.stop(); publish("direct final"); log("done (direct)"); sys.exit(0)
 
@@ -488,11 +488,11 @@ if shell_ok:
     publish("batch2a: settings pages")
     app("files", "dolphin", 50, "Dolphin file manager")
     app("terminal", "konsole", 40, "Konsole terminal")
-    app("rafiq", "kioclient6 exec /usr/share/applications/mslm-rafiq.desktop", 90, "Rafiq opened from its desktop entry (mslm-app on 17878)", "mslm-app")
+    app("rafiq", "kioclient6 exec /usr/share/applications/mslm-awwab.desktop", 90, "Rafiq opened from its desktop entry (mslm-app on 17878)", "mslm-app")
     app("welcome-survey", "firefox --no-remote --new-window file:///usr/share/muslim/survey.html", 80, "first-run survey page", "firefox")
     app("software-center", "plasma-discover", 90, "Discover software center, if installed", "plasma-discover")
     # every .desktop launcher shipped by MSLM and the ones on the desktop
-    send("echo LIST_START; ls /usr/share/applications/*.desktop /home/muslim/Desktop/*.desktop 2>/dev/null | grep -iE 'mslm|muslim|rafiq|calamares|install' | tr '\\n' ' '; echo; echo LIST_END")
+    send("echo LIST_START; ls /usr/share/applications/*.desktop /home/muslim/Desktop/*.desktop 2>/dev/null | grep -iE 'mslm|muslim|awwab|calamares|install' | tr '\\n' ' '; echo; echo LIST_END")
     time.sleep(6)
     mm = re.findall(r"LIST_START\r?\n(.*?)\r?\nLIST_END", text(), re.S)
     files = (mm[-1].split() if mm else [])
