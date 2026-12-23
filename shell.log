@@ -234,4 +234,17 @@ RC=0
 2985 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/awwab --no-remote --new-window --name mslm-awwab --class mslm-awwab http://127.0.0.1:17878/awwab/index.html
 --out--
 AWWAB_2ND_END
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004hecho APPID; for c in 'qdbus6 org.k[31m[39m[31m[39me # echo APPID; for c in 'qdbus6 org.kd                                       <   echo APPID; for c in 'qdbus6 org.kde.KWin /KWin org.kde.KWin.getWindowInfo<KWin /KWin org.kde.KWin.getWindowInfo'                                       <KWin /KWin org.kde.KWin.getWindowInfo' 'qdbus6 org.kde.KWin /KWin supportInfo<qdbus6 org.kde.KWin /KWin supportInfor                                       <qdbus6 org.kde.KWin /KWin supportInformation' 'busctl --user call org.kde.KWi<tion' 'busctl --user call org.kde.KWin                                       <tion' 'busctl --user call org.kde.KWin /KWin org.kde.KWin getWindowInfo'; do <KWin org.kde.KWin getWindowInfo'; do e                                       <KWin org.kde.KWin getWindowInfo'; do echo "== $c"; eval $c 2>&1 | head -30; d<o "== $c"; eval $c 2>&1 | head -30; do                                       <o "== $c"; eval $c 2>&1 | head -30; done; echo '--cmdlines--'; for p in $(pgr<; echo '--cmdlines--'; for p in $(pgre                                       <; echo '--cmdlines--'; for p in $(pgrep -f 'mslm-app|awwab'); do tr '\0' ' ' <-f 'mslm-app|awwab'); do tr '\0' ' ' <                                       <-f 'mslm-app|awwab'); do tr '\0' ' ' < /proc/$p/cmdline; echo; done; echo APP<proc/$p/cmdline; echo; done; echo APPI                                       <proc/$p/cmdline; echo; done; echo APPID_END[?2004l
+APPID
+== qdbus6 org.kde.KWin /KWin org.kde.KWin.getWindowInfo
+Service 'org.kde.KWin' does not exist.
+== qdbus6 org.kde.KWin /KWin supportInformation
+Service 'org.kde.KWin' does not exist.
+== busctl --user call org.kde.KWin /KWin org.kde.KWin getWindowInfo
+Call failed: The name is not activatable
+--cmdlines--
+runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 WAYLAND_DISPLAY=wayland-1 DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus MOZ_ENABLE_WAYLAND=1 sh -c /usr/bin/mslm-app awwab 
+python3 /usr/bin/mslm-app awwab 
+/usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/awwab --no-remote --new-window --name mslm-awwab --class mslm-awwab http://127.0.0.1:17878/awwab/index.html 
+APPID_END
 #                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004h
