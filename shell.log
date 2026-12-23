@@ -91,4 +91,247 @@ DESKSTAT
 muslim:muslim 755 /home/muslim/Desktop/awwab.desktop
 muslim:muslim 755 /home/muslim/Desktop/mslm-install.desktop
 DESKSTAT_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hecho PROBE1; cat /etc/os-release | head -8; echo ---ISSUE; cat /<lease | head -8; echo ---ISSUE; cat /e                                       <lease | head -8; echo ---ISSUE; cat /etc/issue; echo ---USRLIB; grep -E 'PRET</issue; echo ---USRLIB; grep -E 'PRETT                                       </issue; echo ---USRLIB; grep -E 'PRETTY_NAME|^NAME' /usr/lib/os-release; ls -<NAME|^NAME' /usr/lib/os-release; ls -l                                       <NAME|^NAME' /usr/lib/os-release; ls -l /etc/os-release; echo PROBE1_END[?2004l
+PROBE1
+NAME="MSLM OS"
+PRETTY_NAME="MSLM OS"
+ID=mslm
+ID_LIKE=arch
+BUILD_ID=rolling
+ANSI_COLOR="38;2;79;209;165"
+HOME_URL="https://mslm-os.vercel.app/"
+LOGO=mslm
+---ISSUE
+MSLM OS \r (\l)
+
+---USRLIB
+NAME="MSLM OS"
+PRETTY_NAME="MSLM OS"
+lrwxrwxrwx 1 root root 21 ‏ديس ‏23 ‏14:‏16 [0m[01;36m/etc/os-release[0m -> ../usr/lib/os-release
+PROBE1_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hecho PROBE2; cat /etc/plymouth/plymouthd.conf; ls -R /usr/share/<uth/plymouthd.conf; ls -R /usr/share/p                                       <uth/plymouthd.conf; ls -R /usr/share/plymouth/themes | head -60; du -ab /usr/<mouth/themes | head -60; du -ab /usr/s                                       <mouth/themes | head -60; du -ab /usr/share/plymouth/themes | sort -n | tail -<re/plymouth/themes | sort -n | tail -2                                       <re/plymouth/themes | sort -n | tail -25; echo PROBE2_END[?2004l
+PROBE2
+[Daemon]
+Theme=mslm-black
+ShowDelay=0
+/usr/share/plymouth/themes:
+bgrt
+details
+fade-in
+glow
+mslm-black
+mslm-burgundy
+mslm-desert-dusk
+mslm-green-gold
+mslm-midnight-plum
+mslm-mono-ink
+mslm-nile-night
+mslm-oasis-light
+mslm-rose-marble
+mslm-saffron-souk
+mslm-violet
+mslm-white
+muslim
+script
+solar
+spinfinity
+spinner
+text
+tribar
+
+/usr/share/plymouth/themes/bgrt:
+bgrt.plymouth
+
+/usr/share/plymouth/themes/details:
+details.plymouth
+
+/usr/share/plymouth/themes/fade-in:
+bullet.png
+entry.png
+fade-in.plymouth
+lock.png
+star.png
+
+/usr/share/plymouth/themes/glow:
+box.png
+bullet.png
+entry.png
+glow.plymouth
+lock.png
+progress-00.png
+progress-01.png
+progress-02.png
+progress-03.png
+progress-04.png
+progress-05.png
+progress-06.png
+progress-07.png
+progress-08.png
+progress-09.png
+progress-10.png
+progress-11.png
+progress-12.png
+progress-13.png
+progress-14.png
+progress-15.png
+145753	/usr/share/plymouth/themes/mslm-midnight-plum/bg-2160p.png
+148846	/usr/share/plymouth/themes/mslm-burgundy/bg-2160p.png
+152749	/usr/share/plymouth/themes/mslm-black
+156990	/usr/share/plymouth/themes/mslm-oasis-light/bg-2160p.png
+187907	/usr/share/plymouth/themes/glow
+204259	/usr/share/plymouth/themes/spinner
+212460	/usr/share/plymouth/themes/mslm-midnight-plum
+216854	/usr/share/plymouth/themes/mslm-burgundy
+224653	/usr/share/plymouth/themes/mslm-saffron-souk/bg-2160p.png
+229383	/usr/share/plymouth/themes/mslm-oasis-light
+236197	/usr/share/plymouth/themes/mslm-desert-dusk/bg-2160p.png
+237015	/usr/share/plymouth/themes/mslm-green-gold/bg-2160p.png
+243904	/usr/share/plymouth/themes/mslm-violet/bg-2160p.png
+243943	/usr/share/plymouth/themes/mslm-rose-marble/bg-2160p.png
+244866	/usr/share/plymouth/themes/mslm-nile-night/bg-2160p.png
+323218	/usr/share/plymouth/themes/mslm-saffron-souk
+338638	/usr/share/plymouth/themes/mslm-desert-dusk
+340303	/usr/share/plymouth/themes/mslm-green-gold
+348097	/usr/share/plymouth/themes/mslm-violet
+350827	/usr/share/plymouth/themes/mslm-rose-marble
+351928	/usr/share/plymouth/themes/mslm-nile-night
+355666	/usr/share/plymouth/themes/solar/star.png
+359527	/usr/share/plymouth/themes/solar
+1774063	/usr/share/plymouth/themes/muslim
+5820211	/usr/share/plymouth/themes
+PROBE2_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hecho PROBE3; cat /etc/sddm.conf /etc/sddm.conf.d/* /usr/lib/sddm<conf /etc/sddm.conf.d/* /usr/lib/sddm/                                       <conf /etc/sddm.conf.d/* /usr/lib/sddm/sddm.conf.d/* 2>&1 | head -60; echo PRO<dm.conf.d/* 2>&1 | head -60; echo PROB                                       <dm.conf.d/* 2>&1 | head -60; echo PROBE3_END[?2004l
+PROBE3
+cat: /etc/sddm.conf: لا يوجد ملف أو دليل بهذا الاسم
+[Theme]
+Current=mslm-black
+[Autologin]
+User=muslim
+Session=plasma
+Relogin=false
+[Autologin]
+# Whether sddm should automatically log back into sessions when they exit
+Relogin=false
+
+# Name of session file for autologin session (if empty try last logged in)
+Session=
+
+# Username for autologin session
+User=
+
+
+[General]
+# Which display server should be used.
+# Valid values are: x11, x11-user, wayland. Wayland support is experimental
+DisplayServer=x11
+
+# Comma-separated list of environment variables to be set
+GreeterEnvironment=
+
+# Halt command
+HaltCommand=/usr/bin/systemctl poweroff
+
+# Input method module
+InputMethod=
+
+# Comma-separated list of Linux namespaces for user session to enter
+Namespaces=
+
+# Initial NumLock state. Can be on, off or none.
+# If property is set to none, numlock won't be changed
+# NOTE: Currently ignored if autologin is enabled.
+Numlock=none
+
+# Reboot command
+RebootCommand=/usr/bin/systemctl reboot
+
+
+[Theme]
+# Current theme name
+Current=
+
+# Cursor size used in the greeter
+CursorSize=
+
+# Cursor theme used in the greeter
+CursorTheme=
+
+# Number of users to use as threshold
+# above which avatars are disabled
+# unless explicitly enabled with EnableAvatars
+DisableAvatarsThreshold=7
+
+# Enable display of custom user avatars
+PROBE3_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hloginctl terminate-user muslim; echo TERMINATED; sleep 3; loginc<lim; echo TERMINATED; sleep 3; loginct                                       <lim; echo TERMINATED; sleep 3; loginctl list-sessions --no-legend; fgconsole;<list-sessions --no-legend; fgconsole;                                        <list-sessions --no-legend; fgconsole; echo SESS_END[?2004l
+TERMINATED
+2 1000 muslim - 790 manager       -     no -
+3    0 root   - 737 user-early    ttyS1 no -
+4    0 root   - 870 manager-early -     no -
+1
+SESS_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hloginctl list-sessions --no-legend; pgrep -a sddm-greeter | head<-legend; pgrep -a sddm-greeter | head                                        <-legend; pgrep -a sddm-greeter | head -3; fgconsole; echo POLL[?2004l
+3 0 root - 737 user-early    ttyS1 no -
+4 0 root - 870 manager-early -     no -
+1
+POLL
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hloginctl list-sessions --no-legend; pgrep -a sddm-greeter | head<-legend; pgrep -a sddm-greeter | head                                        <-legend; pgrep -a sddm-greeter | head -3; fgconsole; echo POLL[?2004l
+3 0 root - 737 user-early    ttyS1 no -
+4 0 root - 870 manager-early -     no -
+1
+POLL
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hloginctl list-sessions --no-legend; pgrep -a sddm-greeter | head<-legend; pgrep -a sddm-greeter | head                                        <-legend; pgrep -a sddm-greeter | head -3; fgconsole; echo POLL[?2004l
+3 0 root - 737 user-early    ttyS1 no -
+4 0 root - 870 manager-early -     no -
+1
+POLL
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hloginctl list-sessions --no-legend; pgrep -a sddm-greeter | head<-legend; pgrep -a sddm-greeter | head                                        <-legend; pgrep -a sddm-greeter | head -3; fgconsole; echo POLL[?2004l
+3 0 root - 737 user-early    ttyS1 no -
+4 0 root - 870 manager-early -     no -
+1
+POLL
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hloginctl list-sessions --no-legend; pgrep -a sddm-greeter | head<-legend; pgrep -a sddm-greeter | head                                        <-legend; pgrep -a sddm-greeter | head -3; fgconsole; echo POLL[?2004l
+3 0 root - 737 user-early    ttyS1 no -
+4 0 root - 870 manager-early -     no -
+1
+POLL
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hchvt 1; echo VT1[?2004l
+VT1
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hchvt 2; echo VT2[?2004l
+VT2
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hchvt 7; echo VT7[?2004l
+VT7
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hjournalctl -u sddm --no-pager -n 40 | cut -c1-200; echo JOURNAL_<er -n 40 | cut -c1-200; echo JOURNAL_E                                       <er -n 40 | cut -c1-200; echo JOURNAL_END[?2004l
+ديس 23 14:17:37 mslm systemd[1]: Started Simple Desktop Display Manager.
+��ي�� 23 14:17:42 mslm sddm[731]: Initializing...
+��يس 23 14:17:42 mslm sddm[731]: Starting...
+ديس 23 14:17:42 mslm sddm[731]: Logind interface found
+ديس 23 14:17:42 mslm sddm[731]: Adding new display...
+دي�� 23 14:17:42 mslm sddm[731]: Loaded empty theme configuration
+ديس 23 14:17:42 mslm sddm[731]: Xauthority path: "/run/sddm/xauth_XEeCux"
+ديس 23 14:17:42 mslm sddm[731]: Using VT 2
+دي�� 23 14:17:42 mslm sddm[731]: Display server starting...
+��ي�� 23 14:17:42 mslm sddm[731]: Writing cookie to "/run/sddm/xauth_XEeCux"
+ديس 23 14:17:42 mslm sddm[731]: Running: /usr/bin/X -nolisten tcp -background none -seat seat0 vt2 -auth /run/sddm/xauth_XEeCux -noreset -displayfd 16
+ديس 23 14:18:05 mslm sddm[731]: Setting default cursor
+دي�� 23 14:18:05 mslm sddm[731]: Could not setup default cursor
+دي�� 23 14:18:05 mslm sddm[731]: Running display setup script  "/usr/share/sddm/scripts/Xsetup"
+ديس 23 14:18:05 mslm sddm[731]: Display server started.
+��يس 23 14:18:05 mslm sddm[731]: Reading from "/usr/local/share/wayland-sessions/plasma.desktop"
+دي�� 23 14:18:05 mslm sddm[731]: Reading from "/usr/share/wayland-sessions/plasma.desktop"
+��ي�� 23 14:18:05 mslm sddm[731]: Session "/usr/share/wayland-sessions/plasma.desktop" selected, command: "/usr/lib/plasma-dbus-run-session-if-needed /usr/bin/startplasma-wayland" for VT 1
+ديس 23 14:18:06 mslm sddm-helper[773]: [PAM] Starting...
+د��س 23 14:18:06 mslm sddm-helper[773]: [PAM] Authenticating...
+د��س 23 14:18:07 mslm sddm-helper[773]: [PAM] returning.
+��يس 23 14:18:07 mslm sddm[731]: Authentication for user  "muslim"  successful
+��يس 23 14:18:07 mslm sddm-helper[773]: pam_unix(sddm-autologin:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+ديس 23 14:18:07 mslm sddm-helper[773]: [PAM] Preparing to converse...
+ديس 23 14:18:07 mslm sddm-helper[773]: [PAM] Conversation with 1 messages
+��يس 23 14:18:07 mslm sddm[731]: Authentication information: SDDM::Auth::INFO_UNKNOWN "MSLM OS"
+ديس 23 14:18:11 mslm sddm[731]: Session started true
+ديس 23 14:35:25 mslm sddm[731]: Authentication error: SDDM::Auth::ERROR_INTERNAL "Process crashed"
+دي�� 23 14:35:25 mslm sddm[731]: Auth: sddm-helper (--socket /tmp/sddm-auth-6989e4fa-595e-4776-bed8-9669760443b6 --id 1 --start /usr/lib/plasma-dbus-run-session-if-needed /usr/bin/startplasma-wayland -
+��يس 23 14:35:25 mslm sddm[731]: Authentication error: SDDM::Auth::ERROR_INTERNAL "Process crashed"
+ديس 23 14:35:25 mslm sddm[731]: Auth: sddm-helper exited with 1
+JOURNAL_END
 #                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004h

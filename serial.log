@@ -1542,3 +1542,191 @@ qrc:/qt/qml/plasma/applet/org/kde/plasma/systemtray/main.qml:236:17[0m
 [ 1168.134912] kwin_wayland[837]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
 [ 1170.992941] kwin_wayland[837]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
 [ 1173.252247] kwin_wayland[837]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1178.115651] kwin_wayland[837]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1181.619603] kwin_wayland[837]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1184.950958] kwin_wayland[837]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1188.114490] kwin_wayland[837]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1191.416350] kwin_wayland[837]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1194.432889] kwin_wayland[837]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1197.094792] systemd[1]: [0;1;39msession-1.scope: Killing process 773 (sddm-helper) with signal SIGTERM.[0m
+[ 1197.107206] systemd[1]: [0;1;39msession-1.scope: Killing process 800 (startplasma-way) with signal SIGTERM.[0m
+[ 1197.122255] systemd[1]: Stopping Session 1 of User muslim...
+[ 1197.181508] systemd[1]: session-1.scope: Deactivated successfully.
+[ 1197.195801] systemd[1]: Stopped Session 1 of User muslim.
+[ 1197.212709] systemd[1]: session-1.scope: Consumed 2.794s CPU time over 17min 10.959s wall clock time, 13.3M memory peak.
+[ 1197.237536] systemd[1]: Stopping User Manager for UID 1000...
+[ 1197.277532] systemd-logind[642]: Removed session 1.
+[ 1197.588922] systemd[790]: Activating special unit Exit the Session...
+[ 1197.714467] systemd[790]: Removed slice Slice /app/dbus-:1.2-org.kde.KSplash.
+[ 1197.720723] systemd[790]: app-dbus\x2d:1.2\x2dorg.kde.KSplash.slice: Consumed 1.868s CPU time over 17min 3.434s wall clock time, 5.3M memory peak.
+[ 1197.729473] systemd[790]: Stopped target Main User Target.
+[ 1197.734663] systemd[790]: Stopped target plasma-workspace-wayland.target.
+[ 1197.739169] systemd[790]: Stopped target Startup of XDG autostart applications.
+[ 1197.778380] systemd[790]: Stopping Muslim first run...
+[ 1197.779878] systemd[790]: Stopping Accessibility services bus...
+[ 1197.785740] systemd[790]: Stopping dbus-:1.2-org.freedesktop.impl.portal.desktop.kwallet@0.service...
+[ 1197.787770] systemd[790]: Stopping dbus-:1.21-org.a11y.atspi.Registry@0.service...
+[ 1197.793616] systemd[790]: Stopping PipeWire PulseAudio...
+[ 1197.800422] systemd[790]: Stopping Xdg Desktop Portal For KDE...
+[ 1197.806980] systemd[790]: Stopping Portal service...
+[ 1197.815868] systemd[790]: Stopping flatpak document portal service...
+[ 1197.818881] systemd[790]: Stopping sandboxed app permission store...
+[ 1197.872541] systemd[790]: Stopped sandboxed app permission store.
+[ 1197.924553] kded6[839]: [0;1;33m[0;1;38:5:185mcontext kaput[0m
+[ 1197.930342] kded6[839]: [0;1;33m[0;1;38:5:185mNo object for name "auto_null" returning nullptr[0m
+[ 1197.931485] kded6[839]: [0;1;33m[0;1;38:5:185mNo object for name "@DEFAULT_SOURCE@" returning nullptr[0m
+[ 1197.962338] systemd[790]: Stopped Xdg Desktop Portal For KDE.
+[ 1197.965621] systemd[790]: plasma-xdg-desktop-portal-kde.service: Consumed 1.276s CPU time over 15min 45.028s wall clock time, 14.6M memory peak.
+[ 1197.986358] systemd[790]: Stopped dbus-:1.21-org.a11y.atspi.Registry@0.service.
+[ 1198.025472] systemd[790]: Removed slice Slice /app/dbus-:1.21-org.a11y.atspi.Registry.
+[ 1198.068515] systemd[790]: Stopped PipeWire PulseAudio.
+[ 1198.138805] systemd[790]: Stopped Portal service.
+[ 1198.142372] systemd[790]: xdg-desktop-portal.service: Consumed 1.883s CPU time over 15min 53.241s wall clock time, 5.8M memory peak.
+[ 1198.190283] systemd[790]: Stopped dbus-:1.2-org.freedesktop.impl.portal.desktop.kwallet@0.service.
+[ 1198.196970] systemd[790]: dbus-:1.2-org.freedesktop.impl.portal.desktop.kwallet@0.service: Consumed 1.126s CPU time over 15min 41.886s wall clock time, 10.6M memory peak.
+[ 1198.246983] systemd[790]: Removed slice Slice /app/dbus-:1.2-org.freedesktop.impl.portal.desktop.kwallet.
+[ 1198.255425] systemd[790]: app-dbus\x2d:1.2\x2dorg.freedesktop.impl.portal.desktop.kwallet.slice: Consumed 1.126s CPU time over 15min 41.978s wall clock time, 10.6M memory peak.
+[ 1198.269328] systemd[790]: Stopping Multimedia Service Session Manager...
+[ 1198.611387] systemd[790]: Stopped Muslim first run.
+[ 1198.617719] systemd[790]: [0;1;39mapp-muslim\x2dfirst\x2drun@autostart.service: Consumed 4min 45.527s CPU time over 15min 53.978s wall clock time, 870.3M memory peak, 1M memory swap peak.[0m
+[ 1198.622849] systemd[790]: Stopped target Current graphical user session.
+[ 1198.630323] systemd[790]: Stopped target KDE Plasma Workspace.
+[ 1198.640884] systemd[790]: Stopping Proxies GTK DBus menus to a Plasma readable format...
+[ 1198.649900] systemd[790]: Stopping KAccess...
+[ 1198.654318] systemd[790]: Stopping KActivityManager Activity manager Service...
+[ 1198.661260] systemd[790]: Stopping KDE PolicyKit Authentication Agent...
+[ 1198.663701] systemd[790]: Stopping Powerdevil...
+[ 1198.671778] systemd[790]: Stopping Handle legacy xembed system tray icons...
+[ 1198.707556] dbus-broker[1028]: Dispatched 246 messages @ 43(±46)μs / message.
+[ 1198.954344] systemd[790]: Stopped KActivityManager Activity manager Service.
+[ 1198.958614] systemd[790]: plasma-kactivitymanagerd.service: Consumed 1.567s CPU time over 16min 24.091s wall clock time, 10.1M memory peak.
+[ 1198.969669] systemd[790]: Stopped Proxies GTK DBus menus to a Plasma readable format.
+[ 1198.979895] systemd[790]: Stopped KAccess.
+[ 1198.988516] systemd[790]: plasma-kaccess.service: Consumed 1.436s CPU time over 16min 18.841s wall clock time, 11.8M memory peak.
+[ 1199.002662] systemd[790]: Stopped KDE PolicyKit Authentication Agent.
+[ 1199.019918] systemd[790]: Stopped Powerdevil.
+[ 1199.024213] systemd[790]: plasma-powerdevil.service: Consumed 3.949s CPU time over 16min 18.738s wall clock time, 11.4M memory peak.
+[ 1199.034366] systemd[790]: Stopped Handle legacy xembed system tray icons.
+[ 1199.045495] systemd[790]: Stopped Accessibility services bus.
+[ 1199.101452] systemd[790]: Removed slice User Background Tasks Slice.
+[ 1199.105515] systemd[790]: background.slice: Consumed 10.147s CPU time over 17min 4.208s wall clock time, 52.7M memory peak.
+[ 1199.110819] systemd[790]: Stopped target KDE Plasma Workspace Core.
+[ 1199.114821] systemd[790]: Stopped target Session services which should run early before the graphical session is brought up.
+[ 1199.123232] systemd[790]: Stopping KDE Daemon 6...
+[ 1199.124837] systemd[790]: Stopping KDE Plasma Workspace...
+[ 1199.162412] systemd[1]: run-user-1000-doc.mount: Deactivated successfully.
+[ 1199.192447] kwin_wayland[837]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1199.195277] kwin_wayland[837]: [0;1;33m[0;1;38:5:185mAtomic commit failed: EACCESS[0m
+[ 1200.031444] plasmashell[847]: There are no outputs - creating placeholder screen
+[ 1200.102690] sddm[731]: [0;1;33m[0;1;38:5:185mAuthentication error: SDDM::Auth::ERROR_INTERNAL "Process crashed"[0m
+[ 1200.110165] sddm[731]: [0;1;33m[0;1;38:5:185mAuth: sddm-helper (--socket /tmp/sddm-auth-6989e4fa-595e-4776-bed8-9669760443b6 --id 1 --start /usr/lib/plasma-dbus-run-session-if-needed /usr/bin/startplasma-wayland --user muslim --autologin) crashed (exit code 1)[0m
+[ 1200.111275] sddm[731]: [0;1;33m[0;1;38:5:185mAuthentication error: SDDM::Auth::ERROR_INTERNAL "Process crashed"[0m
+[ 1200.115673] sddm[731]: [0;1;33m[0;1;38:5:185mAuth: sddm-helper exited with 1[0m
+[ 1200.188799] systemd[790]: [0;1;39mRequested transaction contradicts existing jobs: Transaction for dbus-:1.2-org.kde.KSplash@2.service/start is destructive (systemd-journalctl.socket has 'stop' job queued, but 'start' is included in transaction).[0m
+[ 1200.347406] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen region 0[0m
+[ 1200.348937] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen geometry 0[0m
+[ 1200.352285] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen region 0[0m
+[ 1200.352966] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen geometry 0[0m
+[ 1200.356600] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen region 0[0m
+[ 1200.357385] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen geometry 0[0m
+[ 1200.360733] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen available rect 0[0m
+[ 1200.365007] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen geometry 0[0m
+[ 1200.367904] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen available rect 0[0m
+[ 1200.370382] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen geometry 0[0m
+[ 1200.371523] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen available rect 0[0m
+[ 1200.376379] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen geometry 0[0m
+[ 1200.377578] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen available rect 0[0m
+[ 1200.380607] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen geometry 0[0m
+[ 1200.381617] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen available rect 0[0m
+[ 1200.382601] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen geometry 0[0m
+[ 1200.385661] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen available rect 0[0m
+[ 1200.386690] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen geometry 0[0m
+[ 1200.390449] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen available rect 0[0m
+[ 1200.391515] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen geometry 0[0m
+[ 1200.394365] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen available rect 0[0m
+[ 1200.395452] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen geometry 0[0m
+[ 1200.396419] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen available rect 0[0m
+[ 1200.399327] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen geometry 0[0m
+[ 1200.400433] systemd[790]: Stopped flatpak document portal service.
+[ 1200.403372] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen available rect 0[0m
+[ 1200.404429] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen geometry 0[0m
+[ 1200.405523] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen available rect 0[0m
+[ 1200.408542] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen geometry 0[0m
+[ 1200.409591] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen available rect 0[0m
+[ 1200.412593] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen geometry 0[0m
+[ 1200.413631] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen available rect 0[0m
+[ 1200.416798] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen geometry 0[0m
+[ 1200.417736] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen available rect 0[0m
+[ 1200.418579] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen geometry 0[0m
+[ 1200.421568] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen geometry 0[0m
+[ 1200.422553] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen available rect 0[0m
+[ 1200.425525] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen geometry 0[0m
+[ 1200.426537] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen geometry 0[0m
+[ 1200.429593] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen available rect 0[0m
+[ 1200.430843] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen geometry 0[0m
+[ 1200.433835] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen available rect 0[0m
+[ 1200.434771] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen geometry 0[0m
+[ 1200.435669] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen available rect 0[0m
+[ 1200.438708] plasmashell[847]: [0;1;33m[0;1;38:5:185mrequesting unexisting screen geometry 0[0m
+[ 1201.910642] systemd[790]: Stopped Multimedia Service Session Manager.
+[ 1201.917217] systemd[790]: wireplumber.service: Consumed 6.719s CPU time over 16min 32.591s wall clock time, 11.9M memory peak.
+[ 1201.934969] kwin_wayland[837]: [0;1;33m[0;1;38:5:185mPipeWire remote error:  connection error[0m
+[ 1201.941669] systemd[790]: Stopping PipeWire Multimedia Service...
+[ 1201.980852] systemd[790]: Stopped PipeWire Multimedia Service.
+[ 1201.988868] systemd[790]: pipewire.service: Consumed 1.392s CPU time over 16min 32.694s wall clock time, 5.3M memory peak.
+[ 1202.224190] plasmashell[847]: [0;1;33m[0;1;38:5:185mPipeWire remote error:  -32 connection error[0m
+[ 1202.649640] plasmashell[847]: [0;1;33m[0;1;38:5:185mcontext kaput[0m
+[ 1202.655126] plasmashell[847]: [0;1;33m[0;1;38:5:185mNo object for name "auto_null" returning nullptr[0m
+[ 1202.657628] plasmashell[847]: [0;1;33m[0;1;38:5:185mNo object for name "@DEFAULT_SOURCE@" returning nullptr[0m
+[ 1203.513391] systemd[790]: Stopped KDE Daemon 6.
+[ 1203.516807] systemd[790]: plasma-kded6.service: Consumed 18.418s CPU time over 17min 7.562s wall clock time, 34M memory peak.
+[ 1209.399898] systemd[790]: Stopped KDE Plasma Workspace.
+[ 1209.402337] systemd[790]: plasma-plasmashell.service: Consumed 3min 33.874s CPU time over 17min 10.083s wall clock time, 472.3M memory peak, 2M memory swap peak.
+[ 1209.411418] systemd[790]: Stopping KDE Session Management Server...
+[ 1209.512359] systemd[790]: Stopped KDE Session Management Server.
+[ 1209.525362] systemd[790]: Stopping KDE Wayland Compositor...
+[ 1210.590336] systemd[790]: Stopped KDE Wayland Compositor.
+[ 1210.592951] systemd[790]: [0;1;39mplasma-kwin_wayland.service: Consumed 13min 4.758s CPU time over 17min 15.681s wall clock time, 492.5M memory peak.[0m
+[ 1210.594011] systemd[790]: Stopped target Basic System.
+[ 1210.595987] systemd[790]: Stopped target Paths.
+[ 1210.598708] systemd[790]: Stopped target Sockets.
+[ 1210.601652] systemd[790]: Stopped target Timers.
+[ 1210.605311] systemd[790]: Stopped Look for updates now and then.
+[ 1210.607946] systemd[790]: Closed GnuPG network certificate management daemon.
+[ 1210.610626] systemd[790]: Closed GnuPG cryptographic agent and passphrase cache (access for web browsers).
+[ 1210.612954] systemd[790]: Closed GnuPG cryptographic agent and passphrase cache (restricted).
+[ 1210.615386] systemd[790]: Closed GnuPG cryptographic agent (ssh-agent emulation).
+[ 1210.617684] systemd[790]: Closed GnuPG cryptographic agent and passphrase cache.
+[ 1210.619969] systemd[790]: Closed GnuPG public key management service.
+[ 1210.622449] systemd[790]: Closed p11-kit server.
+[ 1210.624560] systemd[790]: Closed PipeWire PulseAudio.
+[ 1210.626907] systemd[790]: Closed PipeWire Multimedia System Sockets.
+[ 1210.629508] systemd[790]: Closed Query the User Interactively for a Password.
+[ 1210.631711] systemd[790]: Closed Disk Image Download Service Socket.
+[ 1210.633925] systemd[790]: Closed Journal Log Access Socket.
+[ 1210.636279] systemd[790]: Closed Virtual Machine and Container Registration Service Socket.
+[ 1210.638590] systemd[790]: Closed Simple File System Backed Storage Provider.
+[ 1210.648505] dbus-broker[825]: Dispatched 4773 messages @ 61(±105)μs / message.
+[ 1210.649662] systemd[790]: Stopping D-Bus User Message Bus...
+[ 1210.658511] systemd[790]: Stopped D-Bus User Message Bus.
+[ 1210.660480] systemd[790]: dbus-broker.service: Consumed 2.032s CPU time over 17min 18.932s wall clock time, 2.6M memory peak.
+[ 1210.666643] systemd[790]: Removed slice User Core Session Slice.
+[ 1210.667512] systemd[790]: [0;1;39msession.slice: Consumed 17min 14.420s CPU time over 17min 18.975s wall clock time, 875.3M memory peak, 2M memory swap peak.[0m
+[ 1210.672198] systemd[790]: Closed D-Bus User Message Bus Socket.
+[ 1210.673959] systemd[790]: Removed slice User Application Slice.
+[ 1210.674644] systemd[790]: [0;1;39mapp.slice: Consumed 4min 56.528s CPU time over 17min 24.838s wall clock time, 889.7M memory peak, 1M memory swap peak.[0m
+[ 1210.675842] systemd[790]: Reached target Shutdown.
+[ 1210.679330] systemd[790]: Finished Exit the Session.
+[ 1210.681181] systemd[790]: Reached target Exit the Session.
+[ 1210.814533] systemd-logind[642]: Removed session 2.
+[ 1210.901523] systemd[1]: user@1000.service: Deactivated successfully.
+[ 1210.904520] systemd[1]: Stopped User Manager for UID 1000.
+[ 1210.693176][   T36] audit: type=1131 audit(1798036535.968:212): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=user@1000 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 1210.912387] systemd[1]: [0;1;39muser@1000.service: Consumed 22min 26.553s CPU time over 17min 27.571s wall clock time, 1.6G memory peak, 3M memory swap peak.[0m
+[ 1210.929295] systemd[1]: Stopping User Runtime Directory /run/user/1000...
+[ 1211.023157] systemd[1]: run-user-1000.mount: Deactivated successfully.
+[ 1211.032305] systemd[1]: user-runtime-dir@1000.service: Deactivated successfully.
+[ 1211.035221] systemd[1]: Stopped User Runtime Directory /run/user/1000.
+[ 1210.822391][   T36] audit: type=1131 audit(1798036536.097:213): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=user-runtime-dir@1000 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 1211.059345] systemd[1]: Removed slice User Slice of UID 1000.
+[ 1211.060310] systemd[1]: [0;1;39muser-1000.slice: Consumed 22min 29.571s CPU time over 17min 28.124s wall clock time, 1.6G memory peak, 3M memory swap peak.[0m

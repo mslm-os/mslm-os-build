@@ -12,3 +12,11 @@
 # calamares never appeared inside the 12 min watch window that started when the desktop came up
 04-desktop-icons.png mean=0.000 BLACK desktop with its launchers
 04-app-launcher.png mean=0.133 visible Meta key (application launcher)
+06-login-screen-1.png mean=0.007 BLACK after ending the session, +50s
+06-login-screen-2.png mean=0.007 BLACK after ending the session, +100s
+06-login-screen-3.png mean=0.007 BLACK after ending the session, +150s
+06-login-screen-4.png mean=0.007 BLACK after ending the session, +200s
+06-login-screen-5.png mean=0.007 BLACK after ending the session, +250s
+06-login-vt1.png mean=0.007 BLACK after chvt 1
+06-login-vt2.png mean=0.000 BLACK after chvt 2
+06-login-vt7.png mean=0.000 BLACK after chvt 7
