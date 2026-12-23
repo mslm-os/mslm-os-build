@@ -1988,3 +1988,142 @@ qrc:/qt/qml/plasma/applet/org/kde/plasma/systemtray/main.qml:236:17[0m
 [ 2044.479781] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
 [ 2046.448180] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
 [ 2047.581846] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2049.405444] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2050.567289] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2052.037505] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2058.731366][   T36] audit: type=1103 audit(1798056045.478:238): pid=3294 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=mslm addr=? terminal=/dev/ttyS1 res=success'
+[ 2058.735578][   T36] audit: type=1006 audit(1798056045.482:239): pid=3294 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=7 res=1
+[ 2058.735707][   T36] audit: type=1300 audit(1798056045.482:239): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7ffe7891a260 a2=4 a3=0 items=0 ppid=880 pid=3294 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=7 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 2058.737773][   T36] audit: type=1327 audit(1798056045.482:239): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 2058.931395] runuser[3294]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 2058.873400][   T36] audit: type=1105 audit(1798056045.619:240): pid=3294 uid=0 auid=1000 ses=7 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=mslm addr=? terminal=/dev/ttyS1 res=success'
+[ 2061.881699] runuser[3294]: pam_unix(runuser:session): session closed for user muslim
+[ 2061.728374][   T36] audit: type=1106 audit(1798056048.472:241): pid=3294 uid=0 auid=1000 ses=7 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=mslm addr=? terminal=/dev/ttyS1 res=success'
+[ 2061.729296][   T36] audit: type=1104 audit(1798056048.473:242): pid=3294 uid=0 auid=1000 ses=7 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=mslm addr=? terminal=/dev/ttyS1 res=success'
+[ 2066.379661] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2068.083647] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2069.944362] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2085.932507][   T36] audit: type=1103 audit(1798056072.679:243): pid=3348 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=mslm addr=? terminal=/dev/ttyS1 res=success'
+[ 2085.936575][   T36] audit: type=1006 audit(1798056072.683:244): pid=3348 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=8 res=1
+[ 2085.937954][   T36] audit: type=1300 audit(1798056072.683:244): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7fff398e01b0 a2=4 a3=0 items=0 ppid=880 pid=3348 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=8 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 2085.940889][   T36] audit: type=1327 audit(1798056072.683:244): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 2086.123756] runuser[3348]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 2086.108622][   T36] audit: type=1105 audit(1798056072.855:245): pid=3348 uid=0 auid=1000 ses=8 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=mslm addr=? terminal=/dev/ttyS1 res=success'
+[ 2091.475341] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2094.756819] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2095.339595][   T36] audit: type=1334 audit(1798056082.086:246): prog-id=103 op=LOAD
+[ 2095.350984][   T36] audit: type=1334 audit(1798056082.097:247): prog-id=104 op=LOAD
+[ 2095.358216][   T36] audit: type=1334 audit(1798056082.103:248): prog-id=105 op=LOAD
+[ 2095.578835] systemd[1]: Starting Time & Date Service...
+[ 2096.755405] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2096.660166][   T36] audit: type=1130 audit(1798056083.407:249): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-timedated comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 2096.832692] systemd[1]: Started Time & Date Service.
+[ 2104.503699] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2115.643430] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2120.175900] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2122.367630] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2127.051228] systemd[1]: systemd-timedated.service: Deactivated successfully.
+[ 2126.910066][   T36] audit: type=1334 audit(1798056113.655:250): prog-id=103 op=UNLOAD
+[ 2126.913792][   T36] audit: type=1131 audit(1798056113.659:251): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-timedated comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 2126.980003][   T36] audit: type=1334 audit(1798056113.727:252): prog-id=105 op=UNLOAD
+[ 2126.981077][   T36] audit: type=1334 audit(1798056113.727:253): prog-id=104 op=UNLOAD
+[ 2132.530445] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2140.155581] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2143.075893] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2144.184862] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2146.615793] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2147.792447] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2149.727457] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2150.876583] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2154.488468] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2155.650417] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2157.158397] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2158.309979] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2159.979400] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2161.131409] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2162.782951] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2163.931565] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2165.666420] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2166.719456] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2168.582449] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2169.719902] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2171.363843] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2172.523327] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2174.262871] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2175.398258] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2177.255938] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2178.475383] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2180.292028] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2181.472716] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2183.324759] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2184.511520] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2186.366789] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2187.665705] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2189.503375] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2190.671597] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2192.458028] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2193.700297] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2195.531874] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2196.660603] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2198.397634] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2199.518591] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2201.084536] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2202.104333] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2203.805630] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2204.961982] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2206.670636] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2207.866618] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2209.524954] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2211.876662] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2213.089472] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2214.820423] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2215.858717] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2217.536348] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2218.738355] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2220.552349] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2221.619408] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2223.385920] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2224.523955] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2226.233687] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2228.888396] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2229.911525] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2231.603675] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2232.672942] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2234.360647] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2235.404873] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2237.234955] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2238.307684] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2239.898408] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2240.969818] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2242.613966] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2243.649487] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2245.366502] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2246.495568] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2248.182996] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2249.251536] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2250.843695] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2251.928336] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2253.629442] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2254.741016] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2256.383589] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2257.570473] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2259.213438] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2260.255484] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2261.973552] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2264.378989] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2267.013792] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2269.592532] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2270.687740] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2272.145547] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2273.237398] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2274.882298] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2277.209749] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2278.235895] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2279.643380] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2282.022902] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2291.583956] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2294.772426] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2300.856802] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2324.445787] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2326.517962] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2332.362456] kwin_wayland[843]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
