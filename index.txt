@@ -1,0 +1,10 @@
+01-boot-menu.png mean=0.205 visible syslinux/BIOS menu 25 s after power on
+01b-boot-menu.png mean=0.205 visible 35 s
+02-boot-000.png mean=0.074 visible boot, t+8s
+02-boot-001.png mean=0.042 visible boot, t+16s
+02-boot-002.png mean=0.064 visible boot, t+24s
+02-boot-003.png mean=0.079 visible boot, t+32s
+02-boot-004.png mean=0.060 visible boot, t+40s
+02-boot-005.png mean=0.039 visible boot, t+48s
+02-boot-006.png mean=0.039 visible boot, t+56s
+02-boot-007.png mean=0.078 visible boot, t+64s
