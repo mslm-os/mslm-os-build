@@ -1730,3 +1730,298 @@ qrc:/qt/qml/plasma/applet/org/kde/plasma/systemtray/main.qml:236:17[0m
 [ 1210.822391][   T36] audit: type=1131 audit(1798036536.097:213): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=user-runtime-dir@1000 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
 [ 1211.059345] systemd[1]: Removed slice User Slice of UID 1000.
 [ 1211.060310] systemd[1]: [0;1;39muser-1000.slice: Consumed 22min 29.571s CPU time over 17min 28.124s wall clock time, 1.6G memory peak, 3M memory swap peak.[0m
+[ 1606.977850] sddm[731]: [0;1;33m[0;1;38:5:185mSignal received: SIGTERM[0m
+[ 1607.062631] systemd[1]: Stopping Simple Desktop Display Manager...
+[ 1607.276211] systemd[1]: sddm.service: Deactivated successfully.
+[ 1607.065879][   T36] audit: type=1131 audit(1798036932.340:214): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=sddm comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 1607.280902] systemd[1]: Stopped Simple Desktop Display Manager.
+[ 1607.283704] systemd[1]: sddm.service: Consumed 18.389s CPU time over 24min 35.223s wall clock time, 203.1M memory peak.
+[ 1607.309797] systemd[1]: Started Simple Desktop Display Manager.[ 1607.097336][   T36] audit: type=1130 audit(1798036932.372:215): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=sddm comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+
+[ 1612.907367] sddm[2383]: [0;1;33m[0;1;38:5:185mCould not setup default cursor[0m
+[ 1613.760368][   T36] audit: type=1100 audit(1798036939.035:216): pid=2397 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:authentication grantors=pam_faillock,pam_shells,pam_permit acct="muslim" exe="/usr/lib/sddm/sddm-helper" hostname=? addr=? terminal=? res=success'
+[ 1614.001666][   T36] audit: type=1101 audit(1798036939.276:217): pid=2397 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_access,pam_unix,pam_permit,pam_time acct="muslim" exe="/usr/lib/sddm/sddm-helper" hostname=? addr=? terminal=? res=success'
+[ 1614.011147][   T36] audit: type=1103 audit(1798036939.286:218): pid=2397 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_faillock,pam_shells,pam_permit acct="muslim" exe="/usr/lib/sddm/sddm-helper" hostname=? addr=? terminal=? res=success'
+[ 1614.014146][   T36] audit: type=1006 audit(1798036939.288:219): pid=2397 uid=0 old-auid=4294967295 auid=1000 tty=(none) old-ses=4294967295 ses=5 res=1
+[ 1614.014974][   T36] audit: type=1300 audit(1798036939.288:219): arch=c000003e syscall=1 success=yes exit=4 a0=e a1=7ffc20252810 a2=4 a3=0 items=0 ppid=2383 pid=2397 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=5 comm="sddm-helper" exe="/usr/lib/sddm/sddm-helper" key=(null)
+[ 1614.016587][   T36] audit: type=1327 audit(1798036939.288:219): proctitle=2F7573722F6C69622F7364646D2F7364646D2D68656C706572002D2D736F636B6574002F746D702F7364646D2D617574682D66303465613131382D636233352D343838342D626261352D353265666135363432323863002D2D69640031002D2D7374617274002F7573722F6C69622F706C61736D612D646275732D72756E2D73
+[ 1614.241488] sddm-helper[2397]: pam_unix(sddm-autologin:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 1614.310543] sddm[2383]: [0;1;33m[0;1;38:5:185mAuthentication information: SDDM::Auth::INFO_UNKNOWN "MSLM OS"[0m
+[ 1614.506585] systemd[1]: Created slice User Slice of UID 1000.
+[ 1614.515421] systemd[1]: Starting User Runtime Directory /run/user/1000...
+[ 1614.543893] systemd-logind[642]: New session '5' of user 'muslim' with class 'user' and type 'wayland'.
+[ 1614.648408] systemd[1]: Finished User Runtime Directory /run/user/1000.
+[ 1614.436989][   T36] audit: type=1130 audit(1798036939.711:220): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=user-runtime-dir@1000 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 1614.671581] systemd[1]: Starting User Manager for UID 1000...
+[ 1614.681807][   T36] audit: type=1101 audit(1798036939.956:221): pid=2401 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_access,pam_unix,pam_permit,pam_time acct="muslim" exe="/usr/lib/systemd/systemd-executor" hostname=? addr=? terminal=? res=success'
+[ 1614.683257][   T36] audit: type=1103 audit(1798036939.957:222): pid=2401 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/lib/systemd/systemd-executor" hostname=? addr=? terminal=? res=success'
+[ 1614.683917][   T36] audit: type=1006 audit(1798036939.959:223): pid=2401 uid=0 old-auid=4294967295 auid=1000 tty=(none) old-ses=4294967295 ses=6 res=1
+[ 1614.907315] (systemd)[2401]: pam_unix(systemd-user:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 1614.927382] systemd-logind[642]: New session '6' of user 'muslim' with class 'manager' and type 'unspecified'.
+[ 1617.641145] systemd[2401]: Queued start job for default target Main User Target.
+[ 1617.663228] systemd[2401]: Created slice User Application Slice.
+[ 1617.664557] systemd[2401]: Started Look for updates now and then.
+[ 1617.665556] systemd[2401]: Reached target Paths.
+[ 1617.666554] systemd[2401]: Reached target Timers.
+[ 1617.680428] systemd[2401]: Starting D-Bus User Message Bus Socket...
+[ 1617.683448] systemd[2401]: Listening on GnuPG network certificate management daemon.
+[ 1617.686638] systemd[2401]: Listening on GnuPG cryptographic agent and passphrase cache (access for web browsers).
+[ 1617.689678] systemd[2401]: Listening on GnuPG cryptographic agent and passphrase cache (restricted).
+[ 1617.692318] systemd[2401]: Listening on GnuPG cryptographic agent (ssh-agent emulation).
+[ 1617.694604] systemd[2401]: Listening on GnuPG cryptographic agent and passphrase cache.
+[ 1617.697251] systemd[2401]: Listening on GnuPG public key management service.
+[ 1617.699191] systemd[2401]: Listening on p11-kit server.
+[ 1617.702330] systemd[2401]: Listening on PipeWire PulseAudio.
+[ 1617.704527] systemd[2401]: Listening on PipeWire Multimedia System Sockets.
+[ 1617.722623] systemd[2401]: Listening on Query the User Interactively for a Password.
+[ 1617.725696] systemd[2401]: Listening on Disk Image Download Service Socket.
+[ 1617.737908] systemd[2401]: Listening on Journal Log Access Socket.
+[ 1617.740576] systemd[2401]: Listening on Virtual Machine and Container Registration Service Socket.
+[ 1617.754363] systemd[2401]: Listening on Simple File System Backed Storage Provider.
+[ 1617.785403] systemd[2401]: Listening on D-Bus User Message Bus Socket.
+[ 1617.789271] systemd[2401]: Reached target Sockets.
+[ 1617.790296] systemd[2401]: Reached target Basic System.
+[ 1617.790910] systemd[2401]: Reached target Main User Target.
+[ 1617.791569] systemd[2401]: Startup finished in 2.795s.
+[ 1617.796723] systemd[1]: Started User Manager for UID 1000.
+[ 1617.815374] systemd[1]: Started Session 5 of User muslim.
+[ 1617.833615] sddm-helper[2397]: Starting Wayland user session: "/usr/share/sddm/scripts/wayland-session" "/usr/lib/plasma-dbus-run-session-if-needed /usr/bin/startplasma-wayland"
+[ 1619.432847][   T36] kauditd_printk_skb: 5 callbacks suppressed
+[ 1619.432953][   T36] audit: type=1334 audit(1798036944.707:227): prog-id=97 op=LOAD
+[ 1619.437166][   T36] audit: type=1334 audit(1798036944.712:228): prog-id=98 op=LOAD
+[ 1619.439013][   T36] audit: type=1334 audit(1798036944.714:229): prog-id=99 op=LOAD
+[ 1619.674648] systemd[1]: Starting Locale Service...
+[ 1620.202480] systemd[1]: Started Locale Service.
+[ 1619.993562][   T36] audit: type=1130 audit(1798036945.266:230): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-localed comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 1620.382570] systemd[2401]: Created slice User Core Session Slice.
+[ 1620.390004] systemd[2401]: Starting D-Bus User Message Bus...
+[ 1620.669373] dbus-broker-launch[2437]: [0;1;33m[0;1;38:5:185mService file '/usr/share//dbus-1/services/org.kde.dolphin.FileManager1.service' is not named after the D-Bus name 'org.freedesktop.FileManager1'.[0m
+[ 1620.699568] dbus-broker-launch[2437]: [0;1;33m[0;1;38:5:185mService file '/usr/share//dbus-1/services/org.kde.plasma.Notifications.service' is not named after the D-Bus name 'org.freedesktop.Notifications'.[0m
+[ 1620.715872] dbus-broker-launch[2437]: Policy to allow eavesdropping in /usr/share/dbus-1/session.conf +31: Eavesdropping is deprecated and ignored
+[ 1620.717782] dbus-broker-launch[2437]: Policy to allow eavesdropping in /usr/share/dbus-1/session.conf +33: Eavesdropping is deprecated and ignored
+[ 1620.725346] systemd[2401]: Started D-Bus User Message Bus.
+[ 1620.772807] dbus-broker-launch[2437]: Ready
+[ 1620.827971] systemd[2401]: [0;1;39mReload requested from client PID 2411 ('startplasma-way')...[0m
+[ 1620.830640] systemd[2401]: Reloading...
+[ 1621.557710] systemd[2401]: Reloading finished in 712 ms.
+[ 1621.690305] systemd[2401]: Created slice Slice /app/dbus-:1.2-org.kde.KSplash.
+[ 1621.705948] systemd[2401]: Started dbus-:1.2-org.kde.KSplash@0.service.
+[ 1621.785952] systemd[2401]: [0;1;33m[0;1;38:5:185m/run/user/1000/systemd/generator.late/app-mslm\x2dglass\x2dprofile@autostart.service:14: Ignoring unknown escape sequences: "[ -f \$HOME/.config/mslm/glass ] || /usr/bin/mslm-glass auto"[0m
+[ 1621.911172] systemd[2401]: Created slice User Background Tasks Slice.
+[ 1621.925827] systemd[2401]: Starting KDE Wayland Compositor...
+[ 1621.947387] systemd[2401]: Starting User folders update...
+[ 1622.188365] systemd[2401]: Finished User folders update.
+[ 1622.199454] systemd[2401]: Reached target Session services which should run early before the graphical session is brought up.
+[ 1622.232295] systemd[2401]: Started KDE Wayland Compositor.
+[ 1622.250797] systemd[2401]: Starting KDE Daemon 6...
+[ 1622.270279] systemd[2401]: Starting KDE Session Management Server...
+[ 1622.300348] systemd[2401]: Starting Splash screen shown during boot...
+[ 1623.238338] systemd[2401]: Started KDE Session Management Server.
+[ 1623.253832] systemd[2401]: Starting KDE Plasma Workspace...
+[ 1624.630359] kwin_wayland[2449]: No backend specified, automatically choosing drm
+[ 1625.175367] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mquerying vulkan devices failed: "ErrorInitializationFailed"[0m
+[ 1625.837326] kwin_wayland_wrapper[2449]: pci id for fd 33: 1234:1111, driver (null)
+[ 1625.858420] kwin_wayland_wrapper[2449]: pci id for fd 34: 1234:1111, driver (null)
+[ 1625.870902] kwin_wayland_wrapper[2449]: pci id for fd 35: 1234:1111, driver (null)
+[ 1625.893509] kwin_wayland_wrapper[2449]: pci id for fd 34: 1234:1111, driver (null)
+[ 1625.905973] kwin_wayland_wrapper[2449]: pci id for fd 35: 1234:1111, driver (null)
+[ 1628.187127] systemd[2401]: Started PipeWire Multimedia Service.
+[ 1628.241836] systemd[2401]: Started Multimedia Service Session Manager.
+[ 1628.851145] pipewire[2470]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown[0m
+[ 1628.868137] pipewire[2470]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit does not give us MaxRealtimePriority, using 1[0m
+[ 1628.869295] pipewire[2470]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown[0m
+[ 1628.875575] pipewire[2470]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit does not give us MinNiceLevel, using 0[0m
+[ 1628.876430] pipewire[2470]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown[0m
+[ 1628.880600] pipewire[2470]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit does not give us RTTimeUSecMax, using -1[0m
+[ 1629.728538] wireplumber[2472]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown[0m
+[ 1629.759098] wireplumber[2472]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit does not give us MaxRealtimePriority, using 1[0m
+[ 1629.763298] wireplumber[2472]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown[0m
+[ 1629.765948] wireplumber[2472]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit does not give us MinNiceLevel, using 0[0m
+[ 1629.769337] wireplumber[2472]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown[0m
+[ 1629.770383] wireplumber[2472]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit does not give us RTTimeUSecMax, using -1[0m
+[ 1631.401801] systemd[2401]: Starting KActivityManager Activity manager Service...
+[ 1631.582318] systemd[2401]: Started KDE Daemon 6.
+[ 1632.690224] systemd[2401]: Started KDE Plasma Workspace.
+[ 1632.701472] systemd[2401]: Reached target KDE Plasma Workspace Core.
+[ 1632.742425] systemd[2401]: Started Proxies GTK DBus menus to a Plasma readable format.
+[ 1632.775847] systemd[2401]: Started KAccess.
+[ 1632.795248] systemd[2401]: Starting KDE PolicyKit Authentication Agent...
+[ 1632.831803] systemd[2401]: Starting Powerdevil...
+[ 1632.848167] systemd[2401]: Started Handle legacy xembed system tray icons.
+[ 1635.583566] kwin_wayland_wrapper[2501]: linux_dmabuf_feedback.main_device: Failed to fetch DRM device
+[ 1635.586985] kwin_wayland_wrapper[2501]: linux_dmabuf_feedback.tranche_target_device: Failed to fetch DRM device
+[ 1635.587898] kwin_wayland_wrapper[2501]: linux_dmabuf_feedback.tranche_target_device: Failed to fetch DRM device
+[ 1635.590357] kwin_wayland_wrapper[2501]: linux_dmabuf_feedback.tranche_target_device: Failed to fetch DRM device
+[ 1635.590773] kwin_wayland_wrapper[2501]: No main linux-dmabuf device advertised by compositor
+[ 1635.592964] kwin_wayland_wrapper[2501]: EGL setup failed, disabling glamor
+[ 1635.593657] kwin_wayland_wrapper[2501]: Failed to initialize glamor, falling back to sw
+[ 1635.702918] wireplumber[2472]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown[0m
+[ 1635.709456] wireplumber[2472]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit does not give us MaxRealtimePriority, using 1[0m
+[ 1635.710332] wireplumber[2472]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown[0m
+[ 1635.712660] wireplumber[2472]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit does not give us MinNiceLevel, using 0[0m
+[ 1635.713406] wireplumber[2472]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown[0m
+[ 1635.716842] wireplumber[2472]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit does not give us RTTimeUSecMax, using -1[0m
+[ 1635.879894] systemd[2401]: Started KDE PolicyKit Authentication Agent.
+[ 1636.341797] org_kde_powerdevil[2499]: [0;1;39mStarting libddcutil. library built Not set at Not set. stdout_stderr_redirected=true[0m
+[ 1636.928362] kwin_wayland_wrapper[2519]: The XKEYBOARD keymap compiler (xkbcomp) reports:
+[ 1636.933302] kwin_wayland_wrapper[2519]: > Warning:          Unsupported maximum keycode 709, clipping.
+[ 1636.934182] kwin_wayland_wrapper[2519]: >                   X11 cannot support keycodes above 255.
+[ 1636.938286] kwin_wayland_wrapper[2519]: > Warning:          Virtual modifier Hyper multiply defined
+[ 1636.938971] kwin_wayland_wrapper[2519]: >                   Using 0, ignoring 0
+[ 1636.941770] kwin_wayland_wrapper[2519]: > Warning:          Virtual modifier ScrollLock multiply defined
+[ 1636.942463] kwin_wayland_wrapper[2519]: >                   Using 0, ignoring 0
+[ 1636.942783] kwin_wayland_wrapper[2519]: Errors from xkbcomp are not fatal to the X server
+[ 1637.485709] systemd[2401]: Starting Accessibility services bus...
+[ 1638.776738] systemd[2401]: Started Accessibility services bus.
+[ 1639.279850] systemd[2401]: Started KActivityManager Activity manager Service.
+[ 1639.480478] dbus-broker-launch[2535]: Ready
+[ 1641.002406] systemd[2401]: Started PipeWire PulseAudio.
+[ 1641.969954] pipewire-pulse[2549]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown[0m
+[ 1641.974850] pipewire-pulse[2549]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit does not give us MaxRealtimePriority, using 1[0m
+[ 1641.975789] pipewire-pulse[2549]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown[0m
+[ 1641.979427] pipewire-pulse[2549]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit does not give us MinNiceLevel, using 0[0m
+[ 1641.980171] pipewire-pulse[2549]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown[0m
+[ 1641.988619] pipewire-pulse[2549]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit does not give us RTTimeUSecMax, using -1[0m
+[ 1642.329958] org_kde_powerdevil[2499]: [0;1;39mStarting. library built Not set at Not set, library_initialized=false, libopts=|(null)|[0m
+[ 1642.331914] org_kde_powerdevil[2499]: [0;1;39mInitializing libddcutil.  ddcutil version: 3.0.2, shared library: /usr/lib/libddcutil.so.5.6.2[0m
+[ 1642.334716] org_kde_powerdevil[2499]: [0;1;39m                          library built Not set at Not set. stdout_stderr_redirected=true[0m
+[ 1642.335613] org_kde_powerdevil[2499]: [0;1;39m[  2499][  5.996242] Options passed from client:[0m
+[ 1642.341164] org_kde_powerdevil[2499]: [0;1;39m[  2499][  6.002544] Applying combined libddcutil options:[0m
+[ 1642.674728] systemd[2401]: Created slice Slice /app/dbus-:1.22-org.a11y.atspi.Registry.
+[ 1642.695115] systemd[2401]: Started dbus-:1.22-org.a11y.atspi.Registry@0.service.
+[ 1642.862901] wireplumber[2472]: [0;1;33m[0;1;38:5:185mspa.bluez5: BlueZ system service is not available[0m
+[ 1643.121951] org_kde_powerdevil[2499]: [0;1;39mLibrary initialization complete.[0m
+[ 1643.127307] org_kde_powerdevil[2499]: [0;1;39m[  2499][  6.789620] (ddca_start_watch_displays     ) Starting ddca_start_watch_displays()[0m
+[ 1643.130266] org_kde_powerdevil[2499]: Watching for DPMS state changes unimplemented
+[ 1643.131294] org_kde_powerdevil[2499]: [0;1;33m[0;1;38:5:185m[  2499] Watching for DPMS state changes unimplemented[0m
+[ 1643.172331] org_kde_powerdevil[2499]: [0;1;39m[  2499][  6.832740] (dw_start_watch_displays       ) skip_settling_pauses = false[0m
+[ 1643.182396] org_kde_powerdevil[2499]: [0;1;39m[  2499][  6.842753] (dw_start_watch_displays       ) Watching for display connection changes, resolved watch mode = Watch_Mode_Udev, poll loop interval = 500 millisec[0m
+[ 1643.187218] org_kde_powerdevil[2499]: [0;1;39m[  2499][  6.846436] (dw_start_watch_displays       )                                          initial_stabilization_millisec: 0,  stabilization_poll_millisec: 100[0m
+[ 1643.188118] org_kde_powerdevil[2499]: [0;1;39m[  2499][  6.849236] (dw_start_watch_displays       ) libddcutil recheck thread 0x56168b33a410 started[0m
+[ 1643.192340] org_kde_powerdevil[2499]: [0;1;39m[  2499][  6.854733] (dw_start_watch_displays       ) libddcutil watch thread 0x56168b2bdfc0 started[0m
+[ 1643.195367] org_kde_powerdevil[2499]: [0;1;39m[  2499][  6.857735] (ddca_start_watch_displays     ) Done     ddca_start_watch_displays returning OK - OK(0): success[0m
+[ 1643.200192] org_kde_powerdevil[2499]: [0;1;33m[0;1;38:5:185m[  2499][  6.861720] (ddca_get_display_refs         ) Called with include_invalid_displays=false[0m
+[ 1643.200938] org_kde_powerdevil[2499]: [0;1;33m[0;1;38:5:185m[  2499][  6.862025] (ddca_get_display_refs         ) Returning DDCA_Display_Ref list:[0m
+[ 1643.307179] systemd[1]: Started dbus-:1.4-org.kde.powerdevil.discretegpuhelper@1.service.
+[ 1643.097491][   T36] audit: type=1130 audit(1798036968.369:231): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=dbus-:1.4-org.kde.powerdevil.discretegpuhelper@1 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 1643.787627] systemd[1]: Started dbus-:1.4-org.kde.powerdevil.chargethresholdhelper@1.service.
+[ 1643.574038][   T36] audit: type=1130 audit(1798036968.849:232): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=dbus-:1.4-org.kde.powerdevil.chargethresholdhelper@1 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 1644.277176] systemd[1]: Started dbus-:1.4-org.kde.powerdevil.backlighthelper@1.service.
+[ 1644.064706][   T36] audit: type=1130 audit(1798036969.340:233): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=dbus-:1.4-org.kde.powerdevil.backlighthelper@1 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 1644.460499] backlighthelper[2574]: [0;1;33m[0;1;38:5:185mno kernel backlight interface found[0m
+[ 1644.623481] org_kde_powerdevil[2499]: [0;1;33m[0;1;38:5:185morg.kde.powerdevil.chargethresholdhelper.getthreshold failed "Charge thresholds are not supported by the kernel for this hardware"[0m
+[ 1644.693592] at-spi2-registryd[2559]: SpiRegistry daemon is running with well-known name - org.a11y.atspi.Registry
+[ 1644.697228] org_kde_powerdevil[2499]: [0;1;33m[0;1;38:5:185morg.kde.powerdevil.backlighthelper.brightness failed -1[0m
+[ 1644.990554] wireplumber[2472]: [0;1;39mwp-device: SPA handle 'api.libcamera.enum.manager' could not be loaded: لا يوجد ملف أو دليل بهذا الاسم[0m
+[ 1644.996320] wireplumber[2472]: [0;1;39ms-monitors-libcamera: PipeWire's libcamera SPA plugin is missing or broken. Some camera types may not be supported.[0m
+[ 1647.360670] systemd[2401]: Started Powerdevil.
+[ 1647.371514] systemd[2401]: Reached target KDE Plasma Workspace.
+[ 1647.380210] systemd[2401]: Reached target Current graphical user session.
+[ 1647.384811] systemd[2401]: Reached target plasma-workspace-wayland.target.
+[ 1647.411256] systemd[2401]: Starting MSLM glass profile...
+[ 1647.445598] systemd[2401]: Starting MSLM startup salawat...
+[ 1647.485124] systemd[2401]: Starting MSLM Welcome back...
+[ 1647.524845] systemd[2401]: Starting MSLM welcome...
+[ 1647.579506] systemd[2401]: Starting Muslim first run...
+[ 1647.631134] systemd[2401]: Starting Plasma Session Restore...
+[ 1647.669955] systemd[2401]: Starting KDE Session Restoration...
+[ 1647.719228] systemd[2401]: Starting KDE Startup Sound...
+[ 1647.766728] systemd[2401]: Starting Portal service...
+[ 1648.186654] systemd[2401]: Starting Baloo File Indexer Daemon...
+[ 1648.277196] systemd[2401]: Started MSLM glass profile.
+[ 1648.375373] systemd[2401]: Started MSLM startup salawat.
+[ 1648.379237] systemd[2401]: Started MSLM welcome.
+[ 1648.442559] systemd[2401]: Finished KDE Session Restoration.
+[ 1648.608300] org_kde_powerdevil[2499]: [0;1;33m[0;1;38:5:185morg.kde.powerdevil.chargethresholdhelper.getthreshold failed "Charge thresholds are not supported by the kernel for this hardware"[0m
+[ 1648.763982] systemd[2401]: Started MSLM Welcome back.
+[ 1648.861547] systemd[2401]: Started Muslim first run.
+[ 1648.947525] systemd[2401]: Started Plasma Session Restore.
+[ 1648.957507] systemd[2401]: Reached target Startup of XDG autostart applications.
+[ 1649.705421] systemd[2401]: Finished KDE Startup Sound.
+[ 1650.418710] systemd[1]: systemd-localed.service: Deactivated successfully.
+[ 1650.207315][   T36] audit: type=1131 audit(1798036975.483:234): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-localed comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 1650.359328][   T36] audit: type=1334 audit(1798036975.635:235): prog-id=99 op=UNLOAD
+[ 1650.359472][   T36] audit: type=1334 audit(1798036975.635:236): prog-id=98 op=UNLOAD
+[ 1650.361624][   T36] audit: type=1334 audit(1798036975.635:237): prog-id=97 op=UNLOAD
+[ 1650.856788] systemd[2401]: kde-baloo.service: Skipped due to 'exec-condition'.
+[ 1650.861895] systemd[2401]: Condition check resulted in Baloo File Indexer Daemon being skipped.
+[ 1652.575000] systemd[2401]: Starting sandboxed app permission store...
+[ 1653.062771] kded6[2451]: [0;1;33m[0;1;38:5:185mNo object for name "@DEFAULT_SOURCE@" returning nullptr[0m
+[ 1653.548467] systemd[2401]: Started sandboxed app permission store.
+[ 1654.080658] systemd[1]: dbus-:1.4-org.kde.powerdevil.discretegpuhelper@1.service: Deactivated successfully.[ 1653.869213][   T36] audit: type=1131 audit(1798036979.143:238): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=dbus-:1.4-org.kde.powerdevil.discretegpuhelper@1 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+
+[ 1654.146757] systemd[2401]: Starting flatpak document portal service...
+[ 1654.830638] sh[2592]: light
+[ 1654.838310] systemd[2401]: app-mslm\x2dglass\x2dprofile@autostart.service: Consumed 1.724s CPU time over 7.427s wall clock time, 32.7M memory peak.
+[ 1655.068814] systemd[1]: dbus-:1.4-org.kde.powerdevil.backlighthelper@1.service: Deactivated successfully.
+[ 1654.861143][   T36] audit: type=1131 audit(1798036980.136:239): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=dbus-:1.4-org.kde.powerdevil.backlighthelper@1 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 1656.065357] systemd[2401]: Started flatpak document portal service.
+[ 1656.987424] systemd[2401]: Starting Xdg Desktop Portal For KDE...
+[ 1658.511848] systemd[2401]: app-mslm\x2dwelcome\x2dback@autostart.service: Consumed 1.920s CPU time over 11.017s wall clock time, 8.2M memory peak.
+[ 1658.892916] systemd[2401]: Started Xdg Desktop Portal For KDE.
+[ 1658.879896][   T36] audit: type=1131 audit(1798036984.156:240): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=dbus-:1.4-org.kde.powerdevil.chargethresholdhelper@1 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 1659.096925] systemd[1]: dbus-:1.4-org.kde.powerdevil.chargethresholdhelper@1.service: Deactivated successfully.
+[ 1659.743287] /usr/lib/xdg-desktop-portal[2600]: [0;1;33m[0;1;38:5:185mFailed to load RealtimeKit property: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable[0m
+[ 1659.749362] /usr/lib/xdg-desktop-portal[2600]: [0;1;33m[0;1;38:5:185mFailed to load RealtimeKit property: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable[0m
+[ 1659.754551] /usr/lib/xdg-desktop-portal[2600]: [0;1;33m[0;1;38:5:185mFailed to load RealtimeKit property: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable[0m
+[ 1660.137713] systemd[2401]: Created slice Slice /app/dbus-:1.2-org.freedesktop.impl.portal.desktop.kwallet.
+[ 1660.161095] systemd[2401]: Started dbus-:1.2-org.freedesktop.impl.portal.desktop.kwallet@0.service.
+[ 1660.278788] systemd[2401]: Started Portal service.
+[ 1660.484887] polkit-kde-authentication-agent-1[2498]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: Unable to open /proc/2498/root")[0m
+[ 1660.686962] plasmashell[2456]: [0;1;33m[0;1;38:5:185mMember visible of the object PlasmaQuick::Dialog overrides a member of the base object. Consider renaming it or adding final or override specifier[0m
+[ 1660.776630] kactivitymanagerd[2489]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: App info not found for 'org.kde.ActivityManager'")[0m
+[ 1660.794432] xembedsniproxy[2500]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: App info not found for 'org.kde.xembedsniproxy'")[0m
+[ 1661.635853] gmenudbusmenuproxy[2496]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: App info not found for 'org.kde.gmenudbusmenuproxy'")[0m
+[ 1661.654564] org_kde_powerdevil[2499]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: App info not found for 'org.kde.org_kde_powerdevil'")[0m
+[ 1661.838139] kded6[2451]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: Connection already associated with an application ID")[0m
+[ 1661.868516] xembedsniproxy[2500]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: App info not found for 'org.kde.xembedsniproxy'")[0m
+[ 1661.911679] kaccess[2497]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: Connection already associated with an application ID")[0m
+[ 1661.926826] gmenudbusmenuproxy[2496]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: App info not found for 'org.kde.gmenudbusmenuproxy'")[0m
+[ 1661.942398] kactivitymanagerd[2489]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: App info not found for 'org.kde.ActivityManager'")[0m
+[ 1661.996903] org_kde_powerdevil[2499]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: Connection already associated with an application ID")[0m
+[ 1662.008530] polkit-kde-authentication-agent-1[2498]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: Unable to open /proc/2498/root")[0m
+[ 1662.027483] xdg-desktop-portal-kde[2693]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: Connection already associated with an application ID")[0m
+[ 1662.377862] systemd[2401]: [0;1;33m[0;1;38:5:185mplasma-ksplash.service: start operation timed out. Terminating.[0m
+[ 1662.657987] systemd[2401]: [0;1;33m[0;1;38:5:185mplasma-ksplash.service: Main process exited, code=killed, status=15/TERM[0m
+[ 1662.667681] systemd[2401]: [0;1;33m[0;1;38:5:185mplasma-ksplash.service: Failed with result 'timeout'.[0m
+[ 1662.687621] systemd[2401]: [0;1;31mFailed to start Splash screen shown during boot.[0m
+[ 1662.698128] systemd[2401]: plasma-ksplash.service: Consumed 8.284s CPU time over 40.372s wall clock time, 103.8M memory peak.
+[ 1666.204419] plasmashell[2456]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: Connection already associated with an application ID")[0m
+[ 1688.128240] systemd[2401]: app-muslim\x2dfirst\x2drun@autostart.service: Consumed 8.071s CPU time over 40.531s wall clock time, 16.5M memory peak.
+[ 1915.980469][   T36] audit: type=1103 audit(1798037241.257:241): pid=2777 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 1915.987237][   T36] audit: type=1006 audit(1798037241.263:242): pid=2777 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=7 res=1
+[ 1915.989020][   T36] audit: type=1300 audit(1798037241.263:242): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7ffeae1a4460 a2=4 a3=0 items=0 ppid=1 pid=2777 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=7 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 1915.994071][   T36] audit: type=1327 audit(1798037241.263:242): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 1916.256886] runuser[2777]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 1916.163511][   T36] audit: type=1105 audit(1798037241.440:243): pid=2777 uid=0 auid=1000 ses=7 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 1957.433410] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2008.843128][   T36] audit: type=1106 audit(1798037334.120:244): pid=2777 uid=0 auid=1000 ses=7 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2008.843788][   T36] audit: type=1104 audit(1798037334.120:245): pid=2777 uid=0 auid=1000 ses=7 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2009.062638] runuser[2777]: pam_unix(runuser:session): session closed for user muslim
+[ 2016.944440][   T36] audit: type=1103 audit(1798037342.222:246): pid=2837 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2016.948380][   T36] audit: type=1006 audit(1798037342.226:247): pid=2837 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=8 res=1
+[ 2016.950096][   T36] audit: type=1300 audit(1798037342.226:247): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7ffca512e480 a2=4 a3=0 items=0 ppid=1 pid=2837 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=8 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 2016.950733][   T36] audit: type=1327 audit(1798037342.226:247): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 2017.189522] runuser[2837]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 2017.081301][   T36] audit: type=1105 audit(1798037342.359:248): pid=2837 uid=0 auid=1000 ses=8 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2097.071053][   T36] audit: type=1106 audit(1798037422.348:249): pid=2837 uid=0 auid=1000 ses=8 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2097.071192][   T36] audit: type=1104 audit(1798037422.349:250): pid=2837 uid=0 auid=1000 ses=8 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2097.293547] runuser[2837]: pam_unix(runuser:session): session closed for user muslim
+[ 2105.124019][   T36] audit: type=1103 audit(1798037430.400:251): pid=2880 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2105.124133][   T36] audit: type=1006 audit(1798037430.401:252): pid=2880 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=9 res=1
+[ 2105.124161][   T36] audit: type=1300 audit(1798037430.401:252): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7ffcad94e2b0 a2=4 a3=0 items=0 ppid=1 pid=2880 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=9 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 2105.126040][   T36] audit: type=1327 audit(1798037430.401:252): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 2105.370929] runuser[2880]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 2105.211157][   T36] audit: type=1105 audit(1798037430.489:253): pid=2880 uid=0 auid=1000 ses=9 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2185.252141][   T36] audit: type=1106 audit(1798037510.529:254): pid=2880 uid=0 auid=1000 ses=9 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2185.252275][   T36] audit: type=1104 audit(1798037510.529:255): pid=2880 uid=0 auid=1000 ses=9 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2185.483695] runuser[2880]: pam_unix(runuser:session): session closed for user muslim
+[ 2193.375114][   T36] audit: type=1103 audit(1798037518.652:256): pid=2928 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2193.381456][   T36] audit: type=1006 audit(1798037518.658:257): pid=2928 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=10 res=1
+[ 2193.381533][   T36] audit: type=1300 audit(1798037518.658:257): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7ffdd7da4530 a2=4 a3=0 items=0 ppid=1 pid=2928 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=10 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 2193.381562][   T36] audit: type=1327 audit(1798037518.658:257): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 2193.631541] runuser[2928]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 2193.491758][   T36] audit: type=1105 audit(1798037518.769:258): pid=2928 uid=0 auid=1000 ses=10 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2273.551699][   T36] audit: type=1106 audit(1798037598.828:259): pid=2928 uid=0 auid=1000 ses=10 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2273.551816][   T36] audit: type=1104 audit(1798037598.828:260): pid=2928 uid=0 auid=1000 ses=10 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2273.774745] runuser[2928]: pam_unix(runuser:session): session closed for user muslim

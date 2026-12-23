@@ -20,3 +20,16 @@
 06-login-vt1.png mean=0.007 BLACK after chvt 1
 06-login-vt2.png mean=0.000 BLACK after chvt 2
 06-login-vt7.png mean=0.000 BLACK after chvt 7
+03-desktop-again-1.png mean=0.000 BLACK session after sddm restart
+03-desktop-again-2.png mean=0.000 BLACK session after sddm restart
+03-desktop-again-3.png mean=0.000 BLACK session after sddm restart
+03-desktop-again-4.png mean=0.000 BLACK session after sddm restart
+03-desktop-again-5.png mean=0.000 BLACK session after sddm restart
+05-system-settings.png mean=0.429 visible System Settings home
+05-system-settings-later.png mean=0.429 visible later frame, same app
+05-settings-icons.png mean=0.452 visible Settings > Icons
+05-settings-icons-later.png mean=0.452 visible later frame, same app
+05-settings-appearance.png mean=0.432 visible Settings > Global theme
+05-settings-appearance-later.png mean=0.432 visible later frame, same app
+05-settings-about.png mean=0.444 visible Settings > About this system
+05-settings-about-later.png mean=0.444 visible later frame, same app
