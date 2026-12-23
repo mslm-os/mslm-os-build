@@ -161,6 +161,16 @@ write_index()
 def run(c, wait=3):
     send(c); time.sleep(wait)
 
+def await_marker(start, marker, limit=210):
+    """Serial output on a TCG guest can land a minute or more after run() returns, so wait for the marker
+    itself instead of trusting the sleep. Returns everything the console said since `start`."""
+    end = time.time() + limit
+    while time.time() < end:
+        t = text()[start:]
+        if marker in t: return t
+        time.sleep(3)
+    return text()[start:]
+
 def HTTP(path):
     # python3 is in the image (mslm-app and mslm-store are python), curl is not guaranteed: use it for the check
     return ("python3 -c 'import urllib.request as u;print(\"HTTP=%d\"%u.urlopen(\"http://127.0.0.1:17878" + path + "\",timeout=10).status)' 2>&1 | tail -1")
@@ -269,14 +279,14 @@ if shell_ok:
         run("echo AWWAB_CLEAN; pkill -u muslim -f mslm-app; pkill -u muslim firefox; sleep 4; ss -ltn | grep 17878 || echo PORT_FREE; echo AWWAB_CLEAN_END", 12)
         _r0 = text()
         run("echo AWWAB_LAUNCH; R=$(grep -m1 '^Exec=' /usr/share/applications/mslm-awwab.desktop | cut -d= -f2- | sed 's/ *%[a-zA-Z]//g'); echo AWWAB_EXEC=$R; " + E + " sh -c \"$R\" >/tmp/awwab.out 2>&1 & echo AWWAB_LAUNCHED", 10)
-        run("echo AWWAB_SRV; for i in $(seq 1 25); do ss -ltn | grep -q 17878 && break; sleep 2; done; ss -ltn | grep 17878 || echo AWWAB_NO_SERVER; pgrep -af mslm-app | cut -c1-160; " + HTTP("/awwab/index.html") + "; echo '--log--'; tail -5 /tmp/mslm-app.log 2>&1; echo '--out--'; head -8 /tmp/awwab.out 2>&1; echo AWWAB_SRV_END", 60)
-        _rout = text()[len(_r0):]
+        run("echo AWWAB_SRV; for i in $(seq 1 25); do ss -ltn | grep -q 17878 && break; sleep 2; done; ss -ltn | grep 17878 || echo AWWAB_NO_SERVER; pgrep -af mslm-app | cut -c1-160; " + HTTP("/awwab/index.html") + "; echo '--log--'; tail -5 /tmp/mslm-app.log 2>&1; echo '--out--'; head -8 /tmp/awwab.out 2>&1; echo AWWAB_SRV_END", 20)
+        _rout = await_marker(len(_r0), "AWWAB_SRV_END")
         if "AWWAB_NO_SERVER" in _rout or "HTTP=200" not in _rout:
             q.mouse(); q.shot("30-awwab-FAILED", "awwab did not serve on 17878")
             publish("awwab failed")
             log("AWWAB FAILED: awwab/index.html did not answer 200 on 127.0.0.1:17878. " + _rout[-1200:])
             q.stop(); write_index(); sys.exit(1)
-        for k in range(9):
+        for k in range(12):
             time.sleep(20); q.mouse(); q.shot(f"30-awwab-{k:02d}", f"awwab from its desktop entry +{(k+1)*20}s")
             run(f"/tmp/wp.sh awwab {(k+1)*20}", 6)
         run("echo AWWAB_OUT; pgrep -af 'mslm-app|awwab' | cut -c1-200; ss -ltn | grep 17878 || echo AWWAB_NO_SERVER; " + HTTP("/awwab/index.html") + "; head -8 /tmp/awwab.out 2>&1; echo AWWAB_OUT_END", 15)
@@ -291,8 +301,8 @@ if shell_ok:
         run("pkill -u muslim firefox; sleep 5; echo AWWAB_KILLED; pgrep -a firefox | cut -c1-80; echo AWWAB_KILLED_END", 8)
         run("X=$(grep -m1 '^Exec=' /usr/share/applications/mslm-store.desktop | cut -d= -f2- | sed 's/ *%[a-zA-Z]//g'); echo STORE_EXEC=$X; " + E + " sh -c \"$X\" >/tmp/store.log 2>&1 & echo STORE_LAUNCHED", 8)
         _s0 = text()
-        run("for i in $(seq 1 25); do ss -ltn | grep -q 17878 && break; sleep 2; done; echo STORE_SRV; ss -ltn | grep 17878 || echo STORE_NO_SERVER; pgrep -af mslm-app | cut -c1-160; " + HTTP("/store/index.html") + "; pkill -u muslim firefox; sleep 3; echo STORE_FF_CLEARED; pgrep -a firefox | cut -c1-80; echo STORE_SRV_END", 70)
-        _sout = text()[len(_s0):]
+        run("for i in $(seq 1 25); do ss -ltn | grep -q 17878 && break; sleep 2; done; echo STORE_SRV; ss -ltn | grep 17878 || echo STORE_NO_SERVER; pgrep -af mslm-app | cut -c1-160; " + HTTP("/store/index.html") + "; pkill -u muslim firefox; sleep 3; echo STORE_FF_CLEARED; pgrep -a firefox | cut -c1-80; echo STORE_SRV_END", 20)
+        _sout = await_marker(len(_s0), "STORE_SRV_END")
         if "STORE_NO_SERVER" in _sout or "HTTP=200" not in _sout:
             q.mouse(); q.shot("31-store-FAILED", "the store module did not serve on 17878")
             publish("store failed")
