@@ -1921,7 +1921,7 @@ ColorScheme=MSLMGreenGold
 [kdeglobals][KDE]
 widgetStyle=Breeze
 [kdeglobals][Icons]
-Theme=MSLM
+Theme=breeze
 [plasmarc][Theme]
 name=mslm-glass
 XEOF
@@ -1949,14 +1949,17 @@ cat >> $A/etc/xdg/kdeglobals <<'XEOF'
 LookAndFeelPackage=org.mslm.glass
 
 [Icons]
-Theme=MSLM
+Theme=breeze
 XEOF
-# MSLM is the active icon theme for Qt and GTK; index.theme inherits breeze,hicolor so undrawn names still resolve
+# Breeze is the active icon theme for Qt and GTK. The MSLM theme stays installed (44 drawn icons) but is not
+# the default: on a real boot with Theme=MSLM every icon came out as a generic page, including names that
+# Breeze definitely has, so the inherit chain did not resolve. Breeze + hicolor does, and our mslm-* icons
+# are in hicolor, so they still show.
 mkdir -p $A/etc/gtk-3.0 $A/etc/gtk-4.0 $A/home/muslim/.config/gtk-3.0 $A/home/muslim/.config/gtk-4.0
-printf '[Settings]\ngtk-icon-theme-name=MSLM\n' > $A/etc/gtk-3.0/settings.ini
-printf '[Settings]\ngtk-icon-theme-name=MSLM\n' > $A/etc/gtk-4.0/settings.ini
-printf '[Settings]\ngtk-icon-theme-name=MSLM\n' > $A/home/muslim/.config/gtk-3.0/settings.ini
-printf '[Settings]\ngtk-icon-theme-name=MSLM\n' > $A/home/muslim/.config/gtk-4.0/settings.ini
+printf '[Settings]\ngtk-icon-theme-name=breeze\n' > $A/etc/gtk-3.0/settings.ini
+printf '[Settings]\ngtk-icon-theme-name=breeze\n' > $A/etc/gtk-4.0/settings.ini
+printf '[Settings]\ngtk-icon-theme-name=breeze\n' > $A/home/muslim/.config/gtk-3.0/settings.ini
+printf '[Settings]\ngtk-icon-theme-name=breeze\n' > $A/home/muslim/.config/gtk-4.0/settings.ini
 # ---- Fonts per Azure's font note (FORK BRANCH, UNTESTED, additive): DejaVu Sans 10 pt UI, DejaVu Sans Mono, window titles bold,
 # Arabic text prefers Noto Sans Arabic (both from ttf-dejavu / noto-fonts, already installed above). Never checked on a real display.
 cat >> $A/etc/xdg/kdeglobals <<'FEOF'
@@ -1983,7 +1986,7 @@ cat > $A/etc/fonts/conf.d/61-mslm-arabic.conf <<'FEOF'
   <alias><family>monospace</family><prefer><family>DejaVu Sans Mono</family></prefer></alias>
 </fontconfig>
 FEOF
-grep -q '^Theme=MSLM$' $A/etc/xdg/kdeglobals && echo "MSLM ICONS: kdeglobals Theme=MSLM, gtk3+gtk4 set, $(find $A/usr/share/icons/MSLM -type f | wc -l) files, inherits $(sed -n 's/^Inherits=//p' $A/usr/share/icons/MSLM/index.theme)"
+grep -q '^Theme=breeze$' $A/etc/xdg/kdeglobals && echo "MSLM ICONS: kdeglobals Theme=breeze, gtk3+gtk4 set, MSLM theme installed with $(find $A/usr/share/icons/MSLM -type f | wc -l) drawn icons (not the default), mslm-* icons in hicolor: $(find $A/usr/share/icons/hicolor -name 'mslm-*\.png' | wc -l)"
 printf '[Theme]\nname=mslm-glass\n' > $A/etc/xdg/plasmarc
 # KWin: blur on, compositing on (glass profile script adjusts per machine)
 cat > $A/etc/xdg/kwinrc <<'XEOF'
