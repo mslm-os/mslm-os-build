@@ -282,7 +282,9 @@ if shell_ok:
         run("echo AWWAB_LAUNCH; R=$(grep -m1 '^Exec=' /usr/share/applications/mslm-awwab.desktop | cut -d= -f2- | sed 's/ *%[a-zA-Z]//g'); echo AWWAB_EXEC=$R; " + E + " sh -c \"$R\" >/tmp/awwab.out 2>&1 & echo AWWAB_LAUNCHED", 10)
         run("echo AWWAB_SRV; for i in $(seq 1 25); do ss -ltn | grep -q 17878 && break; sleep 2; done; ss -ltn | grep 17878 || echo AWWAB_NO_SERVER; pgrep -af mslm-app | cut -c1-160; " + HTTP("/awwab/index.html") + "; echo '--log--'; tail -5 /tmp/mslm-app.log 2>&1; echo '--out--'; head -8 /tmp/awwab.out 2>&1; echo AWWAB_SRV_END", 20)
         _rout = await_marker(len(_r0), "AWWAB_SRV_END")
-        if "AWWAB_NO_SERVER" in _rout or "HTTP=200" not in _rout:
+        # the console echoes the whole command, so the words AWWAB_NO_SERVER and HTTP=200 both appear in the
+        # echo; only a bare HTTP=200 line is the probe's own answer
+        if not re.search(r"^HTTP=200\s*$", _rout, re.M):
             q.mouse(); q.shot("30-awwab-FAILED", "awwab did not serve on 17878")
             publish("awwab failed")
             log("AWWAB FAILED: awwab/index.html did not answer 200 on 127.0.0.1:17878. " + _rout[-1200:])
@@ -304,7 +306,7 @@ if shell_ok:
         _s0 = text()
         run("for i in $(seq 1 25); do ss -ltn | grep -q 17878 && break; sleep 2; done; echo STORE_SRV; ss -ltn | grep 17878 || echo STORE_NO_SERVER; pgrep -af mslm-app | cut -c1-160; " + HTTP("/store/index.html") + "; pkill -u muslim firefox; sleep 3; echo STORE_FF_CLEARED; pgrep -a firefox | cut -c1-80; echo STORE_SRV_END", 20)
         _sout = await_marker(len(_s0), "STORE_SRV_END")
-        if "STORE_NO_SERVER" in _sout or "HTTP=200" not in _sout:
+        if not re.search(r"^HTTP=200\s*$", _sout, re.M):
             q.mouse(); q.shot("31-store-FAILED", "the store module did not serve on 17878")
             publish("store failed")
             log("STORE FAILED: store/index.html did not answer 200 on 127.0.0.1:17878. " + _sout[-1200:])
