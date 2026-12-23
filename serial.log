@@ -789,3 +789,1072 @@ Starting systemd-udevd version 262.3-1-arch
 M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for Rebuild …Linker Cache (1min 34s / no limit)
 M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for Rebuild …Linker Cache (1min 34s / no limit)
 M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 35s / no limit)
+M[K[    [0;31m*[0;1;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 35s / no limit)
+M[K[     [0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 36s / no limit)
+M[K[    [0;31m*[0;1;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 36s / no limit)
+M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 37s / no limit)
+M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for Rebuild …Linker Cache (1min 37s / no limit)
+M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for Rebuild …Linker Cache (1min 38s / no limit)
+M[K[[0;31m*[0;1;31m*[0m[0;31m*   [0m] A start job is running for Rebuild …Linker Cache (1min 38s / no limit)
+M[K[[0;1;31m*[0m[0;31m*    [0m] A start job is running for Rebuild …Linker Cache (1min 39s / no limit)
+M[K[[0m[0;31m*     [0m] A start job is running for Rebuild …Linker Cache (1min 39s / no limit)
+M[K[[0;1;31m*[0m[0;31m*    [0m] A start job is running for Rebuild …Linker Cache (1min 40s / no limit)
+M[K[[0;31m*[0;1;31m*[0m[0;31m*   [0m] A start job is running for Rebuild …Linker Cache (1min 40s / no limit)
+M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for Rebuild …Linker Cache (1min 41s / no limit)
+M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for Rebuild …Linker Cache (1min 41s / no limit)
+M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 42s / no limit)
+M[K[    [0;31m*[0;1;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 42s / no limit)
+M[K[     [0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 43s / no limit)
+M[K[    [0;31m*[0;1;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 43s / no limit)
+M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 44s / no limit)
+M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for Rebuild …Linker Cache (1min 44s / no limit)
+M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for Rebuild …Linker Cache (1min 45s / no limit)
+M[K[[0;31m*[0;1;31m*[0m[0;31m*   [0m] A start job is running for Rebuild …Linker Cache (1min 45s / no limit)
+M[K[[0;1;31m*[0m[0;31m*    [0m] A start job is running for Rebuild …Linker Cache (1min 46s / no limit)
+M[K[[0m[0;31m*     [0m] A start job is running for Rebuild …Linker Cache (1min 46s / no limit)
+M[K[[0;1;31m*[0m[0;31m*    [0m] A start job is running for Rebuild …Linker Cache (1min 47s / no limit)
+M[K[[0;31m*[0;1;31m*[0m[0;31m*   [0m] A start job is running for Rebuild …Linker Cache (1min 47s / no limit)
+M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for Rebuild …Linker Cache (1min 48s / no limit)
+M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for Rebuild …Linker Cache (1min 48s / no limit)
+M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 49s / no limit)
+M[K[    [0;31m*[0;1;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 49s / no limit)
+M[K[     [0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 50s / no limit)
+M[K[    [0;31m*[0;1;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 50s / no limit)
+M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 51s / no limit)
+M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for Rebuild …Linker Cache (1min 51s / no limit)
+M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for Rebuild …Linker Cache (1min 52s / no limit)
+M[K[[0;31m*[0;1;31m*[0m[0;31m*   [0m] A start job is running for Rebuild …Linker Cache (1min 52s / no limit)
+M[K[[0;1;31m*[0m[0;31m*    [0m] A start job is running for Rebuild …Linker Cache (1min 53s / no limit)
+M[K[[0m[0;31m*     [0m] A start job is running for Rebuild …Linker Cache (1min 53s / no limit)
+M[K[[0;1;31m*[0m[0;31m*    [0m] A start job is running for Rebuild …Linker Cache (1min 54s / no limit)
+M[K[[0;31m*[0;1;31m*[0m[0;31m*   [0m] A start job is running for Rebuild …Linker Cache (1min 54s / no limit)
+M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for Rebuild …Linker Cache (1min 55s / no limit)
+M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for Rebuild …Linker Cache (1min 55s / no limit)
+M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 56s / no limit)
+M[K[    [0;31m*[0;1;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 56s / no limit)
+M[K[     [0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 57s / no limit)
+M[K[    [0;31m*[0;1;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 57s / no limit)
+M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 58s / no limit)
+M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for Rebuild …Linker Cache (1min 58s / no limit)
+M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for Rebuild …Linker Cache (1min 59s / no limit)
+M[K[[0;31m*[0;1;31m*[0m[0;31m*   [0m] A start job is running for Rebuild …Linker Cache (1min 59s / no limit)
+M[K[[0;1;31m*[0m[0;31m*    [0m] A start job is running for Rebuild …mic Linker Cache (2min / no limit)
+M[K[[0m[0;31m*     [0m] A start job is running for Rebuild …mic Linker Cache (2min / no limit)
+M[K[[0;1;31m*[0m[0;31m*    [0m] A start job is running for Rebuild … Linker Cache (2min 1s / no limit)
+M[K[[0;31m*[0;1;31m*[0m[0;31m*   [0m] A start job is running for Rebuild … Linker Cache (2min 1s / no limit)
+M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for Rebuild … Linker Cache (2min 2s / no limit)
+M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for Rebuild … Linker Cache (2min 2s / no limit)
+M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for Rebuild … Linker Cache (2min 3s / no limit)
+M[K[    [0;31m*[0;1;31m*[0m] A start job is running for Rebuild … Linker Cache (2min 3s / no limit)
+M[K[     [0;31m*[0m] A start job is running for Rebuild … Linker Cache (2min 4s / no limit)
+M[K[    [0;31m*[0;1;31m*[0m] A start job is running for Rebuild … Linker Cache (2min 4s / no limit)
+M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for Rebuild … Linker Cache (2min 5s / no limit)
+M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for Rebuild … Linker Cache (2min 5s / no limit)
+M[K[[0;32m  OK  [0m] Finished [0;1;39mRebuild Dynamic Linker Cache[0m.
+[K[0;33mkauditd_printk_skb: 3 callbacks suppressed[0m
+[0;32maudit: type=1130 audit(1798059388.561:95): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=ldconfig comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'[0m
+[  160.623623] systemd[1]: Finished Rebuild Dynamic Linker Cache.
+         Starting [0;1;39mUpdate is Completed[0m...
+[  160.653729] systemd[1]: Starting Update is Completed...
+[  160.842455] systemd[1]: Finished Update is Completed.
+[[0;32m  OK  [0m] Finished [0;1;39mUpdate is Completed[0m.
+[0;32maudit: type=1130 audit(1798059388.790:96): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-update-done comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'[0m
+[  160.863748] systemd[1]: Reached target System Initialization.
+[[0;32m  OK  [0m] Reached target [0;1;39mSystem Initialization[0m.
+[[0;32m  OK  [0m] Started [0;1;39mRefresh existing PGP keys of archlinux-keyring regularly[0m.
+[  160.878960] systemd[1]: Started Refresh existing PGP keys of archlinux-keyring regularly.
+[[0;32m  OK  [0m] Started [0;1;39mDaily verification of password and group files[0m.
+[  160.883367] systemd[1]: Started Daily verification of password and group files.
+[[0;32m  OK  [0m] Started [0;1;39mDaily Cleanup of Temporary Directories[0m.
+[  160.885969] systemd[1]: Started Daily Cleanup of Temporary Directories.
+[[0;32m  OK  [0m] Reached target [0;1;39mTimer Units[0m.
+[  160.889752] systemd[1]: Reached target Timer Units.
+[[0;32m  OK  [0m] Listening on [0;1;39mD-Bus System Message Bus Socket[0m.
+[  160.906409] systemd[1]: Listening on D-Bus System Message Bus Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mGnuPG network certifi…ent daemon for /etc/pacman.d/gnupg[0m.
+[  160.916699] systemd[1]: Listening on GnuPG network certificate management daemon for /etc/pacman.d/gnupg.
+[[0;32m  OK  [0m] Listening on [0;1;39mGnuPG cryptographic a… browsers) for /etc/pacman.d/gnupg[0m.
+[  160.922268] systemd[1]: Listening on GnuPG cryptographic agent and passphrase cache (access for web browsers) for /etc/pacman.d/gnupg.
+[[0;32m  OK  [0m] Listening on [0;1;39mGnuPG cryptographic a…estricted) for /etc/pacman.d/gnupg[0m.
+[  160.927482] systemd[1]: Listening on GnuPG cryptographic agent and passphrase cache (restricted) for /etc/pacman.d/gnupg.
+[[0;32m  OK  [0m] Listening on [0;1;39mGnuPG cryptographic a…emulation) for /etc/pacman.d/gnupg[0m.
+[  160.934890] systemd[1]: Listening on GnuPG cryptographic agent (ssh-agent emulation) for /etc/pacman.d/gnupg.
+[  160.939317] systemd[1]: Listening on GnuPG cryptographic agent and passphrase cache for /etc/pacman.d/gnupg.
+[[0;32m  OK  [0m] Listening on [0;1;39mGnuPG cryptographic a…rase cache for /etc/pacman.d/gnupg[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mGnuPG public key mana…nt service for /etc/pacman.d/gnupg[0m.
+[  160.943681] systemd[1]: Listening on GnuPG public key management service for /etc/pacman.d/gnupg.
+[  160.963960] systemd[1]: Starting PC/SC Smart Card Daemon Activation Socket...
+         Starting [0;1;39mPC/SC Smart Card Daemon Activation Socket[0m...
+[[0;32m  OK  [0m] Listening on [0;1;39mAuthorization Manager Agent Helper[0m.
+[  161.098473] systemd[1]: Listening on Authorization Manager Agent Helper.
+[[0;32m  OK  [0m] Listening on [0;1;39mOpenSSH Server Socket…temd-ssh-generator, AF_UNIX Local)[0m.
+[  161.117376] systemd[1]: Listening on OpenSSH Server Socket (systemd-ssh-generator, AF_UNIX Local).
+[[0;32m  OK  [0m] Listening on [0;1;39mUser Login Management Varlink Socket[0m.
+[  161.120670] systemd[1]: Listening on User Login Management Varlink Socket.
+[  161.125986] systemd[1]: Listening on Virtual Machine and Container Registration Service Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mVirtual Machine and C…tainer Registration Service Socket[0m.
+[0;32maudit: type=1334 audit(1798059389.119:97): prog-id=61 op=LOAD[0m
+         Starting [0;1;39mD-Bus System Message Bus[0m...
+[  161.190530] systemd[1]: Starting D-Bus System Message Bus...
+[  161.196630] systemd[1]: TPM PCR Barrier (Initialization) skipped, unmet condition check ConditionSecurity=measured-os
+[[0;32m  OK  [0m] Listening on [0;1;39mPC/SC Smart Card Daemon Activation Socket[0m.
+[  161.234493] systemd[1]: Listening on PC/SC Smart Card Daemon Activation Socket.
+[  161.237775] systemd[1]: Reached target Socket Units.
+[[0;32m  OK  [0m] Reached target [0;1;39mSocket Units[0m.
+[[0;32m  OK  [0m] Started [0;1;39mD-Bus System Message Bus[0m.
+[  162.016431] systemd[1]: Started D-Bus System Message Bus.
+[0;32maudit: type=1130 audit(1798059389.976:98): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=dbus-broker comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'[0m
+[[0;32m  OK  [0m] Reached target [0;1;39mBasic System[0m.
+[  162.038997] systemd[1]: Reached target Basic System.
+[0;32maudit: type=1334 audit(1798059390.030:99): prog-id=62 op=LOAD[0m
+[0;32maudit: type=1334 audit(1798059390.038:100): prog-id=63 op=LOAD[0m
+[0;32maudit: type=1334 audit(1798059390.044:101): prog-id=64 op=LOAD[0m
+[[0;32m  OK  [0m] Started [0;1;39mEarly OOM Daemon[0m.
+[  162.213149] systemd[1]: Started Early OOM Daemon.
+[0;32maudit: type=1130 audit(1798059390.161:102): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=earlyoom comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'[0m
+[  162.229793] systemd[1]: Choose mirror from the kernel command line skipped, unmet condition check ConditionKernelCommandLine=mirror
+[0;32maudit: type=1334 audit(1798059390.228:103): prog-id=65 op=LOAD[0m
+[  162.315467] dbus-broker-launch[632]: Ready
+         Starting [0;1;39mWireless service[0m...
+[  162.320535] systemd[1]: Starting Wireless service...
+[  162.330249] systemd[1]: Screen reader service skipped, unmet condition check ConditionKernelCommandLine=accessibility=on
+         Starting [0;1;39mGenerate MSLM OS locales (once)[0m...
+[  162.374027] systemd[1]: Starting Generate MSLM OS locales (once)...
+         Starting [0;1;39mInitializes Pacman keyring[0m...
+[  162.436694] systemd[1]: Starting Initializes Pacman keyring...
+[0;32maudit: type=1334 audit(1798059390.428:104): prog-id=66 op=LOAD[0m
+         Starting [0;1;39mAuthorization Manager[0m...
+[  162.532891] systemd[1]: Starting Authorization Manager...
+         Starting [0;1;39mSSH Key Generation[0m...
+[  162.607840] systemd[1]: Starting SSH Key Generation...
+         Starting [0;1;39mHome Area Manager[0m...
+[  162.803625] systemd[1]: Starting Home Area Manager...
+         Starting [0;1;39mUser Login Management[0m...
+[  163.081533] systemd[1]: Starting User Login Management...
+[  163.089483] systemd[1]: TPM PCR Barrier (User) skipped, unmet condition check ConditionSecurity=measured-os
+[0;39mNET: Registered PF_ALG protocol family[0m
+[  164.929472] earlyoom[634]: earlyoom 1.9.0
+[  164.937411] earlyoom[634]: Notifying through D-Bus
+[  164.951176] earlyoom[634]: Will avoid killing process names that match regex '(^|/)(init|systemd|Xorg|sshd)$'
+[  164.956262] earlyoom[634]: mem total: 2897 MiB, user mem total: 2559 MiB, swap total: 1448 MiB
+[  164.961470] earlyoom[634]: sending SIGTERM when mem avail <= 10.00% and swap free <= 10.00%,
+[  164.965527] earlyoom[634]:         SIGKILL when mem avail <=  5.00% and swap free <=  5.00%
+[  165.028407] earlyoom[634]: mem avail:  2527 of  2557 MiB (98.83%), swap free: 1448 of 1448 MiB (100.00%)
+[  165.073387] systemd-homed[642]: Watching /home.
+[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] (2 of 7) A start job is running for…cales (once) (2min 10s / no limit)
+M[K[[0;32m  OK  [0m] Started [0;1;39mHome Area Manager[0m.
+[K[  165.213680] systemd[1]: Started Home Area Manager.
+[[0;32m  OK  [0m] Finished [0;1;39mHome Area Activation[0m.
+[  165.243164] systemd[1]: Finished Home Area Activation.
+[  165.359260] polkitd[639]: Started polkitd version 128
+[  166.101675] sh[643]: Generating locales...
+[  166.303180] systemd-logind[644]: New seat seat0.
+[  166.423478] systemd-logind[644]: Watching system buttons on /dev/input/event0 (Power Button)
+[  166.437696] systemd-logind[644]: Watching system buttons on /dev/input/event1 (AT Translated Set 2 keyboard)
+[  166.475576] systemd[1]: Started User Login Management.
+[[0;32m  OK  [0m] Started [0;1;39mUser Login Management[0m.
+[0;33mkauditd_printk_skb: 6 callbacks suppressed[0m
+[0;32maudit: type=1130 audit(1798059394.434:111): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-logind comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'[0m
+[  167.777823] pacman-key[683]: gpg: /etc/pacman.d/gnupg/trustdb.gpg: trustdb created
+[  167.804194] pacman-key[683]: gpg: no ultimately trusted keys found
+[[0;32m  OK  [0m] Started [0;1;39mAuthorization Manager[0m.
+[0;32maudit: type=1130 audit(1798059395.789:112): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=polkit comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'[0m
+[  167.841842] systemd[1]: Started Authorization Manager.
+         Starting [0;1;39mModem Manager[0m...
+[  167.939940] systemd[1]: Starting Modem Manager...
+[  168.423943] ssh-keygen[641]: ssh-keygen: generating new host keys: RSA ECDSA ED25519 MLDSA44-ED25519
+[  168.470965] systemd[1]: sshdgenkeys.service: Deactivated successfully.
+[[0;32m  OK  [0m] Finished [0;1;39mSSH Key Generation[0m.
+[  168.481321] systemd[1]: Finished SSH Key Generation.
+[  168.500889] systemd[1]: sshdgenkeys.service: Consumed 2.367s CPU time over 5.863s wall clock time, 3.1M memory peak.
+[0;32maudit: type=1130 audit(1798059396.435:113): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=sshdgenkeys comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'[0m
+[0;32maudit: type=1131 audit(1798059396.435:114): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=sshdgenkeys comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'[0m
+[  168.886617] ModemManager[696]: [0;1;39m<msg> ModemManager (version 1.24.2-2) starting in system bus...[0m
+[  169.681836] iwd[635]: Wireless daemon version 3.12
+[[0;32m  OK  [0m] Started [0;1;39mWireless service[0m.
+[  169.754630] systemd[1]: Started Wireless service.
+[0;32maudit: type=1130 audit(1798059397.706:115): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=iwd comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'[0m
+[[0;32m  OK  [0m] Reached target [0;1;39mNetwork[0m.
+[  169.783715] systemd[1]: Reached target Network.
+[  169.807471] iwd[635]: station: Network configuration is disabled.
+         Starting [0;1;39mOpenSSH Daemon[0m...
+[  169.856309] systemd[1]: Starting OpenSSH Daemon...
+         Starting [0;1;39mPermit User Sessions[0m...
+[  169.887452] systemd[1]: Starting Permit User Sessions...
+[  170.268324] pacman-key[739]: gpg: starting migration from earlier GnuPG versions
+[  170.445866] systemd[1]: Started GnuPG cryptographic agent and passphrase cache for /etc/pacman.d/gnupg.
+[[0;32m  OK  [0m] Started [0;1;39mGnuPG cryptographic agent …rase cache for /etc/pacman.d/gnupg[0m.
+[0;32maudit: type=1130 audit(1798059398.404:116): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=gpg-agent@etc-pacman.d-gnupg comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'[0m
+[[0;32m  OK  [0m] Finished [0;1;39mPermit User Sessions[0m.
+[  170.592984] systemd[1]: Finished Permit User Sessions.
+[0;32maudit: type=1130 audit(1798059398.540:117): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-user-sessions comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'[0m
+         Starting [0;1;39mHold until boot process finishes up[0m...
+[  170.686470] systemd[1]: Starting Hold until boot process finishes up...
+         Starting [0;1;39mTerminate Plymouth Boot Screen[0m...
+[  170.767367] systemd[1]: Starting Terminate Plymouth Boot Screen...
+[  171.048273] systemd[1]: Received SIGRTMIN+21 from PID 168 (plymouthd).
+[  171.097868] systemd[1]: Finished Hold until boot process finishes up.
+[  171.090433][   T38] audit: type=1130 audit(1798059399.049:118): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=plymouth-quit-wait comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  171.126919] systemd[1]: Finished Terminate Plymouth Boot Screen.
+[  171.119571][   T38] audit: type=1130 audit(1798059399.076:119): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=plymouth-quit comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  171.220673] systemd[1]: Started Simple Desktop Display Manager.
+[  171.214411][   T38] audit: type=1130 audit(1798059399.173:120): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=sddm comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  171.288783] gpg-agent[741]: gpg-agent[741]: directory '/etc/pacman.d/gnupg/private-keys-v1.d' created
+[  171.297349] gpg-agent[741]: gpg-agent (GnuPG) 2.4.9 starting in supervised mode.
+[  171.301421] gpg-agent[741]: using fd 3 for extra socket (/etc/pacman.d/gnupg/S.gpg-agent.extra)
+[  171.306833] gpg-agent[741]: using fd 4 for std socket (/etc/pacman.d/gnupg/S.gpg-agent)
+[  171.311689] gpg-agent[741]: using fd 5 for ssh socket (/etc/pacman.d/gnupg/S.gpg-agent.ssh)
+[  171.315315] gpg-agent[741]: using fd 6 for browser socket (/etc/pacman.d/gnupg/S.gpg-agent.browser)
+[  171.318702] gpg-agent[741]: listening on: std=4 extra=3 browser=6 ssh=5
+[  171.362973] pacman-key[739]: gpg: porting secret keys from '/etc/pacman.d/gnupg/secring.gpg' to gpg-agent
+[  171.369625] systemd[1]: Started Serial Getty on ttyS0.
+[  171.469811] systemd[1]: Started Serial Getty on ttyS1.
+[  171.500430] systemd[1]: Reached target Login Prompts.
+[  171.531389] pacman-key[739]: gpg: migration succeeded
+[  172.379994] pacman-key[637]: ==> Generating pacman master key. This may take some time.
+[  172.417906] sshd[732]: Server listening on 0.0.0.0 port 22.
+[  172.424953] sshd[732]: Server listening on :: port 22.
+[  172.414107][   T38] kauditd_printk_skb: 2 callbacks suppressed
+[  172.414167][   T38] audit: type=1130 audit(1798059400.373:123): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=sshd comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  172.438342] systemd[1]: Started OpenSSH Daemon.
+[  172.441854] systemd[1]: Reached target SSH Access Available.
+[  172.477712] pacman-key[752]: gpg: Generating pacman keyring master key...
+[  173.987875][   T38] audit: type=1130 audit(1798059401.943:124): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=ModemManager comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  173.999592] systemd[1]: Started Modem Manager.
+[  174.029850] systemd-networkd[527]: ModemManager: service is available
+[!p]104\[0m[?7h[1G[0J7[32766;32766H[6n8[!p]104\[0m[?7h[1G[0J7[32766;32766H[6n8]3008;start=9f14bb77dd064e069332c13db63822ab;user=root;hostname=mslm;machineid=a33779db867e4edc97e1ea5738da968f;bootid=1055083b0744414386d7c690bab47cb6;pid=749;pidfdid=403;comm=(agetty);servicename=serial-getty@ttyS0.service;invocationid=9aea22516b43426782eac2986aa89a7a;type=service\P+q6E616D65\[  179.800339] ModemManager[696]: [0;1;39m<msg> [base-manager] couldn't check support for device '/sys/devices/pci0000:00/0000:00:02.0': not supported by any plugin[0m
+
+MSLM OS 7.3.10-arch1-1 (ttyS0)
+
+mslm login: [  193.043156] sh[643]:   ar_EG.UTF-8... done
+[  193.994283] pacman-key[752]: gpg: directory '/etc/pacman.d/gnupg/openpgp-revocs.d' created
+[  194.482371] pacman-key[752]: gpg: revocation certificate stored as '/etc/pacman.d/gnupg/openpgp-revocs.d/E107B88B8CF099913434F9EA7229A43C73E4EED7.rev'
+[  194.486389] pacman-key[752]: gpg: Done
+[  194.564978] pacman-key[637]: ==> Updating trust database...
+[  194.651708] pacman-key[761]: gpg: marginals needed: 3  completes needed: 1  trust model: pgp
+[  194.656268] pacman-key[761]: gpg: depth: 0  valid:   1  signed:   0  trust: 0-, 0q, 0n, 0m, 0f, 1u
+[  195.217355] pacman-key[763]: ==> Appending keys from archlinux.gpg...
+[  203.169612] sh[643]:   ar_SA.UTF-8... done
+[  207.113919] sddm[747]: [0;1;33m[0;1;38:5:185mCould not setup default cursor[0m
+[  208.660269][   T38] audit: type=1100 audit(1798059436.616:125): pid=786 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:authentication grantors=pam_faillock,pam_shells,pam_permit acct="muslim" exe="/usr/lib/sddm/sddm-helper" hostname=? addr=? terminal=? res=success'
+[  208.921833][   T38] audit: type=1101 audit(1798059436.879:126): pid=786 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_access,pam_unix,pam_permit,pam_time acct="muslim" exe="/usr/lib/sddm/sddm-helper" hostname=? addr=? terminal=? res=success'
+[  208.971741][   T38] audit: type=1103 audit(1798059436.928:127): pid=786 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_faillock,pam_shells,pam_permit acct="muslim" exe="/usr/lib/sddm/sddm-helper" hostname=? addr=? terminal=? res=success'
+[  208.980688][   T38] audit: type=1006 audit(1798059436.937:128): pid=786 uid=0 old-auid=4294967295 auid=1000 tty=(none) old-ses=4294967295 ses=1 res=1
+[  208.984270][   T38] audit: type=1300 audit(1798059436.937:128): arch=c000003e syscall=1 success=yes exit=4 a0=e a1=7ffea8ab1ee0 a2=4 a3=0 items=0 ppid=747 pid=786 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=1 comm="sddm-helper" exe="/usr/lib/sddm/sddm-helper" key=(null)
+[  208.984405][   T38] audit: type=1327 audit(1798059436.937:128): proctitle=2F7573722F6C69622F7364646D2F7364646D2D68656C706572002D2D736F636B6574002F746D702F7364646D2D617574682D63386566323036382D333537612D343736372D613034642D393739393734343634393863002D2D69640031002D2D7374617274002F7573722F6C69622F706C61736D612D646275732D72756E2D73
+[  209.051440] sddm-helper[786]: pam_unix(sddm-autologin:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[  209.316799] sddm[747]: [0;1;33m[0;1;38:5:185mAuthentication information: SDDM::Auth::INFO_UNKNOWN "MSLM OS"[0m
+[  209.846395] systemd-logind[644]: New session '1' of user 'muslim' with class 'user' and type 'wayland'.
+[  209.915555] systemd[1]: Created slice User Slice of UID 1000.
+[  209.929817] systemd[1]: Starting User Runtime Directory /run/user/1000...
+[  210.233960] systemd-user-runtime-dir[788]: Successfully configured disk quota for UID 1000 on /tmp to 1.1G
+[  210.236912] systemd-user-runtime-dir[788]: Successfully configured disk quota for UID 1000 on /dev/shm to 1.1G
+[  210.266362] systemd[1]: Finished User Runtime Directory /run/user/1000.
+[  210.257953][   T38] audit: type=1130 audit(1798059438.215:129): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=user-runtime-dir@1000 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  210.312325] systemd[1]: Starting User Manager for UID 1000...
+[  210.948387][   T38] audit: type=1101 audit(1798059438.905:130): pid=791 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_access,pam_unix,pam_permit,pam_time acct="muslim" exe="/usr/lib/systemd/systemd-executor" hostname=? addr=? terminal=? res=success'
+[  210.951062][   T38] audit: type=1103 audit(1798059438.908:131): pid=791 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/lib/systemd/systemd-executor" hostname=? addr=? terminal=? res=success'
+[  210.952408][   T38] audit: type=1006 audit(1798059438.909:132): pid=791 uid=0 old-auid=4294967295 auid=1000 tty=(none) old-ses=4294967295 ses=2 res=1
+[  210.989999] (systemd)[791]: pam_unix(systemd-user:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[  211.064832] systemd-logind[644]: New session '2' of user 'muslim' with class 'manager' and type 'unspecified'.
+[  214.022523] systemd[791]: Queued start job for default target Main User Target.
+[  214.061457] systemd[791]: Created slice User Application Slice.
+[  214.066570] systemd[791]: Started Look for updates now and then.
+[  214.069455] systemd[791]: Reached target Paths.
+[  214.070619] systemd[791]: Reached target Timers.
+[  214.081761] systemd[791]: Starting D-Bus User Message Bus Socket...
+[  214.086563] systemd[791]: Listening on GnuPG network certificate management daemon.
+[  214.091884] systemd[791]: Listening on GnuPG cryptographic agent and passphrase cache (access for web browsers).
+[  214.097220] systemd[791]: Listening on GnuPG cryptographic agent and passphrase cache (restricted).
+[  214.098383] systemd[791]: Listening on GnuPG cryptographic agent (ssh-agent emulation).
+[  214.102898] systemd[791]: Listening on GnuPG cryptographic agent and passphrase cache.
+[  214.107652] systemd[791]: Listening on GnuPG public key management service.
+[  214.112334] systemd[791]: Listening on p11-kit server.
+[  214.116869] systemd[791]: Listening on PipeWire PulseAudio.
+[  214.117984] systemd[791]: Listening on PipeWire Multimedia System Sockets.
+[  214.164419] systemd[791]: Listening on Query the User Interactively for a Password.
+[  214.169901] systemd[791]: Listening on Disk Image Download Service Socket.
+[  214.209766] systemd[791]: Listening on Journal Log Access Socket.
+[  214.215313] systemd[791]: Listening on Virtual Machine and Container Registration Service Socket.
+[  214.259783] systemd[791]: Listening on Simple File System Backed Storage Provider.
+[  214.400690] systemd[791]: Listening on D-Bus User Message Bus Socket.
+[  214.406386] systemd[791]: Reached target Sockets.
+[  214.410444] systemd[791]: Reached target Basic System.
+[  214.415395] systemd[791]: Reached target Main User Target.
+[  214.421158] systemd[791]: Startup finished in 3.122s.
+[  214.417445][   T38] kauditd_printk_skb: 3 callbacks suppressed
+[  214.417523][   T38] audit: type=1130 audit(1798059442.372:134): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=user@1000 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  214.435966] systemd[1]: Started User Manager for UID 1000.
+[  214.472149] systemd[1]: Started Session 1 of User muslim.
+[  214.494992][   T38] audit: type=1105 audit(1798059442.452:135): pid=786 uid=0 auid=1000 ses=1 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/lib/sddm/sddm-helper" hostname=mslm addr=? terminal=/dev/tty1 res=success'
+[  214.525752] sddm-helper[786]: Starting Wayland user session: "/usr/share/sddm/scripts/wayland-session" "/usr/lib/plasma-dbus-run-session-if-needed /usr/bin/startplasma-wayland"
+[  219.099579][   T38] audit: type=1334 audit(1798059447.056:136): prog-id=71 op=LOAD
+[  219.103093][   T38] audit: type=1334 audit(1798059447.060:137): prog-id=72 op=LOAD
+[  219.106101][   T38] audit: type=1334 audit(1798059447.063:138): prog-id=73 op=LOAD
+[  219.149990] systemd[1]: Starting Locale Service...
+[  220.139696][   T38] audit: type=1130 audit(1798059448.097:139): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-localed comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  220.159925] systemd[1]: Started Locale Service.
+[  221.560490] systemd[791]: Created slice User Core Session Slice.
+[  221.593453] systemd[791]: Starting D-Bus User Message Bus...
+[  222.134851] dbus-broker-launch[825]: [0;1;33m[0;1;38:5:185mService file '/usr/share//dbus-1/services/org.kde.dolphin.FileManager1.service' is not named after the D-Bus name 'org.freedesktop.FileManager1'.[0m
+[  222.196472] dbus-broker-launch[825]: [0;1;33m[0;1;38:5:185mService file '/usr/share//dbus-1/services/org.kde.plasma.Notifications.service' is not named after the D-Bus name 'org.freedesktop.Notifications'.[0m
+[  222.218565] dbus-broker-launch[825]: Policy to allow eavesdropping in /usr/share/dbus-1/session.conf +31: Eavesdropping is deprecated and ignored
+[  222.224553] dbus-broker-launch[825]: Policy to allow eavesdropping in /usr/share/dbus-1/session.conf +33: Eavesdropping is deprecated and ignored
+[  222.232493] systemd[791]: Started D-Bus User Message Bus.
+[  222.323424] dbus-broker-launch[825]: Ready
+[  222.683510] systemd[791]: [0;1;39mReload requested from client PID 801 ('startplasma-way')...[0m
+[  222.691210] systemd[791]: Reloading...
+[  222.857993] sh[643]:   en_US.UTF-8... done
+[  224.340396] systemd[791]: Reloading finished in 1625 ms.
+[  224.787354] systemd[791]: Created slice Slice /app/dbus-:1.2-org.kde.KSplash.
+[  224.840331] systemd[791]: Started dbus-:1.2-org.kde.KSplash@0.service.
+[  225.097562] systemd[791]: [0;1;33m[0;1;38:5:185m/run/user/1000/systemd/generator.late/app-mslm\x2dglass\x2dprofile@autostart.service:14: Ignoring unknown escape sequences: "[ -f \$HOME/.config/mslm/glass ] || /usr/bin/mslm-glass auto"[0m
+[  225.661576] systemd[791]: Created slice User Background Tasks Slice.
+[  225.700421] systemd[791]: Starting KDE Wayland Compositor...
+[  225.750940] systemd[791]: Starting User folders update...
+[  227.227584] systemd[791]: Finished User folders update.
+[  227.247647] systemd[791]: Reached target Session services which should run early before the graphical session is brought up.
+[  227.471341] systemd[791]: Started KDE Wayland Compositor.
+[  227.512614] systemd[791]: Starting KDE Daemon 6...
+[  227.555660] systemd[791]: Starting KDE Session Management Server...
+[  227.623991] systemd[791]: Starting Splash screen shown during boot...
+[  232.028533] systemd[791]: Started KDE Session Management Server.
+[  232.114216] systemd[791]: Starting KDE Plasma Workspace...
+[  233.178572][   T38] audit: type=1100 audit(1798059461.134:140): pid=750 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:authentication grantors=pam_shells,pam_faillock,pam_permit,pam_faillock acct="root" exe="/usr/bin/login" hostname=mslm addr=? terminal=/dev/ttyS1 res=success'
+[  233.291631][   T38] audit: type=1101 audit(1798059461.248:141): pid=750 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_access,pam_unix,pam_permit,pam_time acct="root" exe="/usr/bin/login" hostname=mslm addr=? terminal=/dev/ttyS1 res=success'
+[  233.309833][   T38] audit: type=1103 audit(1798059461.267:142): pid=750 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_shells,pam_faillock,pam_permit,pam_faillock acct="root" exe="/usr/bin/login" hostname=mslm addr=? terminal=/dev/ttyS1 res=success'
+[  233.320924][   T38] audit: type=1006 audit(1798059461.275:143): pid=750 uid=0 old-auid=4294967295 auid=0 tty=ttyS1 old-ses=4294967295 ses=3 res=1
+[  233.321792][   T38] audit: type=1300 audit(1798059461.275:143): arch=c000003e syscall=1 success=yes exit=1 a0=4 a1=7ffe9f4e5a90 a2=1 a3=0 items=0 ppid=1 pid=750 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=3 comm="login" exe="/usr/bin/login" key=(null)
+[  233.321876][   T38] audit: type=1327 audit(1798059461.275:143): proctitle=2F62696E2F6C6F67696E002D2D
+[  233.352586] login[750]: pam_unix(login:session): session opened for user root(uid=0) by root(uid=0)
+[  234.219871] systemd-logind[644]: New session '3' of user 'root' with class 'user-early' and type 'tty'.
+[  234.273879] systemd[1]: Created slice User Slice of UID 0.
+[  234.287410] systemd[1]: Starting User Runtime Directory /run/user/0...
+[  234.681917][   T38] audit: type=1130 audit(1798059462.637:144): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=user-runtime-dir@0 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  234.706875] kwin_wayland[838]: No backend specified, automatically choosing drm
+[  234.726602] systemd[1]: Finished User Runtime Directory /run/user/0.
+[  234.735679] systemd[1]: Starting User Manager for UID 0...
+[  235.184442][   T38] audit: type=1101 audit(1798059463.140:145): pid=854 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:accounting grantors=pam_access,pam_unix,pam_permit,pam_time acct="root" exe="/usr/lib/systemd/systemd-executor" hostname=? addr=? terminal=? res=success'
+[  235.190637][   T38] audit: type=1103 audit(1798059463.147:146): pid=854 uid=0 auid=4294967295 ses=4294967295 msg='op=PAM:setcred grantors=pam_rootok acct="root" exe="/usr/lib/systemd/systemd-executor" hostname=? addr=? terminal=? res=success'
+[  235.197198][   T38] audit: type=1006 audit(1798059463.152:147): pid=854 uid=0 old-auid=4294967295 auid=0 tty=(none) old-ses=4294967295 ses=4 res=1
+[  235.244435] (systemd)[854]: pam_unix(systemd-user:session): session opened for user root(uid=0) by root(uid=0)
+[  235.397474] systemd-logind[644]: New session '4' of user 'root' with class 'manager-early' and type 'unspecified'.
+[  237.105830] gpg-agent[741]: can't connect my own socket: IPC connect call failed
+[  237.111236] gpg-agent[741]: this process is useless - shutting down
+[  237.697325] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mquerying vulkan devices failed: "ErrorInitializationFailed"[0m
+[  239.110517][   T38] kauditd_printk_skb: 36 callbacks suppressed
+[  239.110565][   T38] audit: type=1334 audit(1798059465.494:160): prog-id=80 op=LOAD
+[  239.115755][   T38] audit: type=1300 audit(1798059465.494:160): arch=c000003e syscall=321 success=yes exit=12 a0=5 a1=7fff4fa28920 a2=a8 a3=7f889e8840e0 items=0 ppid=1 pid=854 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4 comm="systemd" exe="/usr/lib/systemd/systemd" key=(null)
+[  239.115936][   T38] audit: type=1327 audit(1798059465.494:160): proctitle="(systemd)"
+[  239.120601][   T38] audit: type=1334 audit(1798059467.077:161): prog-id=79 op=UNLOAD
+[  239.121989][   T38] audit: type=1300 audit(1798059467.077:161): arch=c000003e syscall=3 success=yes exit=0 a0=b a1=0 a2=0 a3=0 items=0 ppid=1 pid=854 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4 comm="systemd" exe="/usr/lib/systemd/systemd" key=(null)
+[  239.122055][   T38] audit: type=1327 audit(1798059467.077:161): proctitle="(systemd)"
+[  239.122102][   T38] audit: type=1334 audit(1798059467.078:162): prog-id=80 op=UNLOAD
+[  239.122144][   T38] audit: type=1300 audit(1798059467.078:162): arch=c000003e syscall=3 success=yes exit=0 a0=c a1=0 a2=0 a3=0 items=0 ppid=1 pid=854 auid=0 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4 comm="systemd" exe="/usr/lib/systemd/systemd" key=(null)
+[  239.122184][   T38] audit: type=1327 audit(1798059467.078:162): proctitle="(systemd)"
+[  239.133483][   T38] audit: type=1334 audit(1798059467.089:163): prog-id=81 op=LOAD
+[  239.293259] kwin_wayland_wrapper[838]: pci id for fd 33: 1234:1111, driver (null)
+[  239.318369] kwin_wayland_wrapper[838]: pci id for fd 30: 1234:1111, driver (null)
+[  239.335748] kwin_wayland_wrapper[838]: pci id for fd 31: 1234:1111, driver (null)
+[  239.369604] kwin_wayland_wrapper[838]: pci id for fd 30: 1234:1111, driver (null)
+[  239.439990] kwin_wayland_wrapper[838]: pci id for fd 31: 1234:1111, driver (null)
+[  242.427419] systemd[854]: Queued start job for default target Main User Target.
+[  242.470492] systemd[854]: Created slice User Application Slice.
+[  242.477951] systemd[854]: Started Look for updates now and then.
+[  242.486366] systemd[854]: Reached target Paths.
+[  242.487409] systemd[854]: Reached target Timers.
+[  242.515763] systemd[854]: Starting D-Bus User Message Bus Socket...
+[  242.523889] systemd[854]: Listening on GnuPG network certificate management daemon.
+[  242.529535] systemd[854]: Listening on GnuPG cryptographic agent and passphrase cache (access for web browsers).
+[  242.536391] systemd[854]: Listening on GnuPG cryptographic agent and passphrase cache (restricted).
+[  242.542701] systemd[854]: Listening on GnuPG cryptographic agent (ssh-agent emulation).
+[  242.551148] systemd[854]: Listening on GnuPG cryptographic agent and passphrase cache.
+[  242.557821] systemd[854]: Listening on GnuPG public key management service.
+[  242.566167] systemd[854]: Listening on p11-kit server.
+[  242.567303] systemd[854]: PipeWire PulseAudio skipped, unmet condition check ConditionUser=!root
+[  242.573696] systemd[854]: PipeWire Multimedia System Sockets skipped, unmet condition check ConditionUser=!root
+[  242.648401] systemd[854]: Listening on Query the User Interactively for a Password.
+[  242.659967] systemd[854]: Listening on Disk Image Download Service Socket.
+[  242.711570] systemd[854]: Listening on Journal Log Access Socket.
+[  242.724674] systemd[854]: Listening on Virtual Machine and Container Registration Service Socket.
+[  242.798339] systemd[854]: Listening on Simple File System Backed Storage Provider.
+[  243.050418] systemd[854]: Listening on D-Bus User Message Bus Socket.
+[  243.057658] systemd[854]: Reached target Sockets.
+[  243.064200] systemd[854]: Reached target Basic System.
+[  243.065535] systemd[854]: Reached target Main User Target.
+[  243.079703] systemd[854]: Startup finished in 7.321s.
+[  243.103380] systemd[1]: Started User Manager for UID 0.
+[  243.130014] systemd[1]: Started Session 3 of User root.
+[  243.375524] login[750]: اتصال هاتفي في ttyS1 بواسطة root
+[  243.383962] login[750]: [0;1;39mولوج الجذر (ROOT) على ttyS1[0m
+[  250.402159][   T38] kauditd_printk_skb: 50 callbacks suppressed
+[  250.402206][   T38] audit: type=1131 audit(1798059478.358:182): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-localed comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  250.421225] systemd[1]: systemd-localed.service: Deactivated successfully.
+[  250.561965][   T38] audit: type=1334 audit(1798059478.517:183): prog-id=73 op=UNLOAD
+[  250.562107][   T38] audit: type=1334 audit(1798059478.517:184): prog-id=72 op=UNLOAD
+[  250.562145][   T38] audit: type=1334 audit(1798059478.517:185): prog-id=71 op=UNLOAD
+[  257.327939] sh[643]:   en_GB.UTF-8... done
+[  257.633446] sh[643]: Generation complete.
+[  257.704241] systemd[1]: mslm-locale-gen.service: Deactivated successfully.
+[  257.698631][   T38] audit: type=1130 audit(1798059485.654:186): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=mslm-locale-gen comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  257.698760][   T38] audit: type=1131 audit(1798059485.654:187): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=mslm-locale-gen comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  257.729994] systemd[1]: Finished Generate MSLM OS locales (once).
+[  257.739350] systemd[1]: mslm-locale-gen.service: Consumed 46.652s CPU time over 1min 35.324s wall clock time, 154.4M memory peak.
+[  267.632363] systemd[791]: [0;1;33m[0;1;38:5:185mplasma-ksplash.service: start operation timed out. Terminating.[0m
+[  267.760670] systemd[791]: [0;1;33m[0;1;38:5:185mplasma-ksplash.service: Main process exited, code=killed, status=15/TERM[0m
+[  267.766731] systemd[791]: [0;1;33m[0;1;38:5:185mplasma-ksplash.service: Failed with result 'timeout'.[0m
+[  267.785374] systemd[791]: [0;1;31mFailed to start Splash screen shown during boot.[0m
+[  272.139322] systemd[791]: [0;1;33m[0;1;38:5:185mplasma-plasmashell.service: start operation timed out. Terminating.[0m
+[  272.293980] systemd[791]: [0;1;33m[0;1;38:5:185mplasma-plasmashell.service: Failed with result 'timeout'.[0m
+[  272.325542] systemd[791]: [0;1;31mFailed to start KDE Plasma Workspace.[0m
+[  272.429349] systemd[791]: plasma-plasmashell.service: Scheduled restart job, restart counter is at 1.
+[  272.501454] systemd[791]: Starting KDE Plasma Workspace...
+[  276.834755] systemd[791]: Started PipeWire Multimedia Service.
+[  276.864298] systemd[791]: Started Multimedia Service Session Manager.
+[  278.712516] wireplumber[924]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown[0m
+[  278.729341] wireplumber[924]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit does not give us MaxRealtimePriority, using 1[0m
+[  278.730590] wireplumber[924]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown[0m
+[  278.737343] wireplumber[924]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit does not give us MinNiceLevel, using 0[0m
+[  278.745240] wireplumber[924]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown[0m
+[  278.751349] wireplumber[924]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit does not give us RTTimeUSecMax, using -1[0m
+[  279.579530] pipewire[923]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown[0m
+[  279.589385] pipewire[923]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit does not give us MaxRealtimePriority, using 1[0m
+[  279.596649] pipewire[923]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown[0m
+[  279.606302] pipewire[923]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit does not give us MinNiceLevel, using 0[0m
+[  279.607308] pipewire[923]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown[0m
+[  279.618250] pipewire[923]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit does not give us RTTimeUSecMax, using -1[0m
+[  284.077552] systemd[791]: Starting KActivityManager Activity manager Service...
+[  285.068535] plasma_waitforname[834]: WaitForName: Service was not registered within timeout
+[  285.119637] systemd[791]: [0;1;39mdbus-:1.2-org.kde.KSplash@0.service: Main process exited, code=exited, status=1/FAILURE[0m
+[  285.124274] systemd[791]: [0;1;33m[0;1;38:5:185mdbus-:1.2-org.kde.KSplash@0.service: Failed with result 'exit-code'.[0m
+[  287.726354] systemd[791]: Started KDE Plasma Workspace.
+[  292.301705] systemd[791]: Started KDE Daemon 6.
+[  292.311151] systemd[791]: Reached target KDE Plasma Workspace Core.
+[  292.335595] systemd[791]: Started Proxies GTK DBus menus to a Plasma readable format.
+[  292.371885] systemd[791]: Started KAccess.
+[  292.421807] systemd[791]: Starting KDE PolicyKit Authentication Agent...
+[  292.455818] systemd[791]: Starting Powerdevil...
+[  292.535116] systemd[791]: Started Handle legacy xembed system tray icons.
+[  294.886456] org_kde_powerdevil[953]: [0;1;39mStarting libddcutil. library built Not set at Not set. stdout_stderr_redirected=true[0m
+[  295.217767] gpg-agent[741]: gpg-agent (GnuPG) 2.4.9 stopped
+[  295.224077][   T38] audit: type=1131 audit(1798059523.181:188): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=gpg-agent@etc-pacman.d-gnupg comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  295.245969] systemd[1]: gpg-agent@etc-pacman.d-gnupg.service: Deactivated successfully.
+[  295.263856] systemd[1]: gpg-agent@etc-pacman.d-gnupg.service: Consumed 14.483s CPU time over 2min 4.787s wall clock time, 3.3M memory peak.
+[  296.393332] kwin_wayland_wrapper[963]: linux_dmabuf_feedback.main_device: Failed to fetch DRM device
+[  296.401876] kwin_wayland_wrapper[963]: linux_dmabuf_feedback.tranche_target_device: Failed to fetch DRM device
+[  296.408810] kwin_wayland_wrapper[963]: linux_dmabuf_feedback.tranche_target_device: Failed to fetch DRM device
+[  296.413149] kwin_wayland_wrapper[963]: linux_dmabuf_feedback.tranche_target_device: Failed to fetch DRM device
+[  296.417415] kwin_wayland_wrapper[963]: No main linux-dmabuf device advertised by compositor
+[  296.418343] kwin_wayland_wrapper[963]: EGL setup failed, disabling glamor
+[  296.424217] kwin_wayland_wrapper[963]: Failed to initialize glamor, falling back to sw
+[  298.416573] kwin_wayland_wrapper[997]: The XKEYBOARD keymap compiler (xkbcomp) reports:
+[  298.425329] kwin_wayland_wrapper[997]: > Warning:          Unsupported maximum keycode 709, clipping.
+[  298.426302] kwin_wayland_wrapper[997]: >                   X11 cannot support keycodes above 255.
+[  298.430562] kwin_wayland_wrapper[997]: > Warning:          Virtual modifier Hyper multiply defined
+[  298.431176] kwin_wayland_wrapper[997]: >                   Using 0, ignoring 0
+[  298.435398] kwin_wayland_wrapper[997]: > Warning:          Virtual modifier ScrollLock multiply defined
+[  298.436350] kwin_wayland_wrapper[997]: >                   Using 0, ignoring 0
+[  298.439812] kwin_wayland_wrapper[997]: Errors from xkbcomp are not fatal to the X server
+[  298.898506] systemd[791]: Started KActivityManager Activity manager Service.
+[  299.355261] systemd[791]: Starting Accessibility services bus...
+[  300.159984] systemd[791]: Started KDE PolicyKit Authentication Agent.
+[  301.073547] systemd[791]: Started Accessibility services bus.
+[  302.378801] dbus-broker-launch[1037]: Ready
+[  302.448221] pacman-key[763]: ==> Locally signing trusted keys in keyring...
+[  305.833158][   T38] audit: type=1334 audit(1798059533.790:189): prog-id=89 op=LOAD
+[  305.836402][   T38] audit: type=1334 audit(1798059533.793:190): prog-id=90 op=LOAD
+[  305.846980] systemd[791]: Started PipeWire PulseAudio.
+[  305.878772] systemd[1]: Starting Daemon for power management...
+[  307.656350] pipewire-pulse[1072]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown[0m
+[  307.660405] pipewire-pulse[1072]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit does not give us MaxRealtimePriority, using 1[0m
+[  307.663690] pipewire-pulse[1072]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown[0m
+[  307.668389] pipewire-pulse[1072]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit does not give us MinNiceLevel, using 0[0m
+[  307.671258] pipewire-pulse[1072]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown[0m
+[  307.672454] pipewire-pulse[1072]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit does not give us RTTimeUSecMax, using -1[0m
+[  308.740186][   T38] audit: type=1130 audit(1798059536.697:191): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=upower comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  308.771659] systemd[1]: Started Daemon for power management.
+[  309.589546] systemd[791]: Created slice Slice /app/dbus-:1.22-org.a11y.atspi.Registry.
+[  309.625195] systemd[791]: Started dbus-:1.22-org.a11y.atspi.Registry@0.service.
+[  309.969447] org_kde_powerdevil[953]: [0;1;39mStarting. library built Not set at Not set, library_initialized=false, libopts=|(null)|[0m
+[  309.972542] org_kde_powerdevil[953]: [0;1;39mInitializing libddcutil.  ddcutil version: 3.0.2, shared library: /usr/lib/libddcutil.so.5.6.2[0m
+[  309.973817] org_kde_powerdevil[953]: [0;1;39m                          library built Not set at Not set. stdout_stderr_redirected=true[0m
+[  309.979138] org_kde_powerdevil[953]: [0;1;39m[   953][ 15.086638] Options passed from client:[0m
+[  310.145469] org_kde_powerdevil[953]: [0;1;39m[   953][ 15.262249] Applying combined libddcutil options:[0m
+[  310.304429] at-spi2-registryd[1087]: SpiRegistry daemon is running with well-known name - org.a11y.atspi.Registry
+[  310.660167] org_kde_powerdevil[953]: [0;1;39mLibrary initialization complete.[0m
+[  310.664983] org_kde_powerdevil[953]: [0;1;39m[   953][ 15.780668] (ddca_start_watch_displays     ) Starting ddca_start_watch_displays()[0m
+[  310.673666] org_kde_powerdevil[953]: Watching for DPMS state changes unimplemented
+[  310.674802] org_kde_powerdevil[953]: [0;1;33m[0;1;38:5:185m[   953] Watching for DPMS state changes unimplemented[0m
+[  310.698031] org_kde_powerdevil[953]: [0;1;39m[   953][ 15.815653] (dw_start_watch_displays       ) skip_settling_pauses = false[0m
+[  310.712319] org_kde_powerdevil[953]: [0;1;39m[   953][ 15.827071] (dw_start_watch_displays       ) Watching for display connection changes, resolved watch mode = Watch_Mode_Udev, poll loop interval = 500 millisec[0m
+[  310.715273] org_kde_powerdevil[953]: [0;1;39m[   953][ 15.827583] (dw_start_watch_displays       )                                          initial_stabilization_millisec: 0,  stabilization_poll_millisec: 100[0m
+[  310.721449] org_kde_powerdevil[953]: [0;1;39m[   953][ 15.828831] (dw_start_watch_displays       ) libddcutil recheck thread 0x55eba2f74ec0 started[0m
+[  310.726419] org_kde_powerdevil[953]: [0;1;39m[   953][ 15.830550] (dw_start_watch_displays       ) libddcutil watch thread 0x55eba2fc2580 started[0m
+[  310.729408] org_kde_powerdevil[953]: [0;1;39m[   953][ 15.831981] (ddca_start_watch_displays     ) Done     ddca_start_watch_displays returning OK - OK(0): success[0m
+[  310.732405] org_kde_powerdevil[953]: [0;1;33m[0;1;38:5:185m[   953][ 15.833155] (ddca_get_display_refs         ) Called with include_invalid_displays=false[0m
+[  310.737188] org_kde_powerdevil[953]: [0;1;33m[0;1;38:5:185m[   953][ 15.835328] (ddca_get_display_refs         ) Returning DDCA_Display_Ref list:[0m
+[  310.919552] systemd[1]: Created slice Slice /system/dbus-:1.4-org.kde.powerdevil.discretegpuhelper.
+[  310.943604] systemd[1]: Started dbus-:1.4-org.kde.powerdevil.discretegpuhelper@0.service.
+[  310.933885][   T38] audit: type=1130 audit(1798059538.890:192): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=dbus-:1.4-org.kde.powerdevil.discretegpuhelper@0 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  312.263625] wireplumber[924]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown[0m
+[  312.268660] wireplumber[924]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit does not give us MaxRealtimePriority, using 1[0m
+[  312.274957] wireplumber[924]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown[0m
+[  312.280662] wireplumber[924]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit does not give us MinNiceLevel, using 0[0m
+[  312.281880] wireplumber[924]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown[0m
+[  312.287459] wireplumber[924]: [0;1;33m[0;1;38:5:185mmod.rt: RTKit does not give us RTTimeUSecMax, using -1[0m
+[  313.077971] systemd[1]: Created slice Slice /system/dbus-:1.4-org.kde.powerdevil.chargethresholdhelper.
+[  313.108699] systemd[1]: Started dbus-:1.4-org.kde.powerdevil.chargethresholdhelper@0.service.
+[  313.097254][   T38] audit: type=1130 audit(1798059541.051:193): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=dbus-:1.4-org.kde.powerdevil.chargethresholdhelper@0 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  315.159998] systemd[1]: Created slice Slice /system/dbus-:1.4-org.kde.powerdevil.backlighthelper.
+[  315.168388][   T38] audit: type=1130 audit(1798059543.125:194): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=dbus-:1.4-org.kde.powerdevil.backlighthelper@0 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  315.185421] systemd[1]: Started dbus-:1.4-org.kde.powerdevil.backlighthelper@0.service.
+[  315.604664] systemd[1]: Starting Disk Manager...
+[  315.977270] backlighthelper[1118]: [0;1;33m[0;1;38:5:185mno kernel backlight interface found[0m
+[  316.362495] pacman-key[763]:   -> Locally signed 5 keys.
+[  316.372614] org_kde_powerdevil[953]: [0;1;33m[0;1;38:5:185morg.kde.powerdevil.chargethresholdhelper.getthreshold failed "Charge thresholds are not supported by the kernel for this hardware"[0m
+[  316.414829] pacman-key[763]: ==> Importing owner trust values...
+[  316.528621] pacman-key[1127]: gpg: setting ownertrust to 4
+[  316.529659] pacman-key[1127]: gpg: setting ownertrust to 4
+[  316.532958] pacman-key[1127]: gpg: setting ownertrust to 4
+[  316.537539] pacman-key[1127]: gpg: inserting ownertrust of 4
+[  316.538472] pacman-key[1127]: gpg: setting ownertrust to 4
+[  316.581774] pacman-key[763]: ==> Disabling revoked keys in keyring...
+[  316.591500] org_kde_powerdevil[953]: [0;1;33m[0;1;38:5:185morg.kde.powerdevil.backlighthelper.brightness failed -1[0m
+[  319.379935][   T38] audit: type=1130 audit(1798059547.336:195): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=udisks2 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  319.416912] systemd[1]: Started Disk Manager.
+[  322.890493] wireplumber[924]: [0;1;33m[0;1;38:5:185mspa.bluez5: BlueZ system service is not available[0m
+[  323.098896] pacman-key[763]:   -> Disabled 38 keys.
+[  323.116642] systemd[1]: dbus-:1.4-org.kde.powerdevil.discretegpuhelper@0.service: Deactivated successfully.
+[  323.111878][   T38] audit: type=1131 audit(1798059551.068:196): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=dbus-:1.4-org.kde.powerdevil.discretegpuhelper@0 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  323.154402] pacman-key[763]: ==> Updating trust database...
+[  323.333715] pacman-key[1265]: gpg: Note: third-party key signatures using the SHA1 algorithm are rejected
+[  323.336913] pacman-key[1265]: gpg: (use option "--allow-weak-key-signatures" to override)
+[  324.041475] pacman-key[1265]: gpg: marginals needed: 3  completes needed: 1  trust model: pgp
+[  325.051192] polkit-kde-authentication-agent-1[952]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.DBus.Error.NoReply", "Did not receive a reply. Possible causes include: the remote application did not send a reply, the message bus security policy blocked the reply, the reply timeout expired, or the network connection was broken.")[0m
+[  325.059488] kactivitymanagerd[940]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.DBus.Error.NoReply", "Did not receive a reply. Possible causes include: the remote application did not send a reply, the message bus security policy blocked the reply, the reply timeout expired, or the network connection was broken.")[0m
+[  325.090299] pacman-key[1265]: gpg: depth: 0  valid:   1  signed:   5  trust: 0-, 0q, 0n, 0m, 0f, 1u
+[  325.112877][   T38] audit: type=1131 audit(1798059553.070:197): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=dbus-:1.4-org.kde.powerdevil.chargethresholdhelper@0 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  325.125995] systemd[1]: dbus-:1.4-org.kde.powerdevil.chargethresholdhelper@0.service: Deactivated successfully.
+[  325.954380] pacman-key[1265]: gpg: depth: 1  valid:   5  signed:  88  trust: 0-, 0q, 0n, 5m, 0f, 0u
+[  326.439526] wireplumber[924]: [0;1;39mwp-device: SPA handle 'api.libcamera.enum.manager' could not be loaded: لا يوجد ملف أو دليل بهذا الاسم[0m
+[  326.447348] wireplumber[924]: [0;1;39ms-monitors-libcamera: PipeWire's libcamera SPA plugin is missing or broken. Some camera types may not be supported.[0m
+[  326.897974] pacman-key[1265]: gpg: depth: 2  valid:  78  signed:  18  trust: 78-, 0q, 0n, 0m, 0f, 0u
+[  326.904939] pacman-key[1265]: gpg: next trustdb check due at 2027-02-02
+[  326.940241][   T38] audit: type=1130 audit(1798059554.897:198): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=pacman-init comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  326.953486] systemd[1]: Finished Initializes Pacman keyring.
+[  326.972206] systemd[1]: Reached target Multi-User System.
+[  326.978734] systemd[1]: Reached target Graphical Interface.
+[  327.030807][   T38] audit: type=1334 audit(1798059554.987:199): prog-id=91 op=LOAD
+[  327.042854][   T38] audit: type=1334 audit(1798059555.000:200): prog-id=92 op=LOAD
+[  327.051715][   T38] audit: type=1334 audit(1798059555.008:201): prog-id=93 op=LOAD
+[  327.094654] systemd[1]: Starting Power Profiles daemon...
+[  327.105892] systemd[1]: dbus-:1.4-org.kde.powerdevil.backlighthelper@0.service: Deactivated successfully.
+[  327.100116][   T38] audit: type=1131 audit(1798059555.057:202): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=dbus-:1.4-org.kde.powerdevil.backlighthelper@0 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  327.174933] systemd[791]: Started Powerdevil.
+[  327.194952] systemd[791]: Reached target KDE Plasma Workspace.
+[  327.208321] systemd[791]: Reached target Current graphical user session.
+[  327.224711] systemd[791]: Reached target plasma-workspace-wayland.target.
+[  327.304426] systemd[791]: Starting MSLM glass profile...
+[  327.391450] systemd[791]: Starting MSLM startup salawat...
+[  327.466663] systemd[791]: Starting MSLM Welcome back...
+[  327.555513] systemd[791]: Starting MSLM welcome...
+[  327.615423] systemd[791]: Starting Muslim first run...
+[  327.681009] systemd[791]: Starting Plasma Session Restore...
+[  327.740979] systemd[791]: Starting KDE Session Restoration...
+[  327.788836] systemd[791]: Starting KDE Startup Sound...
+[  327.915859] systemd[791]: Starting Portal service...
+[  328.000341] systemd[791]: Starting Baloo File Indexer Daemon...
+[  328.053352] systemd[791]: Started MSLM glass profile.
+[  328.425527] systemd[791]: Started MSLM startup salawat.
+[  328.435305] systemd[791]: Started MSLM welcome.
+[  328.727034][   T38] audit: type=1130 audit(1798059556.682:203): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=power-profiles-daemon comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  328.756370] systemd[1]: Started Power Profiles daemon.
+[  328.778302] systemd[1]: Startup finished in 15.452s (kernel) + 5min 13.284s (userspace) = 5min 28.736s.
+[  328.831682] systemd[791]: Started Muslim first run.
+[  328.883235] systemd[1]: Started dbus-:1.4-org.kde.powerdevil.chargethresholdhelper@1.service.
+[  328.876347][   T38] audit: type=1130 audit(1798059556.833:204): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=dbus-:1.4-org.kde.powerdevil.chargethresholdhelper@1 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  329.784522] systemd[791]: Started Plasma Session Restore.
+[  329.922441] systemd[791]: Started MSLM Welcome back.
+[  329.945561] systemd[791]: Reached target Startup of XDG autostart applications.
+[  330.021409] systemd[791]: Finished KDE Session Restoration.
+[  330.266895] org_kde_powerdevil[953]: [0;1;33m[0;1;38:5:185morg.kde.powerdevil.chargethresholdhelper.getthreshold failed "Charge thresholds are not supported by the kernel for this hardware"[0m
+[  331.532742] systemd[791]: Finished KDE Startup Sound.
+[  331.559317] systemd[791]: kde-baloo.service: Skipped due to 'exec-condition'.
+[  331.578319] systemd[791]: Condition check resulted in Baloo File Indexer Daemon being skipped.
+[  333.848212] systemd[791]: Starting sandboxed app permission store...
+[  334.014699] xembedsniproxy[954]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.DBus.Error.NoReply", "Did not receive a reply. Possible causes include: the remote application did not send a reply, the message bus security policy blocked the reply, the reply timeout expired, or the network connection was broken.")[0m
+[  334.253730] systemd[791]: Started sandboxed app permission store.
+[  334.428284] systemd[791]: Starting flatpak document portal service...
+[  334.648489] sh[1278]: light
+[  334.664501] systemd[791]: app-mslm\x2dglass\x2dprofile@autostart.service: Consumed 2.063s CPU time over 7.357s wall clock time, 34.8M memory peak.
+[  334.964884] systemd[791]: Started flatpak document portal service.
+[  336.016778] org_kde_powerdevil[953]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.DBus.Error.NoReply", "Did not receive a reply. Possible causes include: the remote application did not send a reply, the message bus security policy blocked the reply, the reply timeout expired, or the network connection was broken.")[0m
+[  336.256662] systemd[791]: Starting Xdg Desktop Portal For KDE...
+[  337.033738] kaccess[951]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.DBus.Error.NoReply", "Did not receive a reply. Possible causes include: the remote application did not send a reply, the message bus security policy blocked the reply, the reply timeout expired, or the network connection was broken.")[0m
+[  337.042751] gmenudbusmenuproxy[950]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.DBus.Error.NoReply", "Did not receive a reply. Possible causes include: the remote application did not send a reply, the message bus security policy blocked the reply, the reply timeout expired, or the network connection was broken.")[0m
+[  339.288527] systemd[791]: Started Xdg Desktop Portal For KDE.
+[  339.894495] plasmashell[920]: [0;1;33m[0;1;38:5:185mMember visible of the object PlasmaQuick::Dialog overrides a member of the base object. Consider renaming it or adding final or override specifier[0m
+[  340.081860] systemd[1]: dbus-:1.4-org.kde.powerdevil.chargethresholdhelper@1.service: Deactivated successfully.[  340.070706][   T38] audit: type=1131 audit(1798059568.026:205): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=dbus-:1.4-org.kde.powerdevil.chargethresholdhelper@1 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+
+[  340.436759] /usr/lib/xdg-desktop-portal[1287]: [0;1;33m[0;1;38:5:185mFailed to load RealtimeKit property: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable[0m
+[  340.440764] /usr/lib/xdg-desktop-portal[1287]: [0;1;33m[0;1;38:5:185mFailed to load RealtimeKit property: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable[0m
+[  340.442150] /usr/lib/xdg-desktop-portal[1287]: [0;1;33m[0;1;38:5:185mFailed to load RealtimeKit property: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable[0m
+[  340.902358] systemd[791]: Created slice Slice /app/dbus-:1.2-org.freedesktop.impl.portal.desktop.kwallet.
+[  340.922804] systemd[791]: Started dbus-:1.2-org.freedesktop.impl.portal.desktop.kwallet@0.service.
+[  341.137339] systemd[791]: Started Portal service.
+[  342.238863] xdg-desktop-portal-kde[1358]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: Connection already associated with an application ID")[0m
+[  342.246681] polkit-kde-authentication-agent-1[952]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: Unable to open /proc/952/root")[0m
+[  342.256901] xembedsniproxy[954]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: App info not found for 'org.kde.xembedsniproxy'")[0m
+[  342.272009] kactivitymanagerd[940]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: App info not found for 'org.kde.ActivityManager'")[0m
+[  342.281853] kaccess[951]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: Connection already associated with an application ID")[0m
+[  342.285267] org_kde_powerdevil[953]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: Connection already associated with an application ID")[0m
+[  342.288219] gmenudbusmenuproxy[950]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: App info not found for 'org.kde.gmenudbusmenuproxy'")[0m
+[  351.053332] systemd[791]: app-mslm\x2dwelcome\x2dback@autostart.service: Consumed 5.149s CPU time over 23.568s wall clock time, 10.7M memory peak.
+[  358.001304] plasmashell[920]: [0;1;33m[0;1;38:5:185mActivity added twice "e299d9d7-d16d-4318-96a4-b455d67b95a8"[0m
+[  361.514548] plasmashell[920]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: Connection already associated with an application ID")[0m
+[  371.858724] plasma6.0-remove-old-shortcuts[1454]: [0;1;33m[0;1;38:5:185m"Slideshow Wallpaper Next Image"[0m
+[  372.283169] plasma6.0-remove-old-shortcuts[1454]: [0;1;33m[0;1;38:5:185m"next activity"[0m
+[  372.303847] plasma6.0-remove-old-shortcuts[1454]: [0;1;33m[0;1;38:5:185m"previous activity"[0m
+[  396.218632] kded6[841]: [0;1;33m[0;1;38:5:185mFailed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: Connection already associated with an application ID")[0m
+[  396.972748] kded6[841]: [0;1;33m[0;1;38:5:185mNo object for name "@DEFAULT_SOURCE@" returning nullptr[0m
+[  444.483150][   T38] audit: type=1334 audit(1798059672.435:206): prog-id=94 op=LOAD
+[  444.495006][   T38] audit: type=1334 audit(1798059672.453:207): prog-id=95 op=LOAD
+[  444.498967][   T38] audit: type=1334 audit(1798059672.457:208): prog-id=96 op=LOAD
+[  444.905305] systemd[1]: Starting Time & Date Service...
+[  448.175896][   T38] audit: type=1130 audit(1798059676.130:209): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-timedated comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  448.200584] systemd[1]: Started Time & Date Service.
+[  478.379522] systemd[1]: systemd-timedated.service: Deactivated successfully.
+[  478.381240][   T38] audit: type=1131 audit(1798059706.338:210): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-timedated comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  478.405321] systemd[1]: systemd-timedated.service: Consumed 1.450s CPU time over 33.759s wall clock time, 4.3M memory peak.
+[  478.499789][   T38] audit: type=1334 audit(1798059706.458:211): prog-id=96 op=UNLOAD
+[  478.499926][   T38] audit: type=1334 audit(1798059706.458:212): prog-id=95 op=UNLOAD
+[  478.500075][   T38] audit: type=1334 audit(1798059706.458:213): prog-id=94 op=UNLOAD
+[  509.957903] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  511.732497] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  515.092792] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  516.604418] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  518.334825] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  519.945452] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  521.837448] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  523.765322] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  525.427883] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  527.315002] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  529.243707] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  531.313986] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  533.375393] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  535.240565] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  537.272311] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  538.641582] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  539.915690] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  541.782641] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  542.806808] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  544.230688] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  546.718323] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  548.987119] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  551.287590] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  553.395166] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  555.439434] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  557.806724] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  560.108017] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  562.472496] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  564.723577] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  567.107539] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  569.266642] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  570.333954] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  575.308944] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  577.024666] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  580.670943] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  582.236894] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  591.060572] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  592.231013] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  597.045370] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  600.010813] plasmashell[920]: [0;1;33m[0;1;38:5:185mQSqlQuery::value: not positioned on a valid record[0m
+[  600.017379] plasmashell[920]: [0;1;33m[0;1;38:5:185mQSqlQuery::value: not positioned on a valid record[0m
+[  600.018766] plasmashell[920]: [0;1;33m[0;1;38:5:185mQSqlQuery::value: not positioned on a valid record[0m
+[  600.021004] plasmashell[920]: [0;1;33m[0;1;38:5:185mQSqlQuery::value: not positioned on a valid record[0m
+[  600.024227] plasmashell[920]: [0;1;33m[0;1;38:5:185mQSqlQuery::value: not positioned on a valid record[0m
+[  600.024867] plasmashell[920]: [0;1;33m[0;1;38:5:185mQSqlQuery::value: not positioned on a valid record[0m
+[  600.025724] plasmashell[920]: [0;1;33m[0;1;38:5:185mQSqlQuery::value: not positioned on a valid record[0m
+[  600.028630] plasmashell[920]: [0;1;33m[0;1;38:5:185mQSqlQuery::value: not positioned on a valid record[0m
+[  600.087259] plasmashell[920]: [0;1;33m[0;1;38:5:185mQSqlQuery::value: not positioned on a valid record[0m
+[  600.089688] plasmashell[920]: [0;1;33m[0;1;38:5:185mQSqlQuery::value: not positioned on a valid record[0m
+[  600.091651] plasmashell[920]: [0;1;33m[0;1;38:5:185mQSqlQuery::value: not positioned on a valid record[0m
+[  600.093984] plasmashell[920]: [0;1;33m[0;1;38:5:185mQSqlQuery::value: not positioned on a valid record[0m
+[  600.094771] plasmashell[920]: [0;1;33m[0;1;38:5:185mQSqlQuery::value: not positioned on a valid record[0m
+[  600.097422] plasmashell[920]: [0;1;33m[0;1;38:5:185mQSqlQuery::value: not positioned on a valid record[0m
+[  600.099740] plasmashell[920]: [0;1;33m[0;1;38:5:185mQSqlQuery::value: not positioned on a valid record[0m
+[  600.100578] plasmashell[920]: [0;1;33m[0;1;38:5:185mQSqlQuery::value: not positioned on a valid record[0m
+[  600.500450] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  601.729813] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  607.417997] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  609.652668] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  610.825438] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  611.953529] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  616.110581] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  617.262390] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  637.144939] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  643.577942] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  649.897989] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  653.079828] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  654.262763] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  656.457182] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  658.260550] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  664.523793] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  665.780663] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  669.414316] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  670.460499] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  672.955351] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  674.267613] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  676.386187] systemd[791]: Started dbus-:1.2-org.kde.KSplash@1.service.
+[  676.503641] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  678.709529] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  680.156638] plasmashell[920]: [0;1;33m[0;1;38:5:185mqrc:/qt/qml/plasma/applet/org/kde/plasma/systemtray/main.qml:192:13: QML GridView: Binding loop detected for property "implicitWidth":
+qrc:/qt/qml/plasma/applet/org/kde/plasma/systemtray/main.qml:236:17[0m
+[  682.173890] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  683.262963] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  686.599808] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  691.017360] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  692.438411] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  700.801514] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  702.123535] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  705.131368] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  706.435452] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  707.568881] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  711.030670] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  712.431460] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  714.610542] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  715.914002] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  717.333635] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  727.698953] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  728.932269] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  748.060351] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  748.085504] plasma_waitforname[1924]: WaitForName: Service was not registered within timeout
+[  748.285711] systemd[791]: [0;1;39mdbus-:1.2-org.kde.KSplash@1.service: Main process exited, code=exited, status=1/FAILURE[0m
+[  748.291224] systemd[791]: [0;1;33m[0;1;38:5:185mdbus-:1.2-org.kde.KSplash@1.service: Failed with result 'exit-code'.[0m
+[  748.340979] systemd[791]: dbus-:1.2-org.kde.KSplash@1.service: Consumed 2.631s CPU time over 1min 11.943s wall clock time, 5M memory peak.
+[  749.399365] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  750.699548] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  751.793661] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  753.045941] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  758.109852] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  762.728899] plasmashell[920]: [0;1;33m[0;1;38:5:185mcontext kaput[0m
+[  771.143987] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  772.803541] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  786.997412] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  795.389567] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  801.385902] plasmashell[920]: [0;1;33m[0;1;38:5:185mNo object for name "@DEFAULT_SOURCE@" returning nullptr[0m
+[  802.683583] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  807.929479] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  813.583509] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  818.554364] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  824.409542] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  830.008825] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  836.432489] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  841.379733] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  847.637902] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  853.168723] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  858.831757] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  863.845401] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  870.144558] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  874.943726] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  879.136030] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  882.179742] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  885.495568] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  888.303763] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  891.389420] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  894.170651] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  897.399276] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  900.096805] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  903.245512] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  905.942724] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  909.370820] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  912.224379] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  913.819934] systemd[1]: Starting Cleanup of Temporary Directories...
+[  916.951586] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  918.004484] systemd[1]: systemd-tmpfiles-clean.service: Deactivated successfully.
+[  918.033416] systemd[1]: Finished Cleanup of Temporary Directories.
+[  918.038169][   T38] audit: type=1130 audit(1798060145.991:214): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-tmpfiles-clean comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  918.043789][   T38] audit: type=1131 audit(1798060145.995:215): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-tmpfiles-clean comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  918.072633] systemd[1]: systemd-tmpfiles-clean.service: Consumed 1.826s CPU time over 4.216s wall clock time, 3.4M memory peak.
+[  920.342464] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  923.926490] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  926.630463] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  929.802704] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  932.475435] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  935.630465] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  938.453806] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  941.615427] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  945.661008] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  948.891502] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  951.666764] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  953.680782] systemd[854]: Starting Tell the user that updates are available (no installing)...
+[  955.589578] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  960.294279] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  962.302158] systemd[854]: Finished Tell the user that updates are available (no installing).
+[  962.308626] systemd[854]: mslm-update-notify.service: Consumed 5.493s CPU time over 8.619s wall clock time, 14.6M memory peak.
+[  964.255438] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  966.956951] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  970.012916] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  972.740719] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  975.966372] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  978.858359] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  982.022912] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  984.929497] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  988.168574] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  990.972605] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  994.154307] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[  996.851428] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1000.031910] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1002.851940] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1005.973724] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1008.670319] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1012.003305] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1013.702503] systemd[791]: Starting Tell the user that updates are available (no installing)...
+[ 1014.846778] systemd[791]: Finished Tell the user that updates are available (no installing).
+[ 1015.304676] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1018.570596] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1021.277377] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1024.632636] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1027.507009] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1030.715384] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1033.433370] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1036.548911] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1039.213381] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1042.441456] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1045.413715] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1048.596386] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1051.251435] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1054.426500] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1057.165446] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1060.296598] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1063.048618] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1066.411542] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1069.083530] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1072.225990] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1075.654912] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1079.084858] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1283.289696] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1286.542351] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1289.796573] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1292.924419] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1296.848901] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1299.343942] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1300.759015] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1301.993315] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1303.564884] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1305.889579] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1518.243428] systemd[791]: [0;1;39mapp-muslim\x2dfirst\x2drun@autostart.service: Consumed 6min 39.852s CPU time over 19min 50.611s wall clock time, 919.9M memory peak, 1M memory swap peak.[0m
+[ 1532.442373][   T38] audit: type=1103 audit(1798060760.400:216): pid=2379 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=mslm addr=? terminal=/dev/ttyS1 res=success'
+[ 1532.448242][   T38] audit: type=1006 audit(1798060760.403:217): pid=2379 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=5 res=1
+[ 1532.448810][   T38] audit: type=1300 audit(1798060760.403:217): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7ffe321bc370 a2=4 a3=0 items=0 ppid=872 pid=2379 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=5 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 1532.449563][   T38] audit: type=1327 audit(1798060760.403:217): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 1532.804234] runuser[2379]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 1533.164861][   T38] audit: type=1105 audit(1798060761.123:218): pid=2379 uid=0 auid=1000 ses=5 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=mslm addr=? terminal=/dev/ttyS1 res=success'
+[ 1558.782745] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1560.605570][   T38] audit: type=1334 audit(1798060788.563:219): prog-id=97 op=LOAD
+[ 1560.617319][   T38] audit: type=1334 audit(1798060788.574:220): prog-id=98 op=LOAD
+[ 1560.618874][   T38] audit: type=1334 audit(1798060788.577:221): prog-id=99 op=LOAD
+[ 1560.751957] systemd[1]: Starting Time & Date Service...
+[ 1560.861421] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1561.918233][   T38] audit: type=1130 audit(1798060789.875:222): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-timedated comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 1561.931658] systemd[1]: Started Time & Date Service.
+[ 1562.956878] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1564.987567] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1568.329620] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1571.712002] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1574.038369] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1576.276023] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1578.341929] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1580.712464] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1582.130669] systemd[854]: Created slice User Core Session Slice.
+[ 1582.228804] systemd[854]: Starting D-Bus User Message Bus...
+[ 1582.858642] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1583.749754] dbus-broker-launch[2518]: [0;1;33m[0;1;38:5:185mService file '/usr/share//dbus-1/services/org.kde.dolphin.FileManager1.service' is not named after the D-Bus name 'org.freedesktop.FileManager1'.[0m
+[ 1583.801198] dbus-broker-launch[2518]: [0;1;33m[0;1;38:5:185mService file '/usr/share//dbus-1/services/org.kde.plasma.Notifications.service' is not named after the D-Bus name 'org.freedesktop.Notifications'.[0m
+[ 1583.860001] dbus-broker-launch[2518]: Policy to allow eavesdropping in /usr/share/dbus-1/session.conf +31: Eavesdropping is deprecated and ignored
+[ 1583.864346] dbus-broker-launch[2518]: Policy to allow eavesdropping in /usr/share/dbus-1/session.conf +33: Eavesdropping is deprecated and ignored
+[ 1583.883734] systemd[854]: Started D-Bus User Message Bus.
+[ 1584.161605] dbus-broker-launch[2518]: Ready
+[ 1585.988872] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1587.579897] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1591.688613] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1592.191635] systemd[1]: systemd-timedated.service: Deactivated successfully.
+[ 1592.207736][   T38] audit: type=1334 audit(1798060820.165:223): prog-id=97 op=UNLOAD
+[ 1592.218919][   T38] audit: type=1131 audit(1798060820.177:224): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-timedated comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 1592.304599][   T38] audit: type=1334 audit(1798060820.260:225): prog-id=99 op=UNLOAD
+[ 1592.304771][   T38] audit: type=1334 audit(1798060820.260:226): prog-id=98 op=UNLOAD
+[ 1593.894482] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1595.941518] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1598.025604] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1599.947682] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1604.891547] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1607.834004] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1611.462367] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1622.221393] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1624.929837] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1625.937516] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1627.625776] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1628.698346] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1630.301886] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1632.955537] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1635.669238] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1636.709437] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1638.416328] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1639.506721] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1641.187422] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1643.908659] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1644.995331] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1646.080119][   T38] audit: type=1334 audit(1798060874.037:227): prog-id=100 op=LOAD
+[ 1646.088838][   T38] audit: type=1334 audit(1798060874.046:228): prog-id=101 op=LOAD
+[ 1646.091720][   T38] audit: type=1334 audit(1798060874.050:229): prog-id=102 op=LOAD
+[ 1646.153983] systemd[1]: Starting Time & Date Service...
+[ 1647.489362][   T38] audit: type=1130 audit(1798060875.447:230): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-timedated comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 1647.502726] systemd[1]: Started Time & Date Service.
+[ 1648.547289] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1650.410157] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1651.499706] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1653.225948] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1658.159979] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1659.328678] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1661.067559] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1662.117531] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1663.873523] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1666.549702] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1667.765417] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1669.350387] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1670.373794] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1672.150995] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1674.023990] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1675.744773] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1676.885523] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1678.125918] systemd[1]: systemd-timedated.service: Deactivated successfully.
+[ 1678.115618][   T38] audit: type=1334 audit(1798060906.074:231): prog-id=100 op=UNLOAD
+[ 1678.120587][   T38] audit: type=1131 audit(1798060906.079:232): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-timedated comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 1678.189162][   T38] audit: type=1334 audit(1798060906.146:233): prog-id=102 op=UNLOAD
+[ 1678.189360][   T38] audit: type=1334 audit(1798060906.146:234): prog-id=101 op=UNLOAD
+[ 1678.798445] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1679.906433] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1681.676751] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1682.840556] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1684.745908] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1685.984930] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1687.811952] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1688.962900] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1690.681663] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1691.850613] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1693.551736] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1694.657521] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1696.373882] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1699.778312] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1700.856454] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1702.525505] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1705.179555] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1707.854454] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1708.983644] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1710.714854] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1712.016942] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1713.748831] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1714.840589] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1716.604698] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1717.624809] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1719.446389] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1721.008348] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1722.956821] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1724.049605] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1725.731707] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1726.764466] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1728.521925] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1731.298599] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1732.377400] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1734.136321] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1735.178563] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1736.940711] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1738.128860] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1739.865022] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1742.451736] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1745.321317] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1746.339510] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1750.710600] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1751.843699] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1753.667681] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1754.847700] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1756.520930] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1757.582423] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1759.213498] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1760.271996] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1763.365795] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1764.392027] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1765.400470] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1767.385573] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1772.997364] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1775.022731] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1777.004241] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1779.953698] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1783.970262] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1785.889586] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1789.669224] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1790.812656] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1793.536593] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1795.533796] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1797.624603] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1799.527849] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1801.629434] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1803.649990] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1805.875602] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1806.970484] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1807.973637] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1812.012660] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1813.038289] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1814.091507] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1815.169515] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1816.181737] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1817.225397] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1822.984451] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1824.911355] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1826.961605] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1830.017661] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1832.917335] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1833.932528] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1834.947673] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1836.883429] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1840.046508] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1846.819433] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1847.860257] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1857.061368] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1858.136888] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1867.572026] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1868.640929] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1869.764394] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1870.792494] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1873.828998] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1874.900775] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1876.026507] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1878.055567] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1879.084035] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1881.138023] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1883.130550] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1889.777308] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1890.788971] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1890.928410][   T38] audit: type=1103 audit(1798061118.881:235): pid=3141 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=mslm addr=? terminal=/dev/ttyS1 res=success'
+[ 1890.945879][   T38] audit: type=1006 audit(1798061118.901:236): pid=3141 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=6 res=1
+[ 1890.951050][   T38] audit: type=1300 audit(1798061118.901:236): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7fff97fcae20 a2=4 a3=0 items=0 ppid=3135 pid=3141 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=6 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 1890.954587][   T38] audit: type=1327 audit(1798061118.901:236): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 1891.049721] runuser[3141]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 1891.604599][   T38] audit: type=1105 audit(1798061119.562:237): pid=3141 uid=0 auid=1000 ses=6 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=mslm addr=? terminal=/dev/ttyS1 res=success'
+[ 1891.992688] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1895.778634] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1897.773560] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1898.178501] runuser[3141]: pam_unix(runuser:session): session closed for user muslim
+[ 1898.170732][   T38] audit: type=1106 audit(1798061126.129:238): pid=3141 uid=0 auid=1000 ses=6 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=mslm addr=? terminal=/dev/ttyS1 res=success'
+[ 1898.181384][   T38] audit: type=1104 audit(1798061126.139:239): pid=3141 uid=0 auid=1000 ses=6 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=mslm addr=? terminal=/dev/ttyS1 res=success'
+[ 1898.822603] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1899.832480] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1901.818630] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1903.831259] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1905.885586] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1906.899426] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1907.923358] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1909.951426] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1910.990882] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1915.813825] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1918.821430] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
