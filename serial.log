@@ -2025,3 +2025,216 @@ qrc:/qt/qml/plasma/applet/org/kde/plasma/systemtray/main.qml:236:17[0m
 [ 2273.551699][   T36] audit: type=1106 audit(1798037598.828:259): pid=2928 uid=0 auid=1000 ses=10 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
 [ 2273.551816][   T36] audit: type=1104 audit(1798037598.828:260): pid=2928 uid=0 auid=1000 ses=10 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
 [ 2273.774745] runuser[2928]: pam_unix(runuser:session): session closed for user muslim
+[ 2283.174672][   T36] audit: type=1103 audit(1798037608.452:261): pid=2974 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2283.178235][   T36] audit: type=1006 audit(1798037608.455:262): pid=2974 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=11 res=1
+[ 2283.178320][   T36] audit: type=1300 audit(1798037608.455:262): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7ffc4ba7cd60 a2=4 a3=0 items=0 ppid=1 pid=2974 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=11 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 2283.178351][   T36] audit: type=1327 audit(1798037608.455:262): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 2283.437679] runuser[2974]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 2283.324690][   T36] audit: type=1105 audit(1798037608.602:263): pid=2974 uid=0 auid=1000 ses=11 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2293.271426] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2295.196432] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2295.660157] kioworker[2997]: [0;1;33m[0;1;38:5:185mQPixmap::scaled: Pixmap is a null pixmap[0m
+[ 2295.666502] kioworker[2999]: [0;1;33m[0;1;38:5:185mQPixmap::scaled: Pixmap is a null pixmap[0m
+[ 2295.802838] kioworker[2993]: [0;1;33m[0;1;38:5:185mQPixmap::scaled: Pixmap is a null pixmap[0m
+[ 2295.812559] kioworker[2995]: [0;1;33m[0;1;38:5:185mQPixmap::scaled: Pixmap is a null pixmap[0m
+[ 2295.824558] kioworker[3001]: [0;1;33m[0;1;38:5:185mQPixmap::scaled: Pixmap is a null pixmap[0m
+[ 2296.150655] kioworker[2993]: [0;1;33m[0;1;38:5:185mQPixmap::scaled: Pixmap is a null pixmap[0m
+[ 2296.163797] kioworker[2995]: [0;1;33m[0;1;38:5:185mQPixmap::scaled: Pixmap is a null pixmap[0m
+[ 2296.166844] kioworker[2999]: [0;1;33m[0;1;38:5:185mQPixmap::scaled: Pixmap is a null pixmap[0m
+[ 2296.176443] kioworker[3001]: [0;1;33m[0;1;38:5:185mQPixmap::scaled: Pixmap is a null pixmap[0m
+[ 2333.437432] kioworker[2999]: [0;1;33m[0;1;38:5:185mQPixmap::scaled: Pixmap is a null pixmap[0m
+[ 2333.462675] kioworker[2999]: [0;1;33m[0;1;38:5:185mQPixmap::scaled: Pixmap is a null pixmap[0m
+[ 2333.490890] kioworker[2999]: [0;1;33m[0;1;38:5:185mQPixmap::scaled: Pixmap is a null pixmap[0m
+[ 2333.518656] kioworker[2999]: [0;1;33m[0;1;38:5:185mQPixmap::scaled: Pixmap is a null pixmap[0m
+[ 2349.330155][   T36] audit: type=1106 audit(1798037674.607:264): pid=2974 uid=0 auid=1000 ses=11 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2349.549901] runuser[2974]: pam_unix(runuser:session): session closed for user muslim
+[ 2349.339179][   T36] audit: type=1104 audit(1798037674.616:265): pid=2974 uid=0 auid=1000 ses=11 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2357.441306][   T36] audit: type=1103 audit(1798037682.718:266): pid=3019 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2357.441791][   T36] audit: type=1006 audit(1798037682.719:267): pid=3019 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=12 res=1
+[ 2357.445227][   T36] audit: type=1300 audit(1798037682.719:267): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7ffc733907c0 a2=4 a3=0 items=0 ppid=1 pid=3019 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=12 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 2357.445298][   T36] audit: type=1327 audit(1798037682.719:267): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 2357.692852] runuser[3019]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 2357.553375][   T36] audit: type=1105 audit(1798037682.828:268): pid=3019 uid=0 auid=1000 ses=12 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2362.901171] systemd[2401]: Started app-org.kde.konsole-3024.scope.
+[ 2365.174565] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2366.161464] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2367.286638] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2368.326857] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2370.504674] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2371.534401] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2374.723885] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2375.751882] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2410.602255] runuser[3019]: pam_unix(runuser:session): session closed for user muslim
+[ 2410.390408][   T36] audit: type=1106 audit(1798037735.668:269): pid=3019 uid=0 auid=1000 ses=12 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2410.390702][   T36] audit: type=1104 audit(1798037735.668:270): pid=3019 uid=0 auid=1000 ses=12 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2418.614223][   T36] audit: type=1103 audit(1798037743.891:271): pid=3080 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2418.617808][   T36] audit: type=1006 audit(1798037743.895:272): pid=3080 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=13 res=1
+[ 2418.620518][   T36] audit: type=1300 audit(1798037743.895:272): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7ffc4b0011c0 a2=4 a3=0 items=0 ppid=1 pid=3080 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=13 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 2418.620587][   T36] audit: type=1327 audit(1798037743.895:272): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 2418.862939] runuser[3080]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 2418.722608][   T36] audit: type=1105 audit(1798037744.000:273): pid=3080 uid=0 auid=1000 ses=13 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2419.023750] runuser[3080]: pam_unix(runuser:session): session closed for user muslim
+[ 2418.813206][   T36] audit: type=1106 audit(1798037744.090:274): pid=3080 uid=0 auid=1000 ses=13 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2418.819192][   T36] audit: type=1104 audit(1798037744.096:275): pid=3080 uid=0 auid=1000 ses=13 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2546.805432][   T36] audit: type=1103 audit(1798037872.084:276): pid=3110 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2546.811951][   T36] audit: type=1006 audit(1798037872.089:277): pid=3110 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=14 res=1
+[ 2546.812043][   T36] audit: type=1300 audit(1798037872.089:277): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7ffdcd7f4810 a2=4 a3=0 items=0 ppid=1 pid=3110 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=14 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 2546.812136][   T36] audit: type=1327 audit(1798037872.089:277): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 2547.074583] runuser[3110]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 2546.965474][   T36] audit: type=1105 audit(1798037872.244:278): pid=3110 uid=0 auid=1000 ses=14 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2561.467577][   T36] audit: type=1334 audit(1798037886.745:279): prog-id=100 op=LOAD
+[ 2561.475822][   T36] audit: type=1334 audit(1798037886.754:280): prog-id=101 op=LOAD
+[ 2561.478972][   T36] audit: type=1334 audit(1798037886.757:281): prog-id=102 op=LOAD
+[ 2561.731571] systemd[1]: Starting Time & Date Service...
+[ 2562.659445] systemd[1]: Started Time & Date Service.
+[ 2562.446226][   T36] audit: type=1130 audit(1798037887.725:282): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-timedated comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 2592.751205][   T36] audit: type=1334 audit(1798037918.026:283): prog-id=100 op=UNLOAD
+[ 2592.763837][   T36] audit: type=1131 audit(1798037918.027:284): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-timedated comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 2592.985375] systemd[1]: systemd-timedated.service: Deactivated successfully.
+[ 2592.811749][   T36] audit: type=1334 audit(1798037918.089:285): prog-id=102 op=UNLOAD
+[ 2592.811855][   T36] audit: type=1334 audit(1798037918.089:286): prog-id=101 op=UNLOAD
+[ 2598.907802] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2600.235906] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2601.566609] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2602.766399] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2604.636680] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2605.999978] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2607.314745] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2610.660605] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2612.065731] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2613.512536] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2615.200363] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2616.532472] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2617.924590] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2619.595364] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2620.881298] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2622.276598] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2623.758510] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2624.822806] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2625.880752] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2628.481517] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2629.801143] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2644.482482] kwin_wayland[2449]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 2653.560513] runuser[3110]: pam_unix(runuser:session): session closed for user muslim
+[ 2653.368750][   T36] audit: type=1106 audit(1798037978.648:287): pid=3110 uid=0 auid=1000 ses=14 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2653.370504][   T36] audit: type=1104 audit(1798037978.649:288): pid=3110 uid=0 auid=1000 ses=14 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2658.678411] systemd[2401]: Started dbus-:1.2-org.kde.KSplash@1.service.
+[ 2659.871455] plasmashell[2456]: [0;1;33m[0;1;38:5:185mqrc:/qt/qml/plasma/applet/org/kde/plasma/systemtray/main.qml:192:13: QML GridView: Binding loop detected for property "implicitWidth":
+qrc:/qt/qml/plasma/applet/org/kde/plasma/systemtray/main.qml:236:17[0m
+[ 2661.015520][   T36] audit: type=1103 audit(1798037986.293:289): pid=3518 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2661.026339][   T36] audit: type=1006 audit(1798037986.304:290): pid=3518 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=15 res=1
+[ 2661.028547][   T36] audit: type=1300 audit(1798037986.304:290): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7ffd1ad2da50 a2=4 a3=0 items=0 ppid=1 pid=3518 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=15 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 2661.028661][   T36] audit: type=1327 audit(1798037986.304:290): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 2661.297109] runuser[3518]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 2661.201417][   T36] audit: type=1105 audit(1798037986.480:291): pid=3518 uid=0 auid=1000 ses=15 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2661.606404] runuser[3518]: pam_unix(runuser:session): session closed for user muslim
+[ 2661.391222][   T36] audit: type=1106 audit(1798037986.669:292): pid=3518 uid=0 auid=1000 ses=15 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2661.391433][   T36] audit: type=1104 audit(1798037986.669:293): pid=3518 uid=0 auid=1000 ses=15 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2668.622314] plasmashell[2456]: [0;1;33m[0;1;38:5:185mSkipping a nested svg element, because SVG Document must not contain nested svg elements in Svg Tiny 1.2[0m
+[ 2668.634253] plasmashell[2456]: [0;1;33m[0;1;38:5:185mSkipping a nested svg element, because SVG Document must not contain nested svg elements in Svg Tiny 1.2[0m
+[ 2673.994998] plasmashell[2456]: [0;1;33m[0;1;38:5:185mNo object for name "@DEFAULT_SOURCE@" returning nullptr[0m
+[ 2704.892323] systemd[2401]: Starting Tell the user that updates are available (no installing)...
+[ 2705.841747] systemd[2401]: Finished Tell the user that updates are available (no installing).
+[ 2719.053906] plasma_waitforname[3513]: WaitForName: Service was not registered within timeout
+[ 2719.073612] systemd[2401]: [0;1;39mdbus-:1.2-org.kde.KSplash@1.service: Main process exited, code=exited, status=1/FAILURE[0m
+[ 2719.076394] systemd[2401]: [0;1;33m[0;1;38:5:185mdbus-:1.2-org.kde.KSplash@1.service: Failed with result 'exit-code'.[0m
+[ 2795.084527][   T36] audit: type=1103 audit(1798038120.363:294): pid=3558 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2795.085693][   T36] audit: type=1006 audit(1798038120.364:295): pid=3558 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=16 res=1
+[ 2795.085998][   T36] audit: type=1300 audit(1798038120.364:295): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7fff1cda6660 a2=4 a3=0 items=0 ppid=1 pid=3558 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=16 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 2795.086141][   T36] audit: type=1327 audit(1798038120.364:295): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 2795.322829] runuser[3558]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 2795.139190][   T36] audit: type=1105 audit(1798038120.418:296): pid=3558 uid=0 auid=1000 ses=16 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2795.378661] runuser[3558]: pam_unix(runuser:session): session closed for user muslim[ 2795.160824][   T36] audit: type=1106 audit(1798038120.439:297): pid=3558 uid=0 auid=1000 ses=16 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+
+[ 2795.161752][   T36] audit: type=1104 audit(1798038120.441:298): pid=3558 uid=0 auid=1000 ses=16 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2883.351454][   T36] audit: type=1103 audit(1798038208.631:299): pid=3584 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2883.352852][   T36] audit: type=1006 audit(1798038208.633:300): pid=3584 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=17 res=1
+[ 2883.355473][   T36] audit: type=1300 audit(1798038208.633:300): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7ffd51c1e4d0 a2=4 a3=0 items=0 ppid=1 pid=3584 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=17 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 2883.356075][   T36] audit: type=1327 audit(1798038208.633:300): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 2883.598895] runuser[3584]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 2883.426276][   T36] audit: type=1105 audit(1798038208.706:301): pid=3584 uid=0 auid=1000 ses=17 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2883.683485] runuser[3584]: pam_unix(runuser:session): session closed for user muslim
+[ 2883.465399][   T36] audit: type=1106 audit(1798038208.745:302): pid=3584 uid=0 auid=1000 ses=17 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2883.467407][   T36] audit: type=1104 audit(1798038208.746:303): pid=3584 uid=0 auid=1000 ses=17 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2971.598223][   T36] audit: type=1103 audit(1798038296.878:304): pid=3607 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2971.599690][   T36] audit: type=1006 audit(1798038296.879:305): pid=3607 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=18 res=1
+[ 2971.599750][   T36] audit: type=1300 audit(1798038296.879:305): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7ffd0e86ab50 a2=4 a3=0 items=0 ppid=1 pid=3607 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=18 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 2971.599778][   T36] audit: type=1327 audit(1798038296.879:305): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 2971.830844] runuser[3607]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 2971.648942][   T36] audit: type=1105 audit(1798038296.929:306): pid=3607 uid=0 auid=1000 ses=18 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2971.889906] runuser[3607]: pam_unix(runuser:session): session closed for user muslim
+[ 2971.672513][   T36] audit: type=1106 audit(1798038296.952:307): pid=3607 uid=0 auid=1000 ses=18 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2971.672610][   T36] audit: type=1104 audit(1798038296.952:308): pid=3607 uid=0 auid=1000 ses=18 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3059.841139][   T36] audit: type=1103 audit(1798038385.121:309): pid=3627 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3059.842859][   T36] audit: type=1006 audit(1798038385.122:310): pid=3627 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=19 res=1
+[ 3059.842940][   T36] audit: type=1300 audit(1798038385.122:310): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7fff10c752d0 a2=4 a3=0 items=0 ppid=1 pid=3627 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=19 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 3059.842970][   T36] audit: type=1327 audit(1798038385.122:310): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 3060.073985] runuser[3627]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 3059.889408][   T36] audit: type=1105 audit(1798038385.169:311): pid=3627 uid=0 auid=1000 ses=19 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3060.129288] runuser[3627]: pam_unix(runuser:session): session closed for user muslim
+[ 3059.910989][   T36] audit: type=1106 audit(1798038385.190:312): pid=3627 uid=0 auid=1000 ses=19 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3059.911078][   T36] audit: type=1104 audit(1798038385.190:313): pid=3627 uid=0 auid=1000 ses=19 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3148.069050][   T36] audit: type=1103 audit(1798038473.350:314): pid=3650 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3148.071025][   T36] audit: type=1006 audit(1798038473.352:315): pid=3650 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=20 res=1
+[ 3148.071100][   T36] audit: type=1300 audit(1798038473.352:315): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7fff89102010 a2=4 a3=0 items=0 ppid=1 pid=3650 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=20 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 3148.071129][   T36] audit: type=1327 audit(1798038473.352:315): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 3148.308649] runuser[3650]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 3148.136246][   T36] audit: type=1105 audit(1798038473.417:316): pid=3650 uid=0 auid=1000 ses=20 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3148.376310] runuser[3650]: pam_unix(runuser:session): session closed for user muslim
+[ 3148.157409][   T36] audit: type=1106 audit(1798038473.438:317): pid=3650 uid=0 auid=1000 ses=20 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3148.159231][   T36] audit: type=1104 audit(1798038473.439:318): pid=3650 uid=0 auid=1000 ses=20 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3236.326561][   T36] audit: type=1103 audit(1798038561.607:319): pid=3675 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3236.328409][   T36] audit: type=1006 audit(1798038561.608:320): pid=3675 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=21 res=1
+[ 3236.328489][   T36] audit: type=1300 audit(1798038561.608:320): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7fff76361ee0 a2=4 a3=0 items=0 ppid=1 pid=3675 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=21 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 3236.328521][   T36] audit: type=1327 audit(1798038561.608:320): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 3236.561749] runuser[3675]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 3236.381560][   T36] audit: type=1105 audit(1798038561.662:321): pid=3675 uid=0 auid=1000 ses=21 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3236.623735] runuser[3675]: pam_unix(runuser:session): session closed for user muslim
+[ 3236.404056][   T36] audit: type=1106 audit(1798038561.684:322): pid=3675 uid=0 auid=1000 ses=21 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3236.404611][   T36] audit: type=1104 audit(1798038561.685:323): pid=3675 uid=0 auid=1000 ses=21 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3324.588992][   T36] audit: type=1103 audit(1798038649.871:324): pid=3697 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3324.590829][   T36] audit: type=1006 audit(1798038649.872:325): pid=3697 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=22 res=1
+[ 3324.590907][   T36] audit: type=1300 audit(1798038649.872:325): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7ffeaf6ca300 a2=4 a3=0 items=0 ppid=1 pid=3697 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=22 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 3324.590958][   T36] audit: type=1327 audit(1798038649.872:325): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 3324.825356] runuser[3697]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 3324.642599][   T36] audit: type=1105 audit(1798038649.924:326): pid=3697 uid=0 auid=1000 ses=22 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3324.884332] runuser[3697]: pam_unix(runuser:session): session closed for user muslim
+[ 3324.664979][   T36] audit: type=1106 audit(1798038649.946:327): pid=3697 uid=0 auid=1000 ses=22 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3324.665074][   T36] audit: type=1104 audit(1798038649.946:328): pid=3697 uid=0 auid=1000 ses=22 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3412.819761][   T36] audit: type=1103 audit(1798038738.101:329): pid=3715 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3412.822250][   T36] audit: type=1006 audit(1798038738.103:330): pid=3715 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=23 res=1
+[ 3412.822324][   T36] audit: type=1300 audit(1798038738.103:330): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7ffe55295fc0 a2=4 a3=0 items=0 ppid=1 pid=3715 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=23 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 3412.822355][   T36] audit: type=1327 audit(1798038738.103:330): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 3413.054760] runuser[3715]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 3412.865529][   T36] audit: type=1105 audit(1798038738.147:331): pid=3715 uid=0 auid=1000 ses=23 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3413.105349] runuser[3715]: pam_unix(runuser:session): session closed for user muslim
+[ 3412.884496][   T36] audit: type=1106 audit(1798038738.166:332): pid=3715 uid=0 auid=1000 ses=23 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3412.885328][   T36] audit: type=1104 audit(1798038738.166:333): pid=3715 uid=0 auid=1000 ses=23 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3501.089808][   T36] audit: type=1103 audit(1798038826.373:334): pid=3742 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3501.091477][   T36] audit: type=1006 audit(1798038826.374:335): pid=3742 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=24 res=1
+[ 3501.091648][   T36] audit: type=1300 audit(1798038826.374:335): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7ffc90d61700 a2=4 a3=0 items=0 ppid=1 pid=3742 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=24 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 3501.093085][   T36] audit: type=1327 audit(1798038826.374:335): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 3501.329846] runuser[3742]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 3501.150683][   T36] audit: type=1105 audit(1798038826.434:336): pid=3742 uid=0 auid=1000 ses=24 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3501.392709] runuser[3742]: pam_unix(runuser:session): session closed for user muslim
+[ 3501.171544][   T36] audit: type=1106 audit(1798038826.454:337): pid=3742 uid=0 auid=1000 ses=24 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3501.171958][   T36] audit: type=1104 audit(1798038826.455:338): pid=3742 uid=0 auid=1000 ses=24 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3589.316063][   T36] audit: type=1103 audit(1798038914.597:339): pid=3763 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3589.317110][   T36] audit: type=1006 audit(1798038914.599:340): pid=3763 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=25 res=1
+[ 3589.317807][   T36] audit: type=1300 audit(1798038914.599:340): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7ffdcded45a0 a2=4 a3=0 items=0 ppid=1 pid=3763 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=25 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 3589.318024][   T36] audit: type=1327 audit(1798038914.599:340): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 3589.552344] runuser[3763]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 3589.362829][   T36] audit: type=1105 audit(1798038914.645:341): pid=3763 uid=0 auid=1000 ses=25 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3589.605345] runuser[3763]: pam_unix(runuser:session): session closed for user muslim
+[ 3589.384133][   T36] audit: type=1106 audit(1798038914.666:342): pid=3763 uid=0 auid=1000 ses=25 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3589.384222][   T36] audit: type=1104 audit(1798038914.667:343): pid=3763 uid=0 auid=1000 ses=25 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3677.582557][   T36] audit: type=1103 audit(1798039002.866:344): pid=3783 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3677.584591][   T36] audit: type=1006 audit(1798039002.868:345): pid=3783 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=26 res=1
+[ 3677.584664][   T36] audit: type=1300 audit(1798039002.868:345): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7fffde902230 a2=4 a3=0 items=0 ppid=1 pid=3783 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=26 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 3677.584698][   T36] audit: type=1327 audit(1798039002.868:345): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 3677.819951] runuser[3783]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 3677.632668][   T36] audit: type=1105 audit(1798039002.916:346): pid=3783 uid=0 auid=1000 ses=26 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3677.876435] runuser[3783]: pam_unix(runuser:session): session closed for user muslim
+[ 3677.655058][   T36] audit: type=1106 audit(1798039002.938:347): pid=3783 uid=0 auid=1000 ses=26 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3677.655190][   T36] audit: type=1104 audit(1798039002.939:348): pid=3783 uid=0 auid=1000 ses=26 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 3730.503439] earlyoom[633]: mem avail:  1614 of  2298 MiB (70.26%), swap free: 1448 of 1448 MiB (99.99%)
