@@ -1,0 +1,213 @@
+{
+  "_schema": "seerah_dates v1. لكل محطة: {\"title\": نفس عنوان المحطة في seerah_data.dart, \"hijri_month\": ١..١٢, \"hijri_day\": يوم الشهر أو ٠ لو اليوم مختلف فيه/مش محدد, \"hijri_year\": السنة الهجرية, \"source\": اسم المصدر, \"source_url\": رابط الصفحة, \"note\": توضيح}. قاعدة: مفيش تاريخ من غير مصدر مكتوب معاه، وأي محطة مش لاقي لها تاريخ بمصدر واضح بتفضل بره الملف (والكارت بيرجع لمحطة عشوائية بدل ما يخمّن).",
+  "version": 1,
+  "dates": [
+    {
+      "title": "الهجرة",
+      "hijri_month": 3,
+      "hijri_day": 12,
+      "hijri_year": 1,
+      "source": "إسلام ويب — الميقات الزمني لهجرة رسول الله ﷺ (فتوى ٤٩٤٦٦)",
+      "source_url": "https://www.islamweb.net/ar/fatwa/49466",
+      "note": "وصول النبي ﷺ المدينة يوم اثني عشر من ربيع الأول"
+    },
+    {
+      "title": "غزوة ودان (الأبواء)",
+      "hijri_month": 2,
+      "hijri_day": 0,
+      "hijri_year": 2,
+      "source": "إسلام ويب — موسوعة السيرة: غزوة الأبواء (ودان)",
+      "source_url": "https://www.islamweb.net/ar/library/content/200/17004/",
+      "note": "أول غزوة، خرج في صفر سنة اثنتين"
+    },
+    {
+      "title": "غزوة بواط",
+      "hijri_month": 3,
+      "hijri_day": 0,
+      "hijri_year": 2,
+      "source": "إسلام ويب — موسوعة السيرة: غزوة بواط",
+      "source_url": "https://www.islamweb.net/ar/library/content/200/17010/",
+      "note": "ربيع الأول عند ابن سعد وربيع الآخر عند غيره — الشهر مختلف فيه"
+    },
+    {
+      "title": "غزوة العشيرة",
+      "hijri_month": 6,
+      "hijri_day": 0,
+      "hijri_year": 2,
+      "source": "إسلام ويب — موسوعة السيرة: غزوة العشيرة",
+      "source_url": "https://www.islamweb.net/ar/library/content/200/17012/",
+      "note": "جمادى الآخرة عند ابن سعد، وجمادى الأولى عند ابن إسحاق"
+    },
+    {
+      "title": "غزوة بدر الكبرى",
+      "hijri_month": 9,
+      "hijri_day": 17,
+      "hijri_year": 2,
+      "source": "إسلام ويب — موسوعة السيرة: وقت غزوة بدر",
+      "source_url": "https://www.islamweb.net/ar/library/content/200/17026/",
+      "note": "السابع عشر من رمضان، وقيل التاسع عشر"
+    },
+    {
+      "title": "غزوة بني سليم",
+      "hijri_month": 10,
+      "hijri_day": 0,
+      "hijri_year": 2,
+      "source": "إسلام ويب — السيرة النبوية لابن هشام: غزوة بني سليم بالكدر",
+      "source_url": "https://www.islamweb.net/ar/library/content/58/910/",
+      "note": "بعد بدر بسبع ليال، وبقية شوال"
+    },
+    {
+      "title": "غزوة ذي أمر",
+      "hijri_month": 1,
+      "hijri_day": 0,
+      "hijri_year": 3,
+      "source": "إسلام ويب — سير أعلام النبلاء: غزوة ذي أمر",
+      "source_url": "https://www.islamweb.net/ar/library/content/60/6260/",
+      "note": "المحرم عند ابن إسحاق، وربيع الأول عند الواقدي"
+    },
+    {
+      "title": "غزوة بحران",
+      "hijri_month": 4,
+      "hijri_day": 0,
+      "hijri_year": 3,
+      "source": "إسلام ويب — الدرر في اختصار المغازي والسير: غزوة بحران",
+      "source_url": "https://www.islamweb.net/ar/library/content/1039/64/",
+      "note": "أقام ربيع الآخر وجمادى الأولى سنة ثلاث"
+    },
+    {
+      "title": "غزوة أحد",
+      "hijri_month": 10,
+      "hijri_day": 0,
+      "hijri_year": 3,
+      "source": "إسلام ويب — موسوعة السيرة: وقت غزوة أحد",
+      "source_url": "https://www.islamweb.net/ar/library/content/200/17132/",
+      "note": "الشهر متفق عليه (شوال سنة ٣)، واليوم مختلف فيه: ٧ أو ٨ أو ٩ أو ١١ أو نصف الشهر — فما بنحدّدش يوم"
+    },
+    {
+      "title": "غزوة حمراء الأسد",
+      "hijri_month": 10,
+      "hijri_day": 0,
+      "hijri_year": 3,
+      "source": "إسلام ويب — الدرر في اختصار المغازي والسير: غزوة حمراء الأسد",
+      "source_url": "https://www.islamweb.net/ar/library/content/1039/73/",
+      "note": "يوم الأحد اللي بعد أحد، والنصف من شوال سنة ثلاث"
+    },
+    {
+      "title": "غزوة بني النضير",
+      "hijri_month": 3,
+      "hijri_day": 0,
+      "hijri_year": 4,
+      "source": "إسلام ويب — موسوعة السيرة: وقت غزوة بني النضير",
+      "source_url": "https://www.islamweb.net/ar/library/content/200/17234/",
+      "note": "ربيع الأول سنة أربع على المشهور"
+    },
+    {
+      "title": "غزوة بدر الآخرة",
+      "hijri_month": 8,
+      "hijri_day": 0,
+      "hijri_year": 4,
+      "source": "إسلام ويب — موسوعة السيرة: وقت الغزوة وسببها (بدر الآخرة)",
+      "source_url": "https://www.islamweb.net/ar/library/content/200/17268/",
+      "note": "شعبان عند ابن إسحاق، وذو القعدة عند الواقدي"
+    },
+    {
+      "title": "غزوة دومة الجندل",
+      "hijri_month": 3,
+      "hijri_day": 0,
+      "hijri_year": 5,
+      "source": "إسلام ويب — موسوعة السيرة: وقت الغزوة وسببها (دومة الجندل)",
+      "source_url": "https://www.islamweb.net/ar/library/content/200/17274/",
+      "note": "ربيع الأول سنة خمس"
+    },
+    {
+      "title": "غزوة بني المصطلق",
+      "hijri_month": 8,
+      "hijri_day": 0,
+      "hijri_year": 5,
+      "source": "إسلام ويب — موسوعة السيرة: وقت غزوة بني المصطلق",
+      "source_url": "https://www.islamweb.net/ar/library/content/200/17356/",
+      "note": "شعبان سنة خمس عند الواقدي والبيهقي، وسنة ست عند ابن إسحاق"
+    },
+    {
+      "title": "غزوة الخندق",
+      "hijri_month": 10,
+      "hijri_day": 0,
+      "hijri_year": 5,
+      "source": "إسلام ويب — موسوعة السيرة: عام غزوة الخندق",
+      "source_url": "https://www.islamweb.net/ar/library/content/200/17277/",
+      "note": "شوال سنة خمس عند الجمهور، واليوم مش محدد"
+    },
+    {
+      "title": "غزوة بني لحيان",
+      "hijri_month": 5,
+      "hijri_day": 0,
+      "hijri_year": 6,
+      "source": "إسلام ويب — سير أعلام النبلاء: سنة ست — غزوة بني لحيان",
+      "source_url": "https://www.islamweb.net/ar/library/content/60/6299/",
+      "note": "جمادى الأولى سنة ست عند ابن إسحاق"
+    },
+    {
+      "title": "صلح الحديبية",
+      "hijri_month": 11,
+      "hijri_day": 0,
+      "hijri_year": 6,
+      "source": "إسلام ويب — موسوعة السيرة: وقت غزوة الحديبية",
+      "source_url": "https://www.islamweb.net/ar/library/content/200/17372/",
+      "note": "ذو القعدة سنة ست، واليوم مش محدد"
+    },
+    {
+      "title": "غزوة خيبر",
+      "hijri_month": 1,
+      "hijri_day": 0,
+      "hijri_year": 7,
+      "source": "إسلام ويب — موسوعة السيرة: عام غزوة خيبر",
+      "source_url": "https://www.islamweb.net/ar/library/content/200/17407/",
+      "note": "المحرم سنة سبع عند الجمهور، وقيل جمادى الأولى"
+    },
+    {
+      "title": "عمرة القضاء",
+      "hijri_month": 11,
+      "hijri_day": 0,
+      "hijri_year": 7,
+      "source": "إسلام ويب — موسوعة السيرة: عمرة القضاء",
+      "source_url": "https://www.islamweb.net/ar/library/content/200/17450/",
+      "note": "ذو القعدة سنة سبع"
+    },
+    {
+      "title": "فتح مكة",
+      "hijri_month": 9,
+      "hijri_day": 20,
+      "hijri_year": 8,
+      "source": "إسلام ويب — الدرر لابن عبد البر: غزوة فتح مكة",
+      "source_url": "https://www.islamweb.net/ar/library/content/1039/103/",
+      "note": "«لعشر بقين من رمضان سنة ثمان» يعني العشرين"
+    },
+    {
+      "title": "غزوة حنين",
+      "hijri_month": 10,
+      "hijri_day": 0,
+      "hijri_year": 8,
+      "source": "إسلام ويب — موسوعة السيرة: غزوة حنين",
+      "source_url": "https://www.islamweb.net/ar/library/content/200/17553/",
+      "note": "شوال سنة ثمان"
+    },
+    {
+      "title": "حجة الوداع",
+      "hijri_month": 12,
+      "hijri_day": 9,
+      "hijri_year": 10,
+      "source": "إسلام ويب — نص خطبة الرسول ﷺ في حجة الوداع بعرفة",
+      "source_url": "https://www.islamweb.net/ar/library/content/200/17720/",
+      "note": "الخطبة يوم عرفة، وهو التاسع من ذي الحجة"
+    },
+    {
+      "title": "الوداع",
+      "hijri_month": 3,
+      "hijri_day": 12,
+      "hijri_year": 11,
+      "source": "إسلام ويب — متى توفي النبي ﷺ؟ (فتوى ١٩٢٣٩)",
+      "source_url": "https://www.islamweb.net/ar/fatwa/19239",
+      "note": "الثاني عشر من ربيع الأول، السنة الحادية عشرة للهجرة"
+    }
+  ]
+}

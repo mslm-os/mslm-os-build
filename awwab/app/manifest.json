@@ -1,0 +1,37 @@
+{
+    "name": "أوّاب — رفيقك في الصلاة والأذكار",
+    "short_name": "أوّاب",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#F7F1E7",
+    "theme_color": "#F7F1E7",
+    "description": "أوّاب — رفيقك في الصلاة والأذكار والمهام اليومية.",
+    "lang": "ar",
+    "dir": "rtl",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

@@ -1049,6 +1049,10 @@ if [ -f awwab/index.html ] && [ -f awwab/manifest.json ]; then
   [ -f awwab/icon.svg ] && cp awwab/icon.svg $M/modules/awwab/icon.svg
   if [ -f awwab/app/index.html ]; then
     rm -rf $M/modules/awwab/app; cp -r awwab/app $M/modules/awwab/app
+    # flutter build web writes <base href="/">, which points every asset at the module server root. The app is
+    # served from /awwab/app/, so the base has to name that path or nothing loads.
+    sed -i 's|<base href="/">|<base href="/awwab/app/">|' $M/modules/awwab/app/index.html
+    grep -q '<base href="/awwab/app/">' $M/modules/awwab/app/index.html || { echo "MSLM AWWAB FAILED: could not set the base href"; exit 1; }
     echo "MSLM AWWAB: bundled web build copied, the module works offline"
   else
     echo "MSLM AWWAB: no local web build (awwab/app/), the module opens the hosted app"
