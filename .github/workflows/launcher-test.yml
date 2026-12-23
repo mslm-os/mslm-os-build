@@ -1,0 +1,12 @@
+name: launcher-test
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mslm-webapp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: mslm-webapp launcher checks
+        run: sh test/test-mslm-webapp.sh

@@ -1,0 +1,39 @@
+name: ui-tour
+# Boots an ISO under QEMU (TCG) and captures real screenshots of the live session. Frames are pushed to the
+# branch ui-tour-<run_id> as they are taken. Dispatch only; release_tag is required.
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Exact release tag holding the ISO, e.g. iso-1234567890"
+        required: true
+      only:
+        description: "Leave empty for the full tour, or 'login' for boot + probes + login screen only"
+        required: false
+        default: ""
+permissions:
+  contents: write   # only to push the evidence branch
+jobs:
+  tour:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: download ISO
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.release_tag }}
+        run: |
+          set -euo pipefail
+          [ -n "$TAG" ] || { echo "release_tag is required"; exit 1; }
+          mkdir -p iso && gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern '*.iso' --dir iso
+          ls -lh iso
+      - name: install qemu
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq qemu-system-x86 xorriso imagemagick python3
+      - name: tour
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TOUR_ONLY: ${{ inputs.only }}
+        run: python3 scripts/ui_tour.py iso/*.iso out

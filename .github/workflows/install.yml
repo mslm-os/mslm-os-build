@@ -1,0 +1,127 @@
+name: install-test
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: build-iso run id
+        required: true
+      greeter:
+        description: yes = after the check add a 2nd user and a us,ara layout and restart the login screen (greeter test)
+        required: false
+        default: 'no'
+permissions:
+  actions: read
+  contents: write
+jobs:
+  boot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: download ISO from the private release (if any)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download iso-${{ github.event.inputs.run_id }} --pattern '*.iso' --repo ${{ github.repository }} || true
+      - uses: actions/download-artifact@v4
+        if: ${{ hashFiles('*.iso') == '' }}
+        with:
+          name: muslim-os-iso
+          run-id: ${{ github.event.inputs.run_id }}
+          github-token: ${{ github.token }}
+      - name: boot in qemu and take screenshots
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq qemu-system-x86 ffmpeg imagemagick
+          ISO=$(ls *.iso | head -1); ls -lh "$ISO"
+          ACCEL=tcg; [ -e /dev/kvm ] && { sudo chmod 666 /dev/kvm; ACCEL=kvm; }
+          echo "accel=$ACCEL"
+          mkdir shots
+          qemu-img create -f qcow2 disk.img 20G
+          qemu-system-x86_64 -m 3072 -smp 2 -accel $ACCEL -cdrom "$ISO" -drive file=disk.img,if=virtio -boot d -vga std -display none -device qemu-xhci -device usb-tablet -qmp unix:/tmp/qmp,server,nowait -monitor unix:/tmp/mon,server,nowait &
+          sleep 2
+          key() { echo "sendkey $1" | nc -U -q1 /tmp/mon > /dev/null || true; sleep 0.3; }
+          cat > click.py <<'PY'
+          import socket, json, sys
+          x, y = float(sys.argv[1]), float(sys.argv[2])
+          s = socket.socket(socket.AF_UNIX); s.connect('/tmp/qmp'); f = s.makefile('rw')
+          f.readline()
+          def cmd(o):
+              f.write(json.dumps(o) + '\n'); f.flush(); return f.readline()
+          cmd({'execute': 'qmp_capabilities'})
+          ax = lambda v, m: int(v / m * 32767)
+          ev = lambda d: cmd({'execute': 'input-send-event', 'arguments': {'events': d}})
+          ev([{'type': 'abs', 'data': {'axis': 'x', 'value': ax(x, 1280)}}, {'type': 'abs', 'data': {'axis': 'y', 'value': ax(y, 800)}}])
+          ev([{'type': 'btn', 'data': {'button': 'left', 'down': True}}])
+          ev([{'type': 'btn', 'data': {'button': 'left', 'down': False}}])
+          PY
+          click() { python3 click.py "$1" "$2" || true; sleep 0.5; }
+          typestr() { for ((j=0;j<${#1};j++)); do c="${1:$j:1}"; case "$c" in " ") key spc;; [A-Z]) key "shift-${c,,}";; *) key "$c";; esac; done; }
+          shot() { echo "screendump $PWD/shots/$1.ppm" | nc -U -q1 /tmp/mon > /dev/null || true; convert "shots/$1.ppm" -resize 800x -colors 64 "shots/$1.png" 2>/dev/null; rm -f "shots/$1.ppm"; }
+          # ~60 s: Calamares up. Walk: Welcome -> Location -> Keyboard -> Partitions -> Users -> Summary -> Install
+          for i in $(seq -w 1 300); do
+            shot s$i
+            n=$((10#$i))
+            case $n in
+              50|62|74) key alt-n ;;
+              84) click 458 166 ;;
+              96) key alt-n ;;
+              104) typestr "Test User" ;;
+              108) click 424 344; typestr "mslmtest123" ;;
+              112) click 627 344; typestr "mslmtest123" ;;
+              116) click 334 384 ;;
+              120) key alt-n ;;
+              130) key alt-i ;;
+            esac
+            if [ $n -gt 135 ]; then sleep 5; else sleep 2; fi
+          done
+          echo quit | nc -U -q1 /tmp/mon || true
+          sleep 3
+          # reboot the installed disk (no ISO)
+          mkdir shots2
+          qemu-system-x86_64 -m 2048 -smp 2 -accel $ACCEL -drive file=disk.img,if=virtio -boot c -vga std -display none -monitor unix:/tmp/mon2,server,nowait &
+          sleep 2
+          key2() { echo "sendkey $1" | nc -U -q1 /tmp/mon2 > /dev/null || true; sleep 0.3; }
+          type2() { for ((j=0;j<${#1};j++)); do c="${1:$j:1}"; case "$c" in " ") key2 spc;; "-") key2 minus;; "/") key2 slash;; ".") key2 dot;; ";") key2 semicolon;; "_") key2 shift-minus;; "=") key2 equal;; ",") key2 comma;; ":") key2 shift-semicolon;; "&") key2 shift-7;; "|") key2 shift-backslash;; [A-Z]) key2 "shift-${c,,}";; *) key2 "$c";; esac; done; }
+          GR="${{ inputs.greeter }}"; NF=276; [ "$GR" = yes ] && NF=330
+          for i in $(seq -w 1 $NF); do
+            echo "screendump $PWD/shots2/b$i.ppm" | nc -U -q1 /tmp/mon2 > /dev/null || true
+            convert "shots2/b$i.ppm" -resize 800x -colors 64 "shots2/b$i.png" 2>/dev/null; rm -f "shots2/b$i.ppm"
+            n=$((10#$i))
+            case $n in
+              110) type2 "mslmtest123"; key2 ret ;;
+              140) key2 alt-f4 ;;
+              144) key2 alt-f4 ;;
+              150) key2 alt-f2 ;;
+              154) type2 "konsole"; key2 ret ;;
+              170) type2 "free -m; swapon --show; systemctl --failed"; key2 ret ;;
+              190) type2 "clear; wine --version; cat /usr/share/mslm/dropped-packages.txt"; key2 ret ;;
+              210) type2 "clear; free -m"; key2 ret ;;
+              215) type2 "clear; MSLM_CHECK_ALLOW_NONROOT=1 mslm-post-install-check"; key2 ret ;;
+              252) type2 "clear; df -h / | tail -1; pacman -Qq | wc -l; calamares --version | head -1"; key2 ret ;;
+              258) type2 "clear; nmcli general status; nmcli device | head -4"; key2 ret ;;
+              264) type2 "clear; fc-list :lang=ar family | sort -u | head -6; locale | head -2"; key2 ret ;;
+              266) [ "$GR" = yes ] || { type2 "clear; mslm-app settings &"; key2 ret; } ;;
+              272) [ "$GR" = yes ] && { type2 "sudo useradd -m second"; key2 ret; } ;;
+              277) [ "$GR" = yes ] && { type2 "mslmtest123"; key2 ret; } ;;
+              282) [ "$GR" = yes ] && { type2 "sudo localectl set-x11-keymap us,ara"; key2 ret; } ;;
+              288) [ "$GR" = yes ] && { type2 "sudo systemctl restart sddm"; key2 ret; } ;;
+            esac
+            sleep 3
+          done
+          echo quit | nc -U -q1 /tmp/mon2 || true
+          ls shots | wc -l; ls shots2 | wc -l
+          cd shots; ffmpeg -loglevel error -framerate 4 -pattern_type glob -i 's*.png' -c:v libx264 -crf 34 -pix_fmt yuv420p ../boot.mp4 || true; cd ..
+      - name: publish results to a branch (artifact quota workaround)
+        if: always()
+        run: |
+          tar cf r.tar shots2 boot.mp4 || true
+          git config --global user.email ci@example.com; git config --global user.name ci
+          git clone -q --depth 1 https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} repo
+          cd repo; git checkout -q --orphan results-${{ github.run_id }}; git rm -rfq . || true
+          cp ../r.tar .; git add r.tar; git commit -qm results; git push -q origin results-${{ github.run_id }}
+      - uses: actions/upload-artifact@v4
+        continue-on-error: true
+        with:
+          name: install-shots
+          path: |
+            shots/*.png
+            shots2/*.png
+            boot.mp4

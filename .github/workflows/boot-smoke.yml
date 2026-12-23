@@ -1,0 +1,64 @@
+name: boot-smoke
+# Boots the built ISO headless under QEMU (TCG, hosted runners have no KVM) and checks it reaches the live
+# environment. This proves the ISO boots. It does NOT prove an install works.
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Exact release tag holding the ISO, e.g. iso-1234567890 (required, never guessed)"
+        required: true
+      timeout_minutes:
+        description: "Max minutes to wait for the marker"
+        required: false
+        default: "120"
+permissions:
+  contents: write   # only to push the evidence branch; the artifact quota is exhausted
+jobs:
+  boot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - name: download ISO from the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG_IN: ${{ inputs.release_tag }}
+        run: |
+          set -euo pipefail
+          TAG="$TAG_IN"
+          [ -n "$TAG" ] || { echo "release_tag is required"; exit 1; }
+          echo "release tag: $TAG"
+          mkdir -p iso && gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern '*.iso' --dir iso
+          ls -lh iso
+          echo "ISO_TAG=$TAG" >> "$GITHUB_ENV"
+      - name: install qemu
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq qemu-system-x86 xorriso imagemagick python3
+          qemu-system-x86_64 --version | head -1
+      - name: boot and check
+        env:
+          TIMEOUT_MIN: ${{ inputs.timeout_minutes || '120' }}
+        run: python3 scripts/boot_smoke.py iso/*.iso out
+      - name: push evidence to a branch (artifact quota is exhausted)
+        if: always()
+        run: |
+          set -u
+          [ -d out ] || exit 0
+          git config --global user.email ci@example.com; git config --global user.name ci
+          B="boot-evidence-${GITHUB_RUN_ID}"
+          rm -rf /tmp/ev && mkdir /tmp/ev && cp out/* /tmp/ev/ 2>/dev/null || true
+          [ -f /tmp/ev/screen.png ] && convert /tmp/ev/screen.png -resize 1024x /tmp/ev/screen-1024.png || true
+          git clone -q --depth 1 "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}" /tmp/repo
+          cd /tmp/repo && git checkout -q --orphan "$B" && git rm -rfq . || true
+          cp /tmp/ev/* . && echo "ISO tag: $ISO_TAG" > iso-tag.txt
+          git add -A && git commit -qm "boot evidence for run ${GITHUB_RUN_ID}" && git push -q origin "$B"
+          echo "evidence branch: $B"
+      - name: upload evidence artifact
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: boot-evidence
+          path: out/
+          if-no-files-found: warn

@@ -1,0 +1,42 @@
+name: build-iso
+on: [workflow_dispatch]
+permissions:
+  contents: write
+jobs:
+  iso:
+    runs-on: ubuntu-latest
+    container:
+      image: archlinux:latest
+      options: --privileged -v /mnt:/mnt
+    steps:
+      - uses: actions/checkout@v4
+      - name: build
+        env:
+          MSLM_REPO_TOKEN: ${{ secrets.MSLM_REPO_TOKEN }}
+        run: bash muslim-build.sh
+      - name: publish ISO as a DRAFT release asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ISO="$(cat /mnt/iso-path)"
+          ls -lh "$ISO"
+          SIZE=$(stat -c%s "$ISO")
+          echo "ISO is $SIZE bytes"
+          # GitHub rejects a release asset over 2 GiB (2147483648 bytes). Fail here, before anything is uploaded,
+          # rather than after a 47-minute build.
+          if [ "$SIZE" -gt 2147483648 ]; then
+            echo "ISO is $SIZE bytes, over the 2 GiB release-asset cap; nothing uploaded"
+            exit 1
+          fi
+          pacman -Sy --noconfirm github-cli > /dev/null
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          # --draft: the image is not published by this workflow. Somebody has to review it and publish it by hand.
+          gh release create iso-${{ github.run_id }} "$ISO" --repo ${{ github.repository }} \
+            --title "ISO ${{ github.run_id }}" --notes "test build, draft, not published" --draft
+      - uses: actions/upload-artifact@v4
+        continue-on-error: true
+        with:
+          name: mslm-os-iso
+          path: |
+            /mnt/out/*.iso
+            /out/*.iso

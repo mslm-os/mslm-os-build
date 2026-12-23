@@ -1,0 +1,29 @@
+name: build-iso-sddmv2 (test only)
+on: [workflow_dispatch]
+permissions:
+  contents: write
+jobs:
+  iso:
+    runs-on: ubuntu-latest
+    container:
+      image: archlinux:latest
+      options: --privileged -v /mnt:/mnt
+    steps:
+      - uses: actions/checkout@v4
+      - name: build
+        env:
+          MSLM_SDDM_V2: "1"
+        run: bash muslim-build.sh
+      - name: publish ISO as a private release asset (artifact quota workaround)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ls -lh /mnt/out/*.iso
+          pacman -Sy --noconfirm github-cli > /dev/null
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          gh release create iso-${{ github.run_id }} /mnt/out/*.iso --repo ${{ github.repository }} --title "ISO SDDM-v2 test ${{ github.run_id }}" --notes "test build, private" --prerelease
+      - uses: actions/upload-artifact@v4
+        continue-on-error: true
+        with:
+          name: muslim-os-iso
+          path: /mnt/out/*.iso

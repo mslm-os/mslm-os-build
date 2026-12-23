@@ -1,0 +1,20 @@
+# added on top of archiso "releng" package list
+plasma-desktop
+plasma-nm
+plasma-pa
+sddm
+konsole
+dolphin
+firefox
+noto-fonts
+noto-fonts-emoji
+ttf-amiri
+plymouth
+wine
+wine-mono
+wine-gecko
+winetricks
+python
+python-pip
+ollama
+qt6-translations
