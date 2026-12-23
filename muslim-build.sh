@@ -197,7 +197,7 @@ cat > $S/survey.html <<'EOF'
 <p>اهتمامك<br><select id="t" style="width:100%;padding:8px"><option>مذاكرة</option><option>برمجة</option><option>قرآن وأذكار</option><option>استخدام عادي</option></select></p>
 <button style="width:100%;padding:10px;border:0;border-radius:12px;background:#d4a24c;color:#1a1306;font-size:16px">ابدأ</button></form></body></html>
 EOF
-# ---- app-window look for the browser modules (رفيق, the store, the rest)
+# ---- app-window look for the browser modules (أوّاب, the store, the rest)
 # Firefox 161 ignores --app, so a module otherwise opens as a normal window with a tab strip and an address bar.
 # Each module gets its own profile copied from a read-only template on first launch: --no-remote makes each launch a
 # separate process, so two modules can be open at once, and userChrome.css collapses the browser chrome inside the
@@ -564,7 +564,7 @@ Presentation {
       text: "أهلا بك في MSLM OS\nنظام سريع وجميل بشكل زجاجي" } } }
   Slide { Rectangle { anchors.fill: parent; color: "#16202f"
     Text { anchors.centerIn: parent; color: "white"; font.pixelSize: 30; horizontalAlignment: Text.AlignHCenter
-      text: "رفيق معاك في كل خطوة\nومواقيت الصلاة والمصحف والأذكار جوه النظام" } } }
+      text: "أوّاب معاك في كل خطوة\nومواقيت الصلاة والمصحف والأذكار جوه النظام" } } }
 }
 XEOF
 printf '[Daemon]\nAutolock=false\nLockOnResume=false\n' > $A/etc/xdg/kscreenlockerrc

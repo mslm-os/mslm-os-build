@@ -272,7 +272,7 @@ if shell_ok:
         run("echo AWWAB_SRV; for i in $(seq 1 25); do ss -ltn | grep -q 17878 && break; sleep 2; done; ss -ltn | grep 17878 || echo AWWAB_NO_SERVER; pgrep -af mslm-app | cut -c1-160; " + HTTP("/awwab/index.html") + "; echo '--log--'; tail -5 /tmp/mslm-app.log 2>&1; echo '--out--'; head -8 /tmp/awwab.out 2>&1; echo AWWAB_SRV_END", 60)
         _rout = text()[len(_r0):]
         if "AWWAB_NO_SERVER" in _rout or "HTTP=200" not in _rout:
-            q.mouse(); q.shot("30-awwab-FAILED", "rafiq did not serve on 17878")
+            q.mouse(); q.shot("30-awwab-FAILED", "awwab did not serve on 17878")
             publish("awwab failed")
             log("AWWAB FAILED: awwab/index.html did not answer 200 on 127.0.0.1:17878. " + _rout[-1200:])
             q.stop(); write_index(); sys.exit(1)
@@ -285,7 +285,7 @@ if shell_ok:
         q.mouse(); q.shot("32-awwab-second-launch", "second awwab launch while the first is still open")
         publish("awwab second launch")
         # what the compositor calls these windows: on Wayland the app id is what groups them
-        run("echo APPID; for c in 'qdbus6 org.kde.KWin /KWin org.kde.KWin.getWindowInfo' 'qdbus6 org.kde.KWin /KWin supportInformation' 'busctl --user call org.kde.KWin /KWin org.kde.KWin getWindowInfo'; do echo \"== $c\"; eval $c 2>&1 | head -30; done; echo '--cmdlines--'; for p in $(pgrep -f 'mslm-app|rafiq'); do tr '\\0' ' ' < /proc/$p/cmdline; echo; done; echo APPID_END", 40)
+        run("echo APPID; for c in 'qdbus6 org.kde.KWin /KWin org.kde.KWin.getWindowInfo' 'qdbus6 org.kde.KWin /KWin supportInformation' 'busctl --user call org.kde.KWin /KWin org.kde.KWin getWindowInfo'; do echo \"== $c\"; eval $c 2>&1 | head -30; done; echo '--cmdlines--'; for p in $(pgrep -f 'mslm-app|awwab'); do tr '\\0' ' ' < /proc/$p/cmdline; echo; done; echo APPID_END", 40)
         publish("awwab second launch and app id")
         publish("awwab from the desktop entry")
         run("pkill -u muslim firefox; sleep 5; echo AWWAB_KILLED; pgrep -a firefox | cut -c1-80; echo AWWAB_KILLED_END", 8)
@@ -306,7 +306,7 @@ if shell_ok:
         publish("store module")
         run("pkill -u muslim firefox; pkill -u muslim -f mslm-app; sleep 4; echo STORE_KILLED; pgrep -a firefox | cut -c1-80; echo STORE_KILLED_END", 8)
         run("echo WINPROBE_LOG; cat /tmp/winprobe.log 2>&1 | cut -c1-200; echo WINPROBE_LOG_END", 15)
-        run("echo APP1; grep -hE '^(Name|Exec|Icon)=' /usr/share/applications/rafiq.desktop /usr/share/applications/mslm-store.desktop 2>&1; echo; ss -ltn 2>&1 | head -8; echo APP1_END", 10)
+        run("echo APP1; grep -hE '^(Name|Exec|Icon)=' /usr/share/applications/mslm-awwab.desktop /usr/share/applications/mslm-store.desktop 2>&1; echo; ss -ltn 2>&1 | head -8; echo APP1_END", 10)
         run("echo AZ5F; journalctl -b -u plymouth-start --no-pager -o cat 2>&1 | tail -6; echo '--quit--'; journalctl -b -u plymouth-quit --no-pager -o cat 2>&1 | tail -6; echo '--errs--'; journalctl -b --no-pager 2>&1 | grep -iE 'plymouth' | grep -iE 'error|fail|cannot|unable|not found|invalid|theme|no such' | tail -20; echo AZ5F_END", 20)
         run("echo AZ6F; plymouth-set-default-theme -l 2>&1 | tr '\\n' ' '; echo; cat /etc/plymouth/plymouthd.conf 2>&1; ls -la /usr/share/plymouth/themes/mslm-black 2>&1; echo AZ6F_END", 20)
         run("echo AZ7F; for i in $(find /boot /run/archiso/bootmnt/arch/boot/x86_64 -maxdepth 1 -name 'initramfs*.img' 2>/dev/null); do echo \"FILE $i\"; ls -l \"$i\"; command -v lsinitcpio >/dev/null && lsinitcpio -l \"$i\" 2>&1 | grep -iE 'plymouth|mslm' | head -30 || echo NO_LSINITCPIO; done; echo AZ7F_END", 45)
@@ -387,10 +387,10 @@ if shell_ok:
         if D2:
             shutil.copy(f"{out}/03-desktop-final.png", f"{out}/desktop.png")
             q.stop(); publish("direct2 final"); log("done (direct2)"); sys.exit(0)
-        run("pkill -u muslim -f mslm-app; pkill -u muslim firefox; sleep 3; echo RAFIQ_TRY", 8)
-        send(f"({U}kioclient6 exec /home/muslim/Desktop/rafiq.desktop >/tmp/awwab.out 2>&1 &) ; echo LAUNCHED_rafiq")
-        time.sleep(75); q.mouse(); q.shot("10-icon-rafiq", "kioclient6 exec rafiq.desktop")
-        run("echo CHK_rafiq; grep -E '^(Exec|Icon)' /home/muslim/Desktop/rafiq.desktop; pgrep -a firefox | cut -c1-200; cat /tmp/awwab.out | head -10; echo CHK_END", 8)
+        run("pkill -u muslim -f mslm-app; pkill -u muslim firefox; sleep 3; echo AWWAB_TRY", 8)
+        send(f"({U}kioclient6 exec /home/muslim/Desktop/awwab.desktop >/tmp/awwab.out 2>&1 &) ; echo LAUNCHED_awwab")
+        time.sleep(75); q.mouse(); q.shot("10-icon-awwab", "kioclient6 exec awwab.desktop")
+        run("echo CHK_awwab; grep -E '^(Exec|Icon)' /home/muslim/Desktop/awwab.desktop; pgrep -a firefox | cut -c1-200; cat /tmp/awwab.out | head -10; echo CHK_END", 8)
         shutil.copy(f"{out}/03-desktop-final.png", f"{out}/desktop.png")
         q.stop(); publish("direct final"); log("done (direct)"); sys.exit(0)
 
@@ -488,7 +488,7 @@ if shell_ok:
     publish("batch2a: settings pages")
     app("files", "dolphin", 50, "Dolphin file manager")
     app("terminal", "konsole", 40, "Konsole terminal")
-    app("rafiq", "kioclient6 exec /usr/share/applications/mslm-awwab.desktop", 90, "Rafiq opened from its desktop entry (mslm-app on 17878)", "mslm-app")
+    app("awwab", "kioclient6 exec /usr/share/applications/mslm-awwab.desktop", 90, "Awwab opened from its desktop entry (mslm-app on 17878)", "mslm-app")
     app("welcome-survey", "firefox --no-remote --new-window file:///usr/share/muslim/survey.html", 80, "first-run survey page", "firefox")
     app("software-center", "plasma-discover", 90, "Discover software center, if installed", "plasma-discover")
     # every .desktop launcher shipped by MSLM and the ones on the desktop
