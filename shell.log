@@ -241,4 +241,25 @@ CHK_END
 #                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 3; echo CAL2_qibla; pgrep -a calamares<; echo CAL2_qibla; pgrep -a calamares                                        <; echo CAL2_qibla; pgrep -a calamares | cut -c1-120; echo CAL2_END[?2004l
 CAL2_qibla
 CAL2_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -u muslim -f mslm-app; pkill -u muslim firefox; sleep 4; e<; pkill -u muslim firefox; sleep 4; ec                                       <; pkill -u muslim firefox; sleep 4; echo CLEAN_quran[?2004l
+CLEAN_quran
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004h(runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY<DG_RUNTIME_DIR=/run/user/1000 DISPLAY=                                       <DG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 WAYLAND_DISPLAY=$(basename $(ls /run< WAYLAND_DISPLAY=$(basename $(ls /run/                                       < WAYLAND_DISPLAY=$(basename $(ls /run/user/1000/wayland-? 2>/dev/null | head <er/1000/wayland-? 2>/dev/null | head -                                       <er/1000/wayland-? 2>/dev/null | head -1)) DBUS_SESSION_BUS_ADDRESS=unix:path=<) DBUS_SESSION_BUS_ADDRESS=unix:path=/                                       <) DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus QT_QPA_PLATFORM=wayla<n/user/1000/bus QT_QPA_PLATFORM=waylan                                       <n/user/1000/bus QT_QPA_PLATFORM=wayland /usr/bin/mslm-app quran >/tmp/quran.o</usr/bin/mslm-app quran >/tmp/quran.ou                                       </usr/bin/mslm-app quran >/tmp/quran.out 2>/tmp/quran.err &) ; echo LAUNCHED_q<2>/tmp/quran.err &) ; echo LAUNCHED_qu                                       <2>/tmp/quran.err &) ; echo LAUNCHED_quran[?2004l
+LAUNCHED_quran
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 4; echo CAL_quran; pgrep -a calamares <; echo CAL_quran; pgrep -a calamares |                                       <; echo CAL_quran; pgrep -a calamares | cut -c1-120; echo CAL_END[?2004l
+CAL_quran
+CAL_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 4; echo CAL_quran; pgrep -a calamares <; echo CAL_quran; pgrep -a calamares |                                       <; echo CAL_quran; pgrep -a calamares | cut -c1-120; echo CAL_END[?2004l
+CAL_quran
+CAL_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hecho CHK_quran; pgrep -a firefox | cut -c1-200; pgrep -af mslm-a<refox | cut -c1-200; pgrep -af mslm-ap                                       <refox | cut -c1-200; pgrep -af mslm-app | cut -c1-200; ss -ltn | grep 17878; <| cut -c1-200; ss -ltn | grep 17878; e                                       <| cut -c1-200; ss -ltn | grep 17878; echo OUT; cat /tmp/quran.out /tmp/quran.<o OUT; cat /tmp/quran.out /tmp/quran.e                                       <o OUT; cat /tmp/quran.out /tmp/quran.err | head -15 | cut -c1-220; echo CHK_E< | head -15 | cut -c1-220; echo CHK_EN                                       < | head -15 | cut -c1-220; echo CHK_END[?2004l
+CHK_quran
+4575 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/quran --no-remote --new-window --name mslm-quran --class mslm-quran http://127.0.0.1:17878/quran/index.html
+4568 runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 WAYLAND_DISPLAY=wayland-1 DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus QT_QPA_PLATFORM=wayland /usr/bin/mslm-app quran
+4574 python3 /usr/bin/mslm-app quran
+LISTEN 0      5          127.0.0.1:17878      0.0.0.0:*
+OUT
+CHK_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 3; echo CAL2_quran; pgrep -a calamares<; echo CAL2_quran; pgrep -a calamares                                        <; echo CAL2_quran; pgrep -a calamares | cut -c1-120; echo CAL2_END[?2004l
+CAL2_quran
+CAL2_END
 #                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004h

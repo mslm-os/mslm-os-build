@@ -1828,3 +1828,35 @@ qrc:/qt/qml/plasma/applet/org/kde/plasma/systemtray/main.qml:236:17[0m
 [ 1848.552383] (coredump-worker)[4526]: Process 4525 (crashreporter) of user 1000 terminated abnormally with signal 6/ABRT, processing...
 [ 1848.553817] (coredump-worker)[4526]: [0;1;31mCannot store coredump of 4525 (crashreporter): No space left on device[0m
 [ 1848.562394] (coredump-worker)[4526]: [0;1;31mProcess 4525 (crashreporter) of user 1000 terminated abnormally without generating a coredump.[0m
+[ 1897.685452][   T38] audit: type=1106 audit(1798064372.674:298): pid=4195 uid=0 auid=1000 ses=10 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 1897.685553][   T38] audit: type=1104 audit(1798064372.674:299): pid=4195 uid=0 auid=1000 ses=10 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 1897.662478] runuser[4195]: pam_unix(runuser:session): session closed for user muslim
+[ 1905.782707][   T38] audit: type=1103 audit(1798064380.772:300): pid=4568 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 1905.782878][   T38] audit: type=1006 audit(1798064380.773:301): pid=4568 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=11 res=1
+[ 1905.782912][   T38] audit: type=1300 audit(1798064380.773:301): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7fff5a4082c0 a2=4 a3=0 items=0 ppid=1 pid=4568 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=11 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 1905.782941][   T38] audit: type=1327 audit(1798064380.773:301): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 1905.785588] runuser[4568]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 1905.793789] runuser[4568]: [0;1;31mpam_lastlog2(runuser:session): Write entry did not return SQLITE_DONE: 13[0m
+[ 1905.840067][   T38] audit: type=1105 audit(1798064380.831:302): pid=4568 uid=0 auid=1000 ses=11 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 1908.873800][   T38] audit: type=1334 audit(1798064383.864:303): prog-id=118 op=LOAD
+[ 1908.876893][   T38] audit: type=1334 audit(1798064383.868:304): prog-id=119 op=LOAD
+[ 1908.880697][   T38] audit: type=1334 audit(1798064383.872:305): prog-id=120 op=LOAD
+[ 1908.875841] systemd[1]: Starting Time & Date Service...
+[ 1909.292256] systemd[1]: Started Time & Date Service.
+[ 1909.319258][   T38] audit: type=1130 audit(1798064384.310:306): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-timedated comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 1923.172734] kwin_wayland[837]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1925.305952] kwin_wayland[837]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1927.284242] kwin_wayland[837]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1929.268907] kwin_wayland[837]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1931.079913] kwin_wayland[837]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1934.097411] kwin_wayland[837]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1939.417009][   T38] audit: type=1131 audit(1798064414.406:307): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-timedated comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 1939.396506] systemd[1]: systemd-timedated.service: Deactivated successfully.
+[ 1939.478463][   T38] audit: type=1334 audit(1798064414.469:308): prog-id=120 op=UNLOAD
+[ 1939.478847][   T38] audit: type=1334 audit(1798064414.469:309): prog-id=119 op=UNLOAD
+[ 1939.478879][   T38] audit: type=1334 audit(1798064414.469:310): prog-id=118 op=UNLOAD
+[ 1941.742787] kwin_wayland[837]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1967.241144][   T38] audit: type=1701 audit(1798064442.232:311): auid=1000 uid=1000 gid=1000 ses=11 pid=4872 comm="crashreporter" exe="/usr/lib/firefox/crashreporter" sig=6 res=1
+[ 1967.238211] (coredump-worker)[4873]: Process 4872 (crashreporter) of user 1000 terminated abnormally with signal 6/ABRT, processing...
+[ 1967.239724] (coredump-worker)[4873]: [0;1;31mCannot store coredump of 4872 (crashreporter): No space left on device[0m
+[ 1967.247331] (coredump-worker)[4873]: [0;1;31mProcess 4872 (crashreporter) of user 1000 terminated abnormally without generating a coredump.[0m
