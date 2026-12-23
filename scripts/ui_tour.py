@@ -277,6 +277,8 @@ if shell_ok:
         # The stage used to open file:///usr/share/muslim/rafiq.html, a file the build stopped writing when that page
         # moved to modules/rafiq, so it could only ever show a Firefox error page and the run still passed.
         run("echo AWWAB_DESKTOP; grep -hE '^(Name|Exec|Icon|StartupWMClass)=' /usr/share/applications/mslm-awwab.desktop /home/muslim/Desktop/awwab.desktop 2>&1; echo AWWAB_DESKTOP_END", 10)
+        # where the Awwab mark actually landed: the desktop entry asks for Icon=mslm-awwab, so the theme has to find it
+        run("echo AWWAB_ICON; find /usr/share/icons -name 'mslm-awwab*' 2>/dev/null | head -10; echo '--theme--'; (kreadconfig6 --file kdeglobals --group Icons --key Theme 2>/dev/null); grep -m1 '^Inherits=' /usr/share/icons/MSLM/index.theme 2>&1; echo AWWAB_ICON_END", 12)
         run("echo AWWAB_CLEAN; pkill -u muslim -f mslm-app; pkill -u muslim firefox; sleep 4; ss -ltn | grep 17878 || echo PORT_FREE; echo AWWAB_CLEAN_END", 12)
         _r0 = text()
         run("echo AWWAB_LAUNCH; R=$(grep -m1 '^Exec=' /usr/share/applications/mslm-awwab.desktop | cut -d= -f2- | sed 's/ *%[a-zA-Z]//g'); echo AWWAB_EXEC=$R; " + E + " sh -c \"$R\" >/tmp/awwab.out 2>&1 & echo AWWAB_LAUNCHED", 10)
