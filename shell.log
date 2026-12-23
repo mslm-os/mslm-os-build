@@ -247,4 +247,59 @@ runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 WAYLAND_DISPL
 python3 /usr/bin/mslm-app awwab 
 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/awwab --no-remote --new-window --name mslm-awwab --class mslm-awwab http://127.0.0.1:17878/awwab/index.html 
 APPID_END
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004hpkill -u muslim firefox; sleep 5; [31m[39m[31m[39me # pkill -u muslim firefox; sleep 5; e                                       <   pkill -u muslim firefox; sleep 5; echo AWWAB_KILLED; pgrep -a firefox | cu<o AWWAB_KILLED; pgrep -a firefox | cut                                       <o AWWAB_KILLED; pgrep -a firefox | cut -c1-80; echo AWWAB_KILLED_END[?2004l
+AWWAB_KILLED
+2268 [firefox] <defunct>
+AWWAB_KILLED_END
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004hX=$(grep -m1 '^Exec=' /usr/share/a[31m[39m[31m[39me # X=$(grep -m1 '^Exec=' /usr/share/ap                                       <   X=$(grep -m1 '^Exec=' /usr/share/applications/mslm-store.desktop | cut -d=<ications/mslm-store.desktop | cut -d=                                        <ications/mslm-store.desktop | cut -d= -f2- | sed 's/ *%[a-zA-Z]//g'); echo ST<2- | sed 's/ *%[a-zA-Z]//g'); echo STO                                       <2- | sed 's/ *%[a-zA-Z]//g'); echo STORE_EXEC=$X; runuser -u muslim -- env XD<_EXEC=$X; runuser -u muslim -- env XDG                                       <_EXEC=$X; runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 <UNTIME_DIR=/run/user/1000 DISPLAY=:0 W                                       <UNTIME_DIR=/run/user/1000 DISPLAY=:0 WAYLAND_DISPLAY=$(basename $(ls /run/use<LAND_DISPLAY=$(basename $(ls /run/user                                       <LAND_DISPLAY=$(basename $(ls /run/user/1000/wayland-? 2>/dev/null | head -1))<000/wayland-? 2>/dev/null | head -1))                                        <000/wayland-? 2>/dev/null | head -1)) DBUS_SESSION_BUS_ADDRESS=unix:path=/run<US_SESSION_BUS_ADDRESS=unix:path=/run/                                       <US_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus MOZ_ENABLE_WAYLAND=1 sh -<er/1000/bus MOZ_ENABLE_WAYLAND=1 sh -c                                       <er/1000/bus MOZ_ENABLE_WAYLAND=1 sh -c "$X" >/tmp/store.log 2>&1 & echo STORE<$X" >/tmp/store.log 2>&1 & echo STORE_                                       <$X" >/tmp/store.log 2>&1 & echo STORE_LAUNCHED[?2004l
+STORE_EXEC=/usr/bin/mslm-app store
+[2] 3105
+STORE_LAUNCHED
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004h
+[2]  + 3105 done       runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0    sh -c  
+[31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # for i in $(seq 1 25); do ss -ltn |[31m[39m[31m[39me # for i in $(seq 1 25); do ss -ltn |                                        <   for i in $(seq 1 25); do ss -ltn | grep -q 17878 && break; sleep 2; done; <ep -q 17878 && break; sleep 2; done; e                                       <ep -q 17878 && break; sleep 2; done; echo STORE_SRV; ss -ltn | grep 17878 || <o STORE_SRV; ss -ltn | grep 17878 || e                                       <o STORE_SRV; ss -ltn | grep 17878 || echo STORE_NO_SERVER; pgrep -af mslm-app<o STORE_NO_SERVER; pgrep -af mslm-app                                        <o STORE_NO_SERVER; pgrep -af mslm-app | cut -c1-160; python3 -c 'import urlli<cut -c1-160; python3 -c 'import urllib                                       <cut -c1-160; python3 -c 'import urllib.request as u;print("HTTP=%d"%u.urlopen<equest as u;print("HTTP=%d"%u.urlopen(                                       <equest as u;print("HTTP=%d"%u.urlopen("http://127.0.0.1:17878/store/index.htm<ttp://127.0.0.1:17878/store/index.html                                       <ttp://127.0.0.1:17878/store/index.html",timeout=10).status)' 2>&1 | tail -1; <timeout=10).status)' 2>&1 | tail -1; p                                       <timeout=10).status)' 2>&1 | tail -1; pkill -u muslim firefox; sleep 3; echo S<ll -u muslim firefox; sleep 3; echo ST                                       <ll -u muslim firefox; sleep 3; echo STORE_FF_CLEARED; pgrep -a firefox | cut <E_FF_CLEARED; pgrep -a firefox | cut -                                       <E_FF_CLEARED; pgrep -a firefox | cut -c1-80; echo STORE_SRV_END[?2004l
+STORE_SRV
+LISTEN 0      5          127.0.0.1:17878      0.0.0.0:*
+2246 runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 WAYLAND_DISPLAY=wayland-1 DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus MOZ_ENAB
+2259 python3 /usr/bin/mslm-app awwab
+HTTP=200
+STORE_FF_CLEARED
+2268 [firefox] <defunct>
+STORE_SRV_END
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004hecho STORE_LAUNCH; runuser -u musl[31m[39m[31m[39me # echo STORE_LAUNCH; runuser -u musli                                       <   echo STORE_LAUNCH; runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000<-- env XDG_RUNTIME_DIR=/run/user/1000                                        <-- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 WAYLAND_DISPLAY=$(basename $<SPLAY=:0 WAYLAND_DISPLAY=$(basename $(                                       <SPLAY=:0 WAYLAND_DISPLAY=$(basename $(ls /run/user/1000/wayland-? 2>/dev/null< /run/user/1000/wayland-? 2>/dev/null                                        < /run/user/1000/wayland-? 2>/dev/null | head -1)) DBUS_SESSION_BUS_ADDRESS=un<head -1)) DBUS_SESSION_BUS_ADDRESS=uni                                       <head -1)) DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus MOZ_ENABLE_WA<path=/run/user/1000/bus MOZ_ENABLE_WAY                                       <path=/run/user/1000/bus MOZ_ENABLE_WAYLAND=1 /usr/local/bin/mslm-webapp store<ND=1 /usr/local/bin/mslm-webapp store                                        <ND=1 /usr/local/bin/mslm-webapp store http://127.0.0.1:17878/store/index.html<tp://127.0.0.1:17878/store/index.html                                        <tp://127.0.0.1:17878/store/index.html >/tmp/store2.log 2>&1 & echo STORE_LAUN<tmp/store2.log 2>&1 & echo STORE_LAUNC                                       <tmp/store2.log 2>&1 & echo STORE_LAUNCHED2[?2004l
+STORE_LAUNCH
+[2] 3149
+STORE_LAUNCHED2
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004h/tmp/wp.sh store 20[?2004l
+WP store ff=2 wm=0 xd=0
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004h/tmp/wp.sh store 40[?2004l
+WP store ff=2 wm=0 xd=0
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004h/tmp/wp.sh store 60[?2004l
+WP store ff=1 wm=0 xd=0
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004h/tmp/wp.sh store 80[?2004l
+WP store ff=1 wm=0 xd=0
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004h/tmp/wp.sh store 100[?2004l
+WP store ff=1 wm=0 xd=0
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004h/tmp/wp.sh store 120[?2004l
+WP store ff=1 wm=0 xd=0
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004h/tmp/wp.sh store 140[?2004l
+WP store ff=1 wm=0 xd=0
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004h/tmp/wp.sh store 160[?2004l
+WP store ff=1 wm=0 xd=0
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004h/tmp/wp.sh store 180[?2004l
+WP store ff=1 wm=0 xd=0
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004hecho STORE_OUT; pgrep -af 'mslm-ap[31m[39m[31m[39me # echo STORE_OUT; pgrep -af 'mslm-app                                       <   echo STORE_OUT; pgrep -af 'mslm-app' | cut -c1-200; pgrep -af 'store/index<| cut -c1-200; pgrep -af 'store/index.                                       <| cut -c1-200; pgrep -af 'store/index.html' | cut -c1-220; ss -ltn | grep 178<ml' | cut -c1-220; ss -ltn | grep 1787                                       <ml' | cut -c1-220; ss -ltn | grep 17878; head -8 /tmp/store2.log 2>&1; ls -l < head -8 /tmp/store2.log 2>&1; ls -l /                                       < head -8 /tmp/store2.log 2>&1; ls -l /home/muslim/.local/share/mslm/profiles/<me/muslim/.local/share/mslm/profiles/s                                       <me/muslim/.local/share/mslm/profiles/store/user.js 2>&1; echo STORE_OUT_END[?2004l
+STORE_OUT
+2246 runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 WAYLAND_DISPLAY=wayland-1 DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus MOZ_ENABLE_WAYLAND=1 sh -c /usr/bin/mslm-app aww
+2259 python3 /usr/bin/mslm-app awwab
+3149 runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 WAYLAND_DISPLAY=wayland-1 DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus MOZ_ENABLE_WAYLAND=1 /usr/local/bin/mslm-webapp store http://127.0.0
+3154 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/store --no-remote --new-window --name mslm-store --class mslm-store http://127.0.0.1:17878/store/index.html
+LISTEN 0      5          127.0.0.1:17878      0.0.0.0:*
+[3154, Main Thread] WARNING: Unable to open /root/.local/share/flatpak/exports/share/dconf/profile/user: الإذن مرفوض: 'glib warning', file toolkit/xre/nsSigHandlers.cpp:244
+
+(mslm-store:3154): dconf-WARNING **: 18:31:36.104: Unable to open /root/.local/share/flatpak/exports/share/dconf/profile/user: الإذ�� مرفوض
+[WARN  glean_core::core] failed to clear internal client info storage: An Rkv error occurred: key/value pair not found
+[WARN  glean_core::core] failed to clear internal client info storage: An Rkv error occurred: key/value pair not found
+-rw-r--r-- 1 muslim muslim 1249 ‏ديس ‏23 ‏18:‏31 /home/muslim/.local/share/mslm/profiles/store/user.js
+STORE_OUT_END
 #                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004h

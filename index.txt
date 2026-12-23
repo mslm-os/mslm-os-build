@@ -50,3 +50,12 @@
 30-awwab-10.png mean=0.076 visible awwab from its desktop entry +220s
 30-awwab-11.png mean=0.076 visible awwab from its desktop entry +240s
 32-awwab-second-launch.png mean=0.076 visible second awwab launch while the first is still open
+31-store-00.png mean=0.056 visible store module +20s
+31-store-01.png mean=0.166 visible store module +40s
+31-store-02.png mean=0.052 visible store module +60s
+31-store-03.png mean=0.052 visible store module +80s
+31-store-04.png mean=0.084 visible store module +100s
+31-store-05.png mean=0.084 visible store module +120s
+31-store-06.png mean=0.084 visible store module +140s
+31-store-07.png mean=0.084 visible store module +160s
+31-store-08.png mean=0.084 visible store module +180s
