@@ -1,0 +1,94 @@
+
+MSLM OS 7.3.9-arch1-1 (ttyS1)
+
+mslm login: root
+MSLM OS
+
+echo SHELL_$((20+22))_OK
+]3008;start=37a7029d9c784472b585db67b08ec895;user=root;hostname=mslm;machineid=c92fa914cf79441eb0de9ebf096256c0;bootid=ebedb22088384475ac20c1d906ee3d6e;pid=737;pidfdid=385;comm=login;targetuser=root;sessionid=3;type=session\[1m[7m#[27m[1m[0m(B                                                                                [0m(B[27m[24m[J[1m[31m[39m[0m(B[1m[31mroot[39m[0m(B@mslm [1m~ [0m(B# [K[?2004h[?2004l
+[1m[7m#[27m[1m[0m(B                                                                                [0m(B[27m[24m[J[1m[31m[39m[0m(B[1m[31mroot[39m[0m(B@mslm [1m~ [0m(B# [K[?2004heecho SHELL_$((20+22))_OK[?2004l
+SHELL_42_OK
+[1m[7m#[27m[1m[0m(B                                                                                [0m(B[27m[24m[J[1m[31m[39m[0m(B[1m[31mroot[39m[0m(B@mslm [1m~ [0m(B# [K[?2004hrroot[?2004l
+zsh: command not found: root
+[1m[7m#[27m[1m[0m(B                                                                                [0m(B[27m[24m[J[1m[31m127 [39m[0m(B[1m[31mroot[39m[0m(B@mslm [1m~ [0m(B# [K[59C:([61D[?2004h[?2004l[K
+[1m[7m#[27m[1m[0m(B                                                                                [0m(B[27m[24m[J[1m[31m127 [39m[0m(B[1m[31mroot[39m[0m(B@mslm [1m~ [0m(B# [K[59C:([61D[?2004heecho SHELL_$((20+22))_OK[?2004l[K
+SHELL_42_OK
+[1m[7m#[27m[1m[0m(B                                                                                [0m(B[27m[24m[J[1m[31m[39m[0m(B[1m[31mroot[39m[0m(B@mslm [1m~ [0m(B# [K[?2004heexport TERM=dumb[?2004l
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hsetopt nocorrect nomatch 2>/dev/null || true[?2004l
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hecho CAL_WATCH_FIRST; date +%H:%M:%S; echo CAL_WATCH_FIRST_END[?2004l
+CAL_WATCH_FIRST
+14:22:19
+CAL_WATCH_FIRST_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpgrep -x calamares >/dev/null 2>&1 && echo CALUP_$((40+2)) || ec<ll 2>&1 && echo CALUP_$((40+2)) || ech                                       <ll 2>&1 && echo CALUP_$((40+2)) || echo CALDOWN_$((40+2))[?2004l
+CALDOWN_42
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpgrep -x calamares >/dev/null 2>&1 && echo CALUP_$((40+2)) || ec<ll 2>&1 && echo CALUP_$((40+2)) || ech                                       <ll 2>&1 && echo CALUP_$((40+2)) || echo CALDOWN_$((40+2))[?2004l
+CALDOWN_42
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpgrep -x calamares >/dev/null 2>&1 && echo CALUP_$((40+2)) || ec<ll 2>&1 && echo CALUP_$((40+2)) || ech                                       <ll 2>&1 && echo CALUP_$((40+2)) || echo CALDOWN_$((40+2))[?2004l
+CALDOWN_42
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpgrep -x calamares >/dev/null 2>&1 && echo CALUP_$((40+2)) || ec<ll 2>&1 && echo CALUP_$((40+2)) || ech                                       <ll 2>&1 && echo CALUP_$((40+2)) || echo CALDOWN_$((40+2))[?2004l
+CALDOWN_42
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpgrep -x calamares >/dev/null 2>&1 && echo CALUP_$((40+2)) || ec<ll 2>&1 && echo CALUP_$((40+2)) || ech                                       <ll 2>&1 && echo CALUP_$((40+2)) || echo CALDOWN_$((40+2))[?2004l
+CALDOWN_42
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpgrep -x calamares >/dev/null 2>&1 && echo CALUP_$((40+2)) || ec<ll 2>&1 && echo CALUP_$((40+2)) || ech                                       <ll 2>&1 && echo CALUP_$((40+2)) || echo CALDOWN_$((40+2))[?2004l
+CALDOWN_42
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpgrep -x calamares >/dev/null 2>&1 && echo CALUP_$((40+2)) || ec<ll 2>&1 && echo CALUP_$((40+2)) || ech                                       <ll 2>&1 && echo CALUP_$((40+2)) || echo CALDOWN_$((40+2))[?2004l
+CALDOWN_42
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpgrep -x calamares >/dev/null 2>&1 && echo CALUP_$((40+2)) || ec<ll 2>&1 && echo CALUP_$((40+2)) || ech                                       <ll 2>&1 && echo CALUP_$((40+2)) || echo CALDOWN_$((40+2))[?2004l
+CALDOWN_42
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpgrep -x calamares >/dev/null 2>&1 && echo CALUP_$((40+2)) || ec<ll 2>&1 && echo CALUP_$((40+2)) || ech                                       <ll 2>&1 && echo CALUP_$((40+2)) || echo CALDOWN_$((40+2))[?2004l
+CALDOWN_42
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpgrep -x calamares >/dev/null 2>&1 && echo CALUP_$((40+2)) || ec<ll 2>&1 && echo CALUP_$((40+2)) || ech                                       <ll 2>&1 && echo CALUP_$((40+2)) || echo CALDOWN_$((40+2))[?2004l
+CALDOWN_42
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpgrep -x calamares >/dev/null 2>&1 && echo CALUP_$((40+2)) || ec<ll 2>&1 && echo CALUP_$((40+2)) || ech                                       <ll 2>&1 && echo CALUP_$((40+2)) || echo CALDOWN_$((40+2))[?2004l
+CALDOWN_42
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpgrep -x calamares >/dev/null 2>&1 && echo CALUP_$((40+2)) || ec<ll 2>&1 && echo CALUP_$((40+2)) || ech                                       <ll 2>&1 && echo CALUP_$((40+2)) || echo CALDOWN_$((40+2))[?2004l
+CALDOWN_42
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpgrep -x calamares >/dev/null 2>&1 && echo CALUP_$((40+2)) || ec<ll 2>&1 && echo CALUP_$((40+2)) || ech                                       <ll 2>&1 && echo CALUP_$((40+2)) || echo CALDOWN_$((40+2))[?2004l
+CALDOWN_42
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpgrep -x calamares >/dev/null 2>&1 && echo CALUP_$((40+2)) || ec<ll 2>&1 && echo CALUP_$((40+2)) || ech                                       <ll 2>&1 && echo CALUP_$((40+2)) || echo CALDOWN_$((40+2))[?2004l
+CALDOWN_42
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpgrep -x calamares >/dev/null 2>&1 && echo CALUP_$((40+2)) || ec<ll 2>&1 && echo CALUP_$((40+2)) || ech                                       <ll 2>&1 && echo CALUP_$((40+2)) || echo CALDOWN_$((40+2))[?2004l
+CALDOWN_42
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpgrep -x calamares >/dev/null 2>&1 && echo CALUP_$((40+2)) || ec<ll 2>&1 && echo CALUP_$((40+2)) || ech                                       <ll 2>&1 && echo CALUP_$((40+2)) || echo CALDOWN_$((40+2))[?2004l
+CALDOWN_42
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpgrep -x calamares >/dev/null 2>&1 && echo CALUP_$((40+2)) || ec<ll 2>&1 && echo CALUP_$((40+2)) || ech                                       <ll 2>&1 && echo CALUP_$((40+2)) || echo CALDOWN_$((40+2))[?2004l
+CALDOWN_42
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpgrep -x calamares >/dev/null 2>&1 && echo CALUP_$((40+2)) || ec<ll 2>&1 && echo CALUP_$((40+2)) || ech                                       <ll 2>&1 && echo CALUP_$((40+2)) || echo CALDOWN_$((40+2))[?2004l
+CALDOWN_42
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpgrep -x calamares >/dev/null 2>&1 && echo CALUP_$((40+2)) || ec<ll 2>&1 && echo CALUP_$((40+2)) || ech                                       <ll 2>&1 && echo CALUP_$((40+2)) || echo CALDOWN_$((40+2))[?2004l
+CALDOWN_42
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpgrep -x calamares >/dev/null 2>&1 && echo CALUP_$((40+2)) || ec<ll 2>&1 && echo CALUP_$((40+2)) || ech                                       <ll 2>&1 && echo CALUP_$((40+2)) || echo CALDOWN_$((40+2))[?2004l
+CALDOWN_42
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpgrep -x calamares >/dev/null 2>&1 && echo CALUP_$((40+2)) || ec<ll 2>&1 && echo CALUP_$((40+2)) || ech                                       <ll 2>&1 && echo CALUP_$((40+2)) || echo CALDOWN_$((40+2))[?2004l
+CALDOWN_42
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpgrep -x calamares >/dev/null 2>&1 && echo CALUP_$((40+2)) || ec<ll 2>&1 && echo CALUP_$((40+2)) || ech                                       <ll 2>&1 && echo CALUP_$((40+2)) || echo CALDOWN_$((40+2))[?2004l
+CALDOWN_42
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpgrep -x calamares >/dev/null 2>&1 && echo CALUP_$((40+2)) || ec<ll 2>&1 && echo CALUP_$((40+2)) || ech                                       <ll 2>&1 && echo CALUP_$((40+2)) || echo CALDOWN_$((40+2))[?2004l
+CALDOWN_42
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hecho CAL_WATCH_LAST; date +%H:%M:%S; pgrep -a calamares | cut -c<%H:%M:%S; pgrep -a calamares | cut -c1                                       <%H:%M:%S; pgrep -a calamares | cut -c1-140; echo CAL_WATCH_LAST_END[?2004l
+CAL_WATCH_LAST
+14:34:09
+CAL_WATCH_LAST_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hecho INV1; ls /run/user/1000/ | tr '\n' ' '; echo; ls /usr/share<0/ | tr '\n' ' '; echo; ls /usr/share/                                       <0/ | tr '\n' ' '; echo; ls /usr/share/applications | grep -iE 'mslm|muslim|aw<plications | grep -iE 'mslm|muslim|aww                                       <plications | grep -iE 'mslm|muslim|awwab|calamares|discover|settings|store|do<|calamares|discover|settings|store|dol                                       <|calamares|discover|settings|store|dolphin|konsole|firefox' | tr '\n' ' '; ec<in|konsole|firefox' | tr '\n' ' '; ech                                       <in|konsole|firefox' | tr '\n' ' '; echo; ls /home/muslim/Desktop | tr '\n' ' < ls /home/muslim/Desktop | tr '\n' ' '                                       < ls /home/muslim/Desktop | tr '\n' ' '; echo; ls /usr/share/muslim /usr/share<echo; ls /usr/share/muslim /usr/share/                                       <echo; ls /usr/share/muslim /usr/share/mslm 2>&1 | tr '\n' ' '; echo INV2[?2004l
+INV1
+KSMserver__1 at-spi bus dconf doc gnupg iceauth_rvVFHe kwin-xwayland-eis-socket.837.lock mslm-app.token mslm-first-run.lock p11-kit pipewire-0 pipewire-0.lock pipewire-0-manager pipewire-0-manager.lock pulse systemd varlink wayland-1 wayland-1.lock xauth_VRXeXc 
+calamares.desktop firefox.desktop kcm_krunnersettings.desktop kcm_qtquicksettings.desktop kdesystemsettings.desktop mslm-adhkar.desktop mslm-awwab.desktop mslm-install.desktop mslm-prayer.desktop mslm-qibla.desktop mslm-quran.desktop mslm-settings.desktop mslm-store.desktop mslm-welcome.desktop mslm-winapp-suggest.desktop org.kde.dolphin.desktop org.kde.konsole.desktop org.kde.plasma.settings.open.desktop systemsettings.desktop 
+awwab.desktop mslm-install.desktop 
+/usr/share/mslm: adhan brand dropped-packages.txt firefox-profile grub-theme modules os-release snapshots sounds store themes updates welcome-back winapps.json  /usr/share/muslim: CREDITS.md SOURCE-OFFER.txt survey.html wallpaper.jpg wallpaper-greengold.jpg wallpaper-violet.jpg INV2
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hfor f in /home/muslim/Desktop/*.desktop; do echo "== $f"; grep -<op/*.desktop; do echo "== $f"; grep -E                                       <op/*.desktop; do echo "== $f"; grep -E '^(Name|Exec|Icon)' $f; done; echo DES<^(Name|Exec|Icon)' $f; done; echo DESK                                       <^(Name|Exec|Icon)' $f; done; echo DESK_DONE[?2004l
+== /home/muslim/Desktop/awwab.desktop
+Name=أوّاب
+Exec=/usr/bin/mslm-app awwab
+Icon=mslm-awwab
+== /home/muslim/Desktop/mslm-install.desktop
+Name=Install MSLM OS
+Name[ar]=تثبيت MSLM OS
+Exec=/usr/local/bin/mslm-install
+Icon=system-software-install
+DESK_DONE
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hecho DESKSTAT; stat -c '%U:%G %a %n' /home/muslim/Desktop/*.desk<%G %a %n' /home/muslim/Desktop/*.deskt                                       <%G %a %n' /home/muslim/Desktop/*.desktop 2>&1; echo DESKSTAT_END[?2004l
+DESKSTAT
+muslim:muslim 755 /home/muslim/Desktop/awwab.desktop
+muslim:muslim 755 /home/muslim/Desktop/mslm-install.desktop
+DESKSTAT_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004h
