@@ -16,3 +16,11 @@
 02-boot-013.png mean=0.040 visible boot, t+114s
 02-boot-014.png mean=0.040 visible boot, t+122s
 02-boot-015.png mean=0.040 visible boot, t+130s
+02-boot-016.png mean=0.040 visible boot, t+140s
+02-boot-017.png mean=0.040 visible boot, t+148s
+02-boot-018.png mean=0.040 visible boot, t+156s
+02-boot-019.png mean=0.040 visible boot, t+164s
+02-boot-020.png mean=0.040 visible boot, t+172s
+02-boot-021.png mean=0.040 visible boot, t+180s
+02-boot-022.png mean=0.047 visible boot, t+188s
+02-boot-023.png mean=0.056 visible boot, t+197s
