@@ -16,3 +16,15 @@
 02-boot-013.png mean=0.051 visible boot, t+115s
 02-boot-014.png mean=0.051 visible boot, t+123s
 02-boot-015.png mean=0.051 visible boot, t+131s
+02-boot-016.png mean=0.046 visible boot, t+141s
+02-boot-017.png mean=0.054 visible boot, t+149s
+03-desktop-t01.png mean=0.000 BLACK 1 min after marker
+03-desktop-t02.png mean=0.000 BLACK 2 min after marker
+03-desktop-t03.png mean=0.000 BLACK 3 min after marker
+03-desktop-t04.png mean=0.000 BLACK 4 min after marker
+03-desktop-t05.png mean=0.179 visible 5 min after marker
+# serial shell on ttyS1 ok=True
+03-desktop-final.png mean=0.179 visible desktop before launching apps
+# calamares never appeared inside the 12 min watch window that started when the desktop came up
+04-desktop-icons.png mean=0.000 BLACK desktop with its launchers
+30-awwab-FAILED.png mean=0.056 visible awwab did not serve on 17878
