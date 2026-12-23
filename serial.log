@@ -431,3 +431,372 @@ Starting systemd-udevd version 262.3-1-arch
 M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] (4 of 6) A start job is running for /dev/zram0 (32s / 1min 30s)
 M[K[    [0;31m*[0;1;31m*[0m] (5 of 6) A start job is running for…n /dev gracefully (32s / no limit)
 M[K[     [0;31m*[0m] (5 of 6) A start job is running for…n /dev gracefully (33s / no limit)
+M[K[    [0;31m*[0;1;31m*[0m] (5 of 6) A start job is running for…n /dev gracefully (33s / no limit)
+M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] (6 of 6) A start job is running for /dev/ttyS1 (34s / 1min 30s)
+[0;32maudit: type=1334 audit(1798045769.520:40): prog-id=42 op=LOAD[0m
+[0;32maudit: type=1300 audit(1798045769.520:40): arch=c000003e syscall=321 success=yes exit=51 a0=5 a1=7fffbce52200 a2=a8 a3=7f27bd2a80e0 items=0 ppid=1 pid=497 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="systemd-nsresou" exe="/usr/lib/systemd/systemd-nsresourced" key=(null)[0m
+[0;32maudit: type=1327 audit(1798045769.520:40): proctitle="/usr/lib/systemd/systemd-nsresourced"[0m
+[0;32maudit: type=1334 audit(1798045771.870:41): prog-id=43 op=LOAD[0m
+[0;32maudit: type=1300 audit(1798045771.870:41): arch=c000003e syscall=321 success=yes exit=52 a0=5 a1=7fffbce52200 a2=a8 a3=7f27bd2a80e0 items=0 ppid=1 pid=497 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="systemd-nsresou" exe="/usr/lib/systemd/systemd-nsresourced" key=(null)[0m
+[0;32maudit: type=1327 audit(1798045771.870:41): proctitle="/usr/lib/systemd/systemd-nsresourced"[0m
+[0;32maudit: type=1334 audit(1798045771.879:42): prog-id=44 op=LOAD[0m
+[0;32maudit: type=1300 audit(1798045771.879:42): arch=c000003e syscall=321 success=yes exit=53 a0=5 a1=7fffbce52200 a2=a8 a3=7f27bd2a80e0 items=0 ppid=1 pid=497 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="systemd-nsresou" exe="/usr/lib/systemd/systemd-nsresourced" key=(null)[0m
+[0;32maudit: type=1327 audit(1798045771.879:42): proctitle="/usr/lib/systemd/systemd-nsresourced"[0m
+[   65.009938] systemd-nsresourced[497]: userns-restrict BPF-LSM program userns_restrict_path_chown now attached.
+[   65.023863] systemd-nsresourced[497]: userns-restrict BPF-LSM program userns_restrict_path_mkdir now attached.
+[   65.041684] systemd-nsresourced[497]: userns-restrict BPF-LSM program userns_restrict_path_mknod now attached.
+[   65.059426] systemd-nsresourced[497]: userns-restrict BPF-LSM program userns_restrict_path_symlink now attached.
+[   65.077707] systemd-nsresourced[497]: userns-restrict BPF-LSM program userns_restrict_path_link now attached.
+[   65.109771] systemd-nsresourced[497]: userns-restrict BPF-LSM program userns_restrict_file_open now attached.
+[   65.129983] systemd-nsresourced[497]: userns-restrict BPF-LSM program userns_restrict_path_rename now attached.
+[   65.149561] systemd-nsresourced[497]: userns-restrict BPF-LSM program userns_restrict_file_ioctl now attached.
+[   65.167469] systemd-nsresourced[497]: userns-restrict BPF-LSM program userns_restrict_file_ioctl_compat now attached.
+[   65.185321] systemd-nsresourced[497]: userns-restrict BPF-LSM program userns_restrict_sb_kern_mount now attached.
+[   65.203340] systemd-nsresourced[497]: userns-restrict BPF-LSM program userns_restrict_task_fix_setgroups now attached.
+[0;32maudit: type=1334 audit(1798045772.125:43): prog-id=45 op=LOAD[0m
+[   65.231244] systemd-nsresourced[497]: userns-restrict BPF-LSM program userns_restrict_retire_userns_sysctls now attached.
+M[K[[0;32m  OK  [0m] Started [0;1;39mNamespace Resource Manager[0m.
+[K[   65.257431] systemd[1]: Started Namespace Resource Manager.
+[[0;32m  OK  [0m] Finished [0;1;39mCreate Static Device Nodes in /dev gracefully[0m.
+[   65.773356] systemd[1]: Finished Create Static Device Nodes in /dev gracefully.
+         Starting [0;1;39mCreate System Users[0m...
+[   65.804475] systemd[1]: Starting Create System Users...
+[[0;32m  OK  [0m] Finished [0;1;39mCreate System Users[0m.
+[   66.218288] systemd[1]: Finished Create System Users.
+         Starting [0;1;39mJournal Metrics Report Socket[0m...
+[   66.318912] systemd[1]: Starting Journal Metrics Report Socket...
+         Starting [0;1;39mJournal Log Access Socket[0m...
+[   66.337983] systemd[1]: Starting Journal Log Access Socket...
+         Starting [0;1;39mNetwork Name Resolution[0m...
+[   66.364601] systemd[1]: Starting Network Name Resolution...
+[   66.374983] systemd[1]: Starting Create Static Device Nodes in /dev...
+         Starting [0;1;39mCreate Static Device Nodes in /dev[0m...
+[[0;32m  OK  [0m] Listening on [0;1;39mJournal Metrics Report Socket[0m.
+[   66.427968] systemd[1]: Listening on Journal Metrics Report Socket.
+[   66.432734] systemd[1]: Listening on Journal Log Access Socket.
+[[0;32m  OK  [0m] Listening on [0;1;39mJournal Log Access Socket[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mCreate Static Device Nodes in /dev[0m.
+[   66.951231] systemd[1]: Finished Create Static Device Nodes in /dev.
+[[0;32m  OK  [0m] Reached target [0;1;39mPreparation for Local File Systems[0m.
+[   66.969687] systemd[1]: Reached target Preparation for Local File Systems.
+[   67.053774] systemd[1]: Virtual Machine and Container Storage (Compatibility) skipped, unmet condition check ConditionPathExists=/var/lib/machines.raw
+[[0;32m  OK  [0m] Reached target [0;1;39mVirtual Machines and Containers[0m.
+[   67.057914] systemd[1]: Reached target Virtual Machines and Containers.
+[[0;32m  OK  [0m] Listening on [0;1;39mDisk Image Download Service Socket[0m.
+[   67.064835] systemd[1]: Listening on Disk Image Download Service Socket.
+[   67.077876] systemd[1]: Repartition Root Disk skipped, no trigger condition checks were met.
+[   67.101896] systemd-resolved[510]: Positive Trust Anchors:
+[   67.104968] systemd-resolved[510]: . IN DS 20326 8 2 e06d44b80b8f1d39a95c0b0d7c65d08458e880409bbc683457104237c7f8ec8d
+[   67.108635] systemd-resolved[510]: . IN DS 38696 8 2 683d2d0acb8c9b712a1948b27f741219298d0a450d612c483af444a4c0fb2b16
+[   67.111347] systemd-resolved[510]: Negative trust anchors: home.arpa 10.in-addr.arpa 16.172.in-addr.arpa 17.172.in-addr.arpa 18.172.in-addr.arpa 19.172.in-addr.arpa 20.172.in-addr.arpa 21.172.in-addr.arpa 22.172.in-addr.arpa 23.172.in-addr.arpa 24.172.in-addr.arpa 25.172.in-addr.arpa 26.172.in-addr.arpa 27.172.in-addr.arpa 28.172.in-addr.arpa 29.172.in-addr.arpa 30.172.in-addr.arpa 31.172.in-addr.arpa 170.0.0.192.in-addr.arpa 171.0.0.192.in-addr.arpa 168.192.in-addr.arpa d.f.ip6.arpa ipv4only.arpa resolver.arpa corp home internal intranet lan local private test
+         Starting [0;1;39mRule-based Manager for Device Events and Files[0m...
+[   67.145900] systemd[1]: Starting Rule-based Manager for Device Events and Files...
+[   67.266320] systemd-resolved[510]: Using system hostname 'mslm'.
+[[0;32m  OK  [0m] Started [0;1;39mNetwork Name Resolution[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mHost and Network Name Lookups[0m.
+[   67.340283] systemd[1]: Started Network Name Resolution.
+[   67.342857] systemd[1]: Reached target Host and Network Name Lookups.
+         Starting [0;1;39mNetwork Time Synchronization[0m...
+[   67.366337] systemd[1]: Starting Network Time Synchronization...
+[   67.521390] systemd-udevd[514]: Using default interface naming scheme 'v261'.
+[[0;32m  OK  [0m] Started [0;1;39mNetwork Time Synchronization[0m.
+[   68.206496] systemd[1]: Started Network Time Synchronization.
+[[0;32m  OK  [0m] Reached target [0;1;39mSystem Time Set[0m.
+[   68.221355] systemd[1]: Reached target System Time Set.
+[[0;32m  OK  [0m] Started [0;1;39mRule-based Manager for Device Events and Files[0m.
+[   68.930726] systemd[1]: Started Rule-based Manager for Device Events and Files.
+         Starting [0;1;39mShow Plymouth Boot Screen[0m...
+[   68.966539] systemd[1]: Starting Show Plymouth Boot Screen...
+         Starting [0;1;39mNetwork Management[0m...
+[   69.062695] systemd[1]: Starting Network Management...
+[[0;32m  OK  [0m] Found device [0;1;39m/dev/zram0[0m.
+[   70.038555] systemd[1]: Found device /dev/zram0.
+[   70.073170] systemd[1]: Starting Create swap on /dev/zram0...
+         Starting [0;1;39mCreate swap on /dev/zram0[0m...
+[0;39mzram0: detected capacity change from 0 to 2966528[0m
+[0;39me1000e 0000:00:02.0 enp0s2: renamed from eth0[0m
+[   71.656869] systemd-makefs[541]: Formatting /dev/zram0 as swap
+[[0;32m  OK  [0m] Found device [0;1;39m/dev/ttyS0[0m.
+[   71.793892] systemd[1]: Found device /dev/ttyS0.
+[   72.293929] systemd-makefs[541]: /dev/zram0 successfully formatted as swap (label "zram0", uuid 6a2a0de7-a43f-4d95-aad1-e21d2b8c910a)
+[   72.385678] systemd[1]: Finished Create swap on /dev/zram0.
+[[0;32m  OK  [0m] Finished [0;1;39mCreate swap on /dev/zram0[0m.
+[0;33mkauditd_printk_skb: 17 callbacks suppressed[0m
+[0;32maudit: type=1130 audit(1798045779.291:57): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-zram-setup@zram0 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'[0m
+[[0;32m  OK  [0m] Started [0;1;39mShow Plymouth Boot Screen[0m.
+[0;32maudit: type=1130 audit(1798045779.305:58): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=plymouth-start comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'[0m
+[   72.405975] systemd[1]: Started Show Plymouth Boot Screen.
+[[0;32m  OK  [0m] Found device [0;1;39m/dev/ttyS1[0m.
+[   72.468290] systemd[1]: Found device /dev/ttyS1.
+[   72.484655] systemd[1]: Dispatch Password Requests to Console Directory Watch skipped, unmet condition check ConditionPathExists=!/run/plymouth/pid
+[[0;32m  OK  [0m] Started [0;1;39mForward Password Requests to Plymouth Directory Watch[0m.
+[[0;32m  OK  [0m] Reached target [0;1;39mLocal Encrypted Volumes[0m.
+[   72.493552] systemd[1]: Started Forward Password Requests to Plymouth Directory Watch.
+[[0;32m  OK  [0m] Reached target [0;1;39mPath Units[0m.
+[   72.496815] systemd[1]: Reached target Local Encrypted Volumes.
+[   72.501400] systemd[1]: Reached target Path Units.
+         Activating swap [0;1;39mCompressed Swap on /dev/zram0[0m...
+[   72.533325] systemd[1]: Activating swap Compressed Swap on /dev/zram0...
+[0;32mcfg80211: Loading compiled-in X.509 certificates for regulatory database[0m
+[0;32mLoaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'[0m
+[0;32mLoaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'[0m
+[0;39minput: PC Speaker as /devices/platform/pcspkr/input/input4[0m
+[0;39mAdding 1483260k swap on /dev/zram0.  Priority:100 extents:1 across:1483260k SSDsc[0m
+[[0;32m  OK  [0m] Activated swap [0;1;39mCompressed Swap on /dev/zram0[0m.
+[   74.168303] systemd[1]: Activated swap Compressed Swap on /dev/zram0.
+[[0;32m  OK  [0m] Reached target [0;1;39mSwaps[0m.
+[   74.183582] systemd[1]: Reached target Swaps.
+         Mounting [0;1;39mTemporary /etc/pacman.d/gnupg directory[0m...
+[   74.292789] systemd[1]: Mounting Temporary /etc/pacman.d/gnupg directory...
+         Mounting [0;1;39mTemporary Directory /tmp[0m...
+[   74.333922] systemd[1]: Mounting Temporary Directory /tmp...
+[0;39minput: ImExPS/2 Generic Explorer Mouse as /devices/platform/i8042/serio1/input/input3[0m
+[0;39mparport_pc 00:02: reported by Plug and Play ACPI[0m
+[0;39mbochs-drm 0000:00:01.0: vgaarb: deactivate vga console[0m
+[0;39mparport0: PC-style at 0x378, irq 7[0m
+[0;39mConsole: switching to colour dummy device 160x50[0m
+[0;33m [PCSPP,TRISTATE][0m
+[0;39m[drm] Found bochs VGA, ID 0xb0c5.[0m
+[0;39m[drm] Framebuffer size 16384 kB @ 0xfd000000, mmio @ 0xfebd4000.[0m
+[0;39miTCO_wdt iTCO_wdt.1.auto: Found a ICH9 TCO device (Version=2, TCOBASE=0x0660)[0m
+[0;39miTCO_wdt iTCO_wdt.1.auto: initialized. heartbeat=30 sec (nowayout=0)[0m
+[0;39mbochs-drm 0000:00:01.0: [drm] Registered 1 planes with drm panic[0m
+[0;39m[drm] Initialized bochs-drm 1.0.0 for 0000:00:01.0 on minor 0[0m
+[[0;32m  OK  [0m] Mounted [0;1;39mTemporary /etc/pacman.d/gnupg directory[0m.
+[   75.016207] systemd[1]: Mounted Temporary /etc/pacman.d/gnupg directory.
+[[0;32m  OK  [0m] Mounted [0;1;39mTemporary Directory /tmp[0m.
+[   75.020492] systemd[1]: Mounted Temporary Directory /tmp.
+[0;39mfbcon: bochs-drmdrmfb (fb0) is primary device[0m
+[0;39mConsole: switching to colour frame buffer device 160x50[0m
+[0;39mi801_smbus 0000:00:1f.3: SMBus using PCI interrupt[0m
+[0;39mi2c i2c-0: Memory type 0x07 not supported yet, not instantiating SPD[0m
+[0;39mbochs-drm 0000:00:01.0: [drm] fb0: bochs-drmdrmfb frame buffer device[0m
+[[0;32m  OK  [0m] Reached target [0;1;39mLocal File Systems[0m.
+[   75.110545] systemd[1]: Reached target Local File Systems.
+[[0;32m  OK  [0m] Listening on [0;1;39mBoot Loader Control Service Socket[0m.
+[[0;32m  OK  [0m] Listening on [0;1;39mLoad/Save RF Kill Switch Status /dev/rfkill Watch[0m.
+[   75.392418] systemd[1]: Listening on Boot Loader Control Service Socket.
+[   75.394465] systemd[1]: Listening on Load/Save RF Kill Switch Status /dev/rfkill Watch.
+[0;39mppdev: user-space parallel port driver[0m
+[0;39mmousedev: PS/2 mouse device common for all mice[0m
+[[0;32m  OK  [0m] Listening on [0;1;39mSystem Extension Image Management[0m.
+[   75.749808] systemd[1]: Listening on System Extension Image Management.
+[   75.752714] systemd[1]: Boot Loader UKI Auto-Link on Completed System Update skipped, unmet condition check ConditionFirmware=uefi
+[[0;32m  OK  [0m] Listening on [0;1;39mSystem Extension and …Refresh on Completed System Update[0m.
+[   76.031900] systemd[1]: Listening on System Extension and Configuration Refresh on Completed System Update.
+         Starting [0;1;39mMSLM OS identity[0m...
+[   76.053304] systemd[1]: Starting MSLM OS identity...
+         Starting [0;1;39mTell Plymouth To Write Out Runtime Data[0m...
+[   76.088807] systemd[1]: Starting Tell Plymouth To Write Out Runtime Data...
+[   76.195343] (udev-worker)[523]: [0;1;33m[0;1;38:5:185mcfg80211: Process '/usr/bin/set-wireless-regdom' failed with exit code 1.[0m
+         Starting [0;1;39mSet Up Additional Binary Formats[0m...
+[   76.269280] systemd[1]: Starting Set Up Additional Binary Formats...
+[   76.271738] systemd[1]: Update Boot Loader Random Seed skipped, no trigger condition checks were met.
+[   76.277195] systemd[1]: Automatic Boot Loader Update skipped, unmet condition check ConditionFirmware=uefi
+[   76.378187] systemd[1]: Merge System Configuration Images into /etc/ skipped, no trigger condition checks were met.
+[   76.484624] systemd[1]: Merge System Extension Images into /usr/ and /opt/ skipped, no trigger condition checks were met.
+         Starting [0;1;39mCreate System Files and Directories[0m...
+[   76.514915] systemd[1]: Starting Create System Files and Directories...
+         Starting [0;1;39mLoad JSON user/group Records from Credentials[0m...
+[   76.550335] systemd[1]: Starting Load JSON user/group Records from Credentials...
+[   77.042975] systemd-networkd[526]: lo: Link UP
+[   77.046554] systemd-networkd[526]: lo: Gained carrier
+[0;32maudit: type=1334 audit(1798045783.966:59): prog-id=52 op=LOAD[0m
+[0;32maudit: type=1334 audit(1798045784.006:60): prog-id=51 op=LOAD[0m
+[0;32maudit: type=1300 audit(1798045783.966:59): arch=c000003e syscall=321 success=yes exit=25 a0=5 a1=7ffc0547cb60 a2=94 a3=7f89810f069e items=0 ppid=1 pid=526 auid=4294967295 uid=977 gid=977 euid=977 suid=977 fsuid=977 egid=977 sgid=977 fsgid=977 tty=(none) ses=4294967295 comm="systemd-network" exe="/usr/lib/systemd/systemd-networkd" key=(null)[0m
+[0;32maudit: type=1327 audit(1798045783.966:59): proctitle="/usr/lib/systemd/systemd-networkd"[0m
+         Starting [0;1;39mListen Kernel Core Dump Socket[0m...
+[   77.130166] systemd[1]: Starting Listen Kernel Core Dump Socket...
+[0;32maudit: type=1334 audit(1798045784.007:61): prog-id=52 op=UNLOAD[0m
+[0;32maudit: type=1300 audit(1798045784.007:61): arch=c000003e syscall=3 success=yes exit=0 a0=19 a1=0 a2=0 a3=0 items=0 ppid=1 pid=526 auid=4294967295 uid=977 gid=977 euid=977 suid=977 fsuid=977 egid=977 sgid=977 fsgid=977 tty=(none) ses=4294967295 comm="systemd-network" exe="/usr/lib/systemd/systemd-networkd" key=(null)[0m
+[0;32maudit: type=1327 audit(1798045784.007:61): proctitle="/usr/lib/systemd/systemd-networkd"[0m
+[0;32maudit: type=1334 audit(1798045784.007:62): prog-id=53 op=LOAD[0m
+[   77.231876] systemd[1]: mslm-brand.service: Deactivated successfully.
+[[0;32m  OK  [0m] Finished [0;1;39mMSLM OS identity[0m.
+[   77.245676] systemd[1]: Finished MSLM OS identity.
+[   77.261507] systemd[1]: Finished Tell Plymouth To Write Out Runtime Data.
+[[0;32m  OK  [0m] Finished [0;1;39mTell Plymouth To Write Out Runtime Data[0m.
+[[0;32m  OK  [0m] Finished [0;1;39mLoad JSON user/group Records from Credentials[0m.
+[   77.295756] systemd[1]: Finished Load JSON user/group Records from Credentials.
+[   77.331655] systemd[1]: Received SIGRTMIN+20 from PID 165 (plymouthd).
+[   77.384343] systemd[1]: proc-sys-fs-binfmt_misc.automount: Got automount request for /proc/sys/fs/binfmt_misc, triggered by 580 (systemd-binfmt)
+[0;33mkauditd_printk_skb: 29 callbacks suppressed[0m
+[0;32maudit: type=1334 audit(1798045784.185:76): prog-id=59 op=LOAD[0m
+[0;32maudit: type=1300 audit(1798045784.185:76): arch=c000003e syscall=321 success=yes exit=26 a0=5 a1=7ffc0547cb30 a2=a8 a3=7f898110e0e0 items=0 ppid=1 pid=526 auid=4294967295 uid=977 gid=977 euid=977 suid=977 fsuid=977 egid=977 sgid=977 fsgid=977 tty=(none) ses=4294967295 comm="systemd-network" exe="/usr/lib/systemd/systemd-networkd" key=(null)[0m
+[0;32maudit: type=1327 audit(1798045784.185:76): proctitle="/usr/lib/systemd/systemd-networkd"[0m
+[0;32maudit: type=1334 audit(1798045784.347:77): prog-id=60 op=LOAD[0m
+[0;32maudit: type=1300 audit(1798045784.347:77): arch=c000003e syscall=321 success=yes exit=28 a0=5 a1=7ffc0547c9e0 a2=a8 a3=2 items=0 ppid=1 pid=526 auid=4294967295 uid=977 gid=977 euid=977 suid=977 fsuid=977 egid=977 sgid=977 fsgid=977 tty=(none) ses=4294967295 comm="systemd-network" exe="/usr/lib/systemd/systemd-networkd" key=(null)[0m
+[0;32maudit: type=1327 audit(1798045784.347:77): proctitle="/usr/lib/systemd/systemd-networkd"[0m
+[0;32maudit: type=1334 audit(1798045784.348:78): prog-id=60 op=UNLOAD[0m
+[[0;32m  OK  [0m] Started [0;1;39mNetwork Management[0m.
+[   77.539333] systemd[1]: Started Network Management.
+[0;32maudit: type=1300 audit(1798045784.348:78): arch=c000003e syscall=3 success=yes exit=0 a0=1c a1=0 a2=0 a3=0 items=0 ppid=1 pid=526 auid=4294967295 uid=977 gid=977 euid=977 suid=977 fsuid=977 egid=977 sgid=977 fsgid=977 tty=(none) ses=4294967295 comm="systemd-network" exe="/usr/lib/systemd/systemd-networkd" key=(null)[0m
+[   77.557517] systemd-networkd[526]: enp0s2: Configuring with /etc/systemd/network/20-ethernet.network.
+[0;32maudit: type=1327 audit(1798045784.348:78): proctitle="/usr/lib/systemd/systemd-networkd"[0m
+[0;32maudit: type=1130 audit(1798045784.437:79): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-networkd comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'[0m
+[   77.668862] systemd-networkd[526]: enp0s2: Link UP
+         Mounting [0;1;39mArbitrary Executable File Formats File System[0m...
+[   77.713517] systemd[1]: Mounting Arbitrary Executable File Formats File System...
+         Starting [0;1;39mEnable Persistent Storage in systemd-networkd[0m...
+[   77.755981] systemd[1]: Starting Enable Persistent Storage in systemd-networkd...
+[[0;32m  OK  [0m] Stopped [0;1;39mVirtual Console Setup[0m.
+[   77.761533] systemd[1]: systemd-vconsole-setup.service: Deactivated successfully.
+[   77.765731] systemd[1]: Stopped Virtual Console Setup.
+         Stopping [0;1;39mVirtual Console Setup[0m...
+[   77.772814] systemd[1]: Stopping Virtual Console Setup...
+         Starting [0;1;39mVirtual Console Setup[0m...
+[   77.812785] systemd[1]: Starting Virtual Console Setup...
+[0;39mkvm_amd: Nested Virtualization enabled[0m
+[0;39mkvm_amd: Nested Paging enabled[0m
+[0;39mkvm_amd: Virtual GIF supported[0m
+[0;39mkvm_amd: PMU virtualization is disabled[0m
+[   77.959820] systemd[1]: Mounted Arbitrary Executable File Formats File System.
+[[0;32m  OK  [0m] Mounted [0;1;39mArbitrary Executable File Formats File System[0m.
+[   78.054414] systemd[1]: systemd-vconsole-setup.service: Deactivated successfully.
+[   78.059136] systemd[1]: Stopped Virtual Console Setup.
+[[0;32m  OK  [0m] Stopped [0;1;39mVirtual Console Setup[0m.
+[0;39me1000e 0000:00:02.0 enp0s2: NIC Link is Up 1000 Mbps Full Duplex, Flow Control: Rx/Tx[0m
+         Starting [0;1;39mVirtual Console Setup[0m...
+[   78.147017] systemd[1]: Starting Virtual Console Setup...
+[   78.154613] systemd-networkd[526]: enp0s2: Gained carrier
+[   78.455345] systemd-networkd[526]: enp0s2: DHCPv4 address 10.0.2.15/24, gateway 10.0.2.2 acquired from 10.0.2.2
+[   78.580723] systemd-timesyncd[515]: Network configuration changed, trying to establish connection.
+[   78.601869] systemd[1]: Finished Set Up Additional Binary Formats.
+[[0;32m  OK  [0m] Finished [0;1;39mSet Up Additional Binary Formats[0m.
+[   78.754786] systemd[1]: Finished Enable Persistent Storage in systemd-networkd.
+[[0;32m  OK  [0m] Finished [0;1;39mEnable Persistent Storage in systemd-networkd[0m.
+[   78.813860] systemd-timesyncd[515]: Contacted time server 172.233.177.198:123 (1.arch.pool.ntp.org).
+[   78.826222] systemd-time-wait-sync[439]: adjtime state 0 status 2001 time Wed 2026-12-23 17:09:45.716829 UTC
+[   78.833907] systemd-timesyncd[515]: Initial clock synchronization to Wed 2026-12-23 17:09:46.002987 UTC.
+[[0;32m  OK  [0m] Finished [0;1;39mWait Until Kernel Time Synchronized[0m.
+[   78.849387] systemd[1]: Finished Wait Until Kernel Time Synchronized.
+[   78.937285] systemd[1]: Reached target System Time Synchronized.
+[[0;32m  OK  [0m] Reached target [0;1;39mSystem Time Synchronized[0m.
+[   79.200610] systemd-vconsole-setup[599]: [0;1;39mConfiguration of first virtual console was skipped, ignoring remaining ones.[0m
+[[0;32m  OK  [0m] Finished [0;1;39mVirtual Console Setup[0m.
+[   79.223480] systemd[1]: Finished Virtual Console Setup.
+[[0;32m  OK  [0m] Started [0;1;39mListen Kernel Core Dump Socket[0m.
+[   80.067924] systemd[1]: Started Listen Kernel Core Dump Socket.
+[   80.117949] systemd-networkd[526]: enp0s2: Gained IPv6LL
+[   80.126443] systemd[1]: Starting Kernel Core Pattern Register...
+         Starting [0;1;39mKernel Core Pattern Register[0m...
+[[0;32m  OK  [0m] Finished [0;1;39mKernel Core Pattern Register[0m.
+[   80.362400] systemd[1]: Finished Kernel Core Pattern Register.
+[[0;32m  OK  [0m] Finished [0;1;39mCreate System Files and Directories[0m.
+[   80.404318] systemd[1]: Finished Create System Files and Directories.
+         Starting [0;1;39mRebuild Dynamic Linker Cache[0m...
+[   80.435290] systemd[1]: Starting Rebuild Dynamic Linker Cache...
+         Starting [0;1;39mInitial Setup[0m...
+[   80.452294] systemd[1]: Starting Initial Setup...
+         Starting [0;1;39mRebuild Journal Catalog[0m...
+[   80.490361] systemd[1]: Starting Rebuild Journal Catalog...
+[!p]104\[0m[?7h[1G[0J7[32766;32766H[6n8         Starting [0;1;39mRecord System Boot/Shutdown in UTMP[0m...
+[   80.523693] systemd[1]: Starting Record System Boot/Shutdown in UTMP...
+[!p]104\[0m[?7h[1G[0J7[32766;32766H[6n8[[0;32m  OK  [0m] Finished [0;1;39mRecord System Boot/Shutdown in UTMP[0m.
+[   80.910468] systemd[1]: Finished Record System Boot/Shutdown in UTMP.
+[[0;32m  OK  [0m] Finished [0;1;39mRebuild Journal Catalog[0m.
+[   81.104330] systemd[1]: Finished Rebuild Journal Catalog.
+]3008;start=ed84bdc06c2e4f1dbbccb8f56c03dbde;user=root;hostname=mslm;machineid=29bff5c7a56f4053913c6e61e456f5b1;bootid=d64ccf22cad84c21aaa80c1729735d73;pid=618;pidfdid=4399;comm=(temd-firstboot);servicename=systemd-firstboot.service;invocationid=6de0f68d0d2047a596eac341f40a5dfa;type=service\[[0;32m  OK  [0m] Finished [0;1;39mInitial Setup[0m.
+[   81.406372] systemd[1]: Finished Initial Setup.
+[[0;32m  OK  [0m] Reached target [0;1;39mFirst Boot Complete[0m.
+[   81.431222] systemd[1]: Reached target First Boot Complete.
+         Starting [0;1;39mSave Transient machine-id to Disk[0m...
+[   81.449924] systemd[1]: Starting Save Transient machine-id to Disk...
+[   81.634990] systemd[1]: etc-machine\x2did.mount: Deactivated successfully.
+[[0;32m  OK  [0m] Finished [0;1;39mSave Transient machine-id to Disk[0m.
+[   81.653128] systemd[1]: Finished Save Transient machine-id to Disk.
+[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for Rebuild …amic Linker Cache (53s / no limit)
+M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for Rebuild …amic Linker Cache (53s / no limit)
+M[K[[0;31m*[0;1;31m*[0m[0;31m*   [0m] A start job is running for Rebuild …amic Linker Cache (53s / no limit)
+M[K[[0;1;31m*[0m[0;31m*    [0m] A start job is running for Rebuild …amic Linker Cache (54s / no limit)
+M[K[[0m[0;31m*     [0m] A start job is running for Rebuild …amic Linker Cache (54s / no limit)
+M[K[[0;1;31m*[0m[0;31m*    [0m] A start job is running for Rebuild …amic Linker Cache (55s / no limit)
+M[K[[0;31m*[0;1;31m*[0m[0;31m*   [0m] A start job is running for Rebuild …amic Linker Cache (55s / no limit)
+M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for Rebuild …amic Linker Cache (56s / no limit)
+M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for Rebuild …amic Linker Cache (56s / no limit)
+M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for Rebuild …amic Linker Cache (57s / no limit)
+M[K[    [0;31m*[0;1;31m*[0m] A start job is running for Rebuild …amic Linker Cache (57s / no limit)
+M[K[     [0;31m*[0m] A start job is running for Rebuild …amic Linker Cache (58s / no limit)
+M[K[    [0;31m*[0;1;31m*[0m] A start job is running for Rebuild …amic Linker Cache (58s / no limit)
+M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for Rebuild …amic Linker Cache (59s / no limit)
+M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for Rebuild …amic Linker Cache (59s / no limit)
+M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for Rebuild …mic Linker Cache (1min / no limit)
+M[K[[0;31m*[0;1;31m*[0m[0;31m*   [0m] A start job is running for Rebuild …mic Linker Cache (1min / no limit)
+M[K[[0;1;31m*[0m[0;31m*    [0m] A start job is running for Rebuild … Linker Cache (1min 1s / no limit)
+M[K[[0m[0;31m*     [0m] A start job is running for Rebuild … Linker Cache (1min 1s / no limit)
+M[K[[0;1;31m*[0m[0;31m*    [0m] A start job is running for Rebuild … Linker Cache (1min 2s / no limit)
+M[K[[0;31m*[0;1;31m*[0m[0;31m*   [0m] A start job is running for Rebuild … Linker Cache (1min 2s / no limit)
+M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for Rebuild … Linker Cache (1min 3s / no limit)
+M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for Rebuild … Linker Cache (1min 3s / no limit)
+M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for Rebuild … Linker Cache (1min 4s / no limit)
+M[K[    [0;31m*[0;1;31m*[0m] A start job is running for Rebuild … Linker Cache (1min 4s / no limit)
+M[K[     [0;31m*[0m] A start job is running for Rebuild … Linker Cache (1min 5s / no limit)
+M[K[    [0;31m*[0;1;31m*[0m] A start job is running for Rebuild … Linker Cache (1min 5s / no limit)
+M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for Rebuild … Linker Cache (1min 6s / no limit)
+M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for Rebuild … Linker Cache (1min 6s / no limit)
+M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for Rebuild … Linker Cache (1min 7s / no limit)
+M[K[[0;31m*[0;1;31m*[0m[0;31m*   [0m] A start job is running for Rebuild … Linker Cache (1min 7s / no limit)
+M[K[[0;1;31m*[0m[0;31m*    [0m] A start job is running for Rebuild … Linker Cache (1min 8s / no limit)
+M[K[[0m[0;31m*     [0m] A start job is running for Rebuild … Linker Cache (1min 8s / no limit)
+M[K[[0;1;31m*[0m[0;31m*    [0m] A start job is running for Rebuild … Linker Cache (1min 9s / no limit)
+M[K[[0;31m*[0;1;31m*[0m[0;31m*   [0m] A start job is running for Rebuild … Linker Cache (1min 9s / no limit)
+M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for Rebuild …Linker Cache (1min 10s / no limit)
+M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for Rebuild …Linker Cache (1min 10s / no limit)
+M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 11s / no limit)
+M[K[    [0;31m*[0;1;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 11s / no limit)
+M[K[     [0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 12s / no limit)
+M[K[    [0;31m*[0;1;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 12s / no limit)
+M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 13s / no limit)
+M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for Rebuild …Linker Cache (1min 13s / no limit)
+M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for Rebuild …Linker Cache (1min 14s / no limit)
+M[K[[0;31m*[0;1;31m*[0m[0;31m*   [0m] A start job is running for Rebuild …Linker Cache (1min 14s / no limit)
+M[K[[0;1;31m*[0m[0;31m*    [0m] A start job is running for Rebuild …Linker Cache (1min 15s / no limit)
+M[K[[0m[0;31m*     [0m] A start job is running for Rebuild …Linker Cache (1min 15s / no limit)
+M[K[[0;1;31m*[0m[0;31m*    [0m] A start job is running for Rebuild …Linker Cache (1min 16s / no limit)
+M[K[[0;31m*[0;1;31m*[0m[0;31m*   [0m] A start job is running for Rebuild …Linker Cache (1min 16s / no limit)
+M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for Rebuild …Linker Cache (1min 17s / no limit)
+M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for Rebuild …Linker Cache (1min 17s / no limit)
+M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 18s / no limit)
+M[K[    [0;31m*[0;1;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 18s / no limit)
+M[K[     [0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 19s / no limit)
+M[K[    [0;31m*[0;1;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 19s / no limit)
+M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 20s / no limit)
+M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for Rebuild …Linker Cache (1min 20s / no limit)
+M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for Rebuild …Linker Cache (1min 21s / no limit)
+M[K[[0;31m*[0;1;31m*[0m[0;31m*   [0m] A start job is running for Rebuild …Linker Cache (1min 21s / no limit)
+M[K[[0;1;31m*[0m[0;31m*    [0m] A start job is running for Rebuild …Linker Cache (1min 22s / no limit)
+M[K[[0m[0;31m*     [0m] A start job is running for Rebuild …Linker Cache (1min 22s / no limit)
+M[K[[0;1;31m*[0m[0;31m*    [0m] A start job is running for Rebuild …Linker Cache (1min 23s / no limit)
+M[K[[0;31m*[0;1;31m*[0m[0;31m*   [0m] A start job is running for Rebuild …Linker Cache (1min 23s / no limit)
+M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for Rebuild …Linker Cache (1min 24s / no limit)
+M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for Rebuild …Linker Cache (1min 24s / no limit)
+M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 25s / no limit)
+M[K[    [0;31m*[0;1;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 25s / no limit)
+M[K[     [0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 26s / no limit)
+M[K[    [0;31m*[0;1;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 26s / no limit)
+M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 27s / no limit)
+M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for Rebuild …Linker Cache (1min 27s / no limit)
+M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for Rebuild …Linker Cache (1min 28s / no limit)
+M[K[[0;31m*[0;1;31m*[0m[0;31m*   [0m] A start job is running for Rebuild …Linker Cache (1min 28s / no limit)
+M[K[[0;1;31m*[0m[0;31m*    [0m] A start job is running for Rebuild …Linker Cache (1min 29s / no limit)
+M[K[[0m[0;31m*     [0m] A start job is running for Rebuild …Linker Cache (1min 29s / no limit)
+M[K[[0;1;31m*[0m[0;31m*    [0m] A start job is running for Rebuild …Linker Cache (1min 30s / no limit)
+M[K[[0;31m*[0;1;31m*[0m[0;31m*   [0m] A start job is running for Rebuild …Linker Cache (1min 30s / no limit)
+M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for Rebuild …Linker Cache (1min 31s / no limit)
+M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for Rebuild …Linker Cache (1min 31s / no limit)
+M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 32s / no limit)
+M[K[    [0;31m*[0;1;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 32s / no limit)
+M[K[     [0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 33s / no limit)
+M[K[    [0;31m*[0;1;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 33s / no limit)
+M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 34s / no limit)
+M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for Rebuild …Linker Cache (1min 34s / no limit)
+M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for Rebuild …Linker Cache (1min 35s / no limit)
+M[K[[0;31m*[0;1;31m*[0m[0;31m*   [0m] A start job is running for Rebuild …Linker Cache (1min 35s / no limit)
+M[K[[0;1;31m*[0m[0;31m*    [0m] A start job is running for Rebuild …Linker Cache (1min 36s / no limit)
+M[K[[0m[0;31m*     [0m] A start job is running for Rebuild …Linker Cache (1min 36s / no limit)
+M[K[[0;1;31m*[0m[0;31m*    [0m] A start job is running for Rebuild …Linker Cache (1min 37s / no limit)
+M[K[[0;31m*[0;1;31m*[0m[0;31m*   [0m] A start job is running for Rebuild …Linker Cache (1min 37s / no limit)
+M[K[ [0;31m*[0;1;31m*[0m[0;31m*  [0m] A start job is running for Rebuild …Linker Cache (1min 38s / no limit)
+M[K[  [0;31m*[0;1;31m*[0m[0;31m* [0m] A start job is running for Rebuild …Linker Cache (1min 38s / no limit)
+M[K[   [0;31m*[0;1;31m*[0m[0;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 39s / no limit)
+M[K[    [0;31m*[0;1;31m*[0m] A start job is running for Rebuild …Linker Cache (1min 39s / no limit)
