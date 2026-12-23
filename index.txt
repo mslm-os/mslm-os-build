@@ -17,3 +17,5 @@
 08-desktop-clean.png mean=0.042 visible desktop with no browser window
 10-app-store.png mean=0.056 visible mslm-app store run directly as muslim
 10-app-store-later.png mean=0.167 visible same app 20s later
+10-app-welcome.png mean=0.901 visible mslm-app welcome run directly as muslim
+10-app-welcome-later.png mean=0.901 visible same app 20s later
