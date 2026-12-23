@@ -1046,7 +1046,7 @@ fi
 if [ -f awwab/index.html ] && [ -f awwab/manifest.json ]; then
   mkdir -p $M/modules/awwab
   cp awwab/index.html awwab/manifest.json $M/modules/awwab/
-  [ -f awwab/icon.svg ] && cp awwab/icon.svg $M/modules/awwab/icon.svg
+  for f in icon.svg icon.png; do [ -f "awwab/$f" ] && cp "awwab/$f" "$M/modules/awwab/$f"; done
   if [ -f awwab/app/index.html ]; then
     rm -rf $M/modules/awwab/app; cp -r awwab/app $M/modules/awwab/app
     # flutter build web writes <base href="/">, which points every asset at the module server root. The app is
@@ -1216,7 +1216,12 @@ SETEOF
 # icons: icon.png from icon.svg (rsvg handles fill-opacity)
 for d in $M/modules/*/; do
   id=$(basename "$d")
-  [ -f "$d/icon.svg" ] && rsvg-convert -w 256 -h 256 "$d/icon.svg" -o "$A/usr/share/icons/hicolor/256x256/apps/mslm-$id.png" && cp "$A/usr/share/icons/hicolor/256x256/apps/mslm-$id.png" "$d/icon.png"
+  # a module that ships a ready raster mark (icon.png) is installed as is; anything else is rendered from its SVG
+  if [ -f "$d/icon.png" ]; then
+    install -Dm644 "$d/icon.png" "$A/usr/share/icons/hicolor/512x512/apps/mslm-$id.png"
+  elif [ -f "$d/icon.svg" ]; then
+    rsvg-convert -w 256 -h 256 "$d/icon.svg" -o "$A/usr/share/icons/hicolor/256x256/apps/mslm-$id.png" && cp "$A/usr/share/icons/hicolor/256x256/apps/mslm-$id.png" "$d/icon.png"
+  fi
 done
 # .desktop files from manifest.json
 python3 - "$M/modules" "$A/usr/share/applications" <<'PYEOF'

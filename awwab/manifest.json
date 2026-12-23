@@ -6,8 +6,11 @@
   "description_en": "Awwab: your companion in prayer and adhkar",
   "version": "0.1.0",
   "entry": "index.html",
-  "icon": "icon.svg",
+  "icon": "icon.png",
   "category": "utility",
-  "window": { "width": 1000, "height": 720 },
+  "window": {
+    "width": 1000,
+    "height": 720
+  },
   "hosted_url": "https://awwabapp.web.app"
 }
