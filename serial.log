@@ -1913,3 +1913,4 @@ qrc:/qt/qml/plasma/applet/org/kde/plasma/systemtray/main.qml:236:17[0m
 [ 1759.901300] kwin_wayland[837]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
 [ 1761.418035] pkexec[3153]: [0;1;33m[0;1;38:5:185mmuslim: Error executing command as another user: Not authorized [USER=root] [TTY=unknown] [CWD=/root] [COMMAND=/usr/bin/mslm-locale list-timezones][0m
 [ 1763.157513] kwin_wayland[837]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1766.367421] kwin_wayland[837]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
