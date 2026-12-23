@@ -15,3 +15,5 @@
 # calamares never appeared inside the 12 min watch window that started when the desktop came up
 04-desktop-icons.png mean=0.000 BLACK desktop with its launchers
 08-desktop-clean.png mean=0.042 visible desktop with no browser window
+10-app-store.png mean=0.056 visible mslm-app store run directly as muslim
+10-app-store-later.png mean=0.167 visible same app 20s later
