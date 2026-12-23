@@ -1860,3 +1860,16 @@ qrc:/qt/qml/plasma/applet/org/kde/plasma/systemtray/main.qml:236:17[0m
 [ 1967.238211] (coredump-worker)[4873]: Process 4872 (crashreporter) of user 1000 terminated abnormally with signal 6/ABRT, processing...
 [ 1967.239724] (coredump-worker)[4873]: [0;1;31mCannot store coredump of 4872 (crashreporter): No space left on device[0m
 [ 1967.247331] (coredump-worker)[4873]: [0;1;31mProcess 4872 (crashreporter) of user 1000 terminated abnormally without generating a coredump.[0m
+[ 2017.177623][   T38] audit: type=1106 audit(1798064492.168:312): pid=4568 uid=0 auid=1000 ses=11 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2017.158672] runuser[4568]: pam_unix(runuser:session): session closed for user muslim
+[ 2017.183713][   T38] audit: type=1104 audit(1798064492.176:313): pid=4568 uid=0 auid=1000 ses=11 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2025.322882][   T38] audit: type=1103 audit(1798064500.314:314): pid=4915 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2025.326467][   T38] audit: type=1006 audit(1798064500.318:315): pid=4915 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=12 res=1
+[ 2025.326947][   T38] audit: type=1300 audit(1798064500.318:315): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7ffd0aa28330 a2=4 a3=0 items=0 ppid=1 pid=4915 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=12 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 2025.329182][   T38] audit: type=1327 audit(1798064500.318:315): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 2025.337208] runuser[4915]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 2025.355594] runuser[4915]: [0;1;31mpam_lastlog2(runuser:session): Write entry did not return SQLITE_DONE: 13[0m
+[ 2025.434516][   T38] audit: type=1105 audit(1798064500.424:316): pid=4915 uid=0 auid=1000 ses=12 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2025.510645] runuser[4915]: pam_unix(runuser:session): session closed for user muslim
+[ 2025.534526][   T38] audit: type=1106 audit(1798064500.526:317): pid=4915 uid=0 auid=1000 ses=12 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 2025.535970][   T38] audit: type=1104 audit(1798064500.528:318): pid=4915 uid=0 auid=1000 ses=12 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
