@@ -143,4 +143,25 @@ CHK_END
 #                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 3; echo CAL2_store; pgrep -a calamares<; echo CAL2_store; pgrep -a calamares                                        <; echo CAL2_store; pgrep -a calamares | cut -c1-120; echo CAL2_END[?2004l
 CAL2_store
 CAL2_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -u muslim -f mslm-app; pkill -u muslim firefox; sleep 4; e<; pkill -u muslim firefox; sleep 4; ec                                       <; pkill -u muslim firefox; sleep 4; echo CLEAN_welcome[?2004l
+CLEAN_welcome
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004h(runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY<DG_RUNTIME_DIR=/run/user/1000 DISPLAY=                                       <DG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 WAYLAND_DISPLAY=$(basename $(ls /run< WAYLAND_DISPLAY=$(basename $(ls /run/                                       < WAYLAND_DISPLAY=$(basename $(ls /run/user/1000/wayland-? 2>/dev/null | head <er/1000/wayland-? 2>/dev/null | head -                                       <er/1000/wayland-? 2>/dev/null | head -1)) DBUS_SESSION_BUS_ADDRESS=unix:path=<) DBUS_SESSION_BUS_ADDRESS=unix:path=/                                       <) DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus QT_QPA_PLATFORM=wayla<n/user/1000/bus QT_QPA_PLATFORM=waylan                                       <n/user/1000/bus QT_QPA_PLATFORM=wayland /usr/bin/mslm-app welcome >/tmp/welco</usr/bin/mslm-app welcome >/tmp/welcom                                       </usr/bin/mslm-app welcome >/tmp/welcome.out 2>/tmp/welcome.err &) ; echo LAUN<out 2>/tmp/welcome.err &) ; echo LAUNC                                       <out 2>/tmp/welcome.err &) ; echo LAUNCHED_welcome[?2004l
+LAUNCHED_welcome
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 4; echo CAL_welcome; pgrep -a calamare<; echo CAL_welcome; pgrep -a calamares                                       <; echo CAL_welcome; pgrep -a calamares | cut -c1-120; echo CAL_END[?2004l
+CAL_welcome
+CAL_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 4; echo CAL_welcome; pgrep -a calamare<; echo CAL_welcome; pgrep -a calamares                                       <; echo CAL_welcome; pgrep -a calamares | cut -c1-120; echo CAL_END[?2004l
+CAL_welcome
+CAL_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hecho CHK_welcome; pgrep -a firefox | cut -c1-200; pgrep -af mslm<firefox | cut -c1-200; pgrep -af mslm-                                       <firefox | cut -c1-200; pgrep -af mslm-app | cut -c1-200; ss -ltn | grep 17878<p | cut -c1-200; ss -ltn | grep 17878;                                       <p | cut -c1-200; ss -ltn | grep 17878; echo OUT; cat /tmp/welcome.out /tmp/we<cho OUT; cat /tmp/welcome.out /tmp/wel                                       <cho OUT; cat /tmp/welcome.out /tmp/welcome.err | head -15 | cut -c1-220; echo<me.err | head -15 | cut -c1-220; echo                                        <me.err | head -15 | cut -c1-220; echo CHK_END[?2004l
+CHK_welcome
+2571 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/welcome --no-remote --new-window --name mslm-welcome --class mslm-welcome http://127.0.0.1:17878/welcome/index.html
+2553 runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 WAYLAND_DISPLAY=wayland-1 DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus QT_QPA_PLATFORM=wayland /usr/bin/mslm-app welcom
+2564 python3 /usr/bin/mslm-app welcome
+LISTEN 0      5          127.0.0.1:17878      0.0.0.0:*
+OUT
+CHK_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 3; echo CAL2_welcome; pgrep -a calamar<; echo CAL2_welcome; pgrep -a calamare                                       <; echo CAL2_welcome; pgrep -a calamares | cut -c1-120; echo CAL2_END[?2004l
+CAL2_welcome
+CAL2_END
 #                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004h
