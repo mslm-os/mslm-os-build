@@ -1877,3 +1877,4 @@ qrc:/qt/qml/plasma/applet/org/kde/plasma/systemtray/main.qml:236:17[0m
 [ 1956.033936] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
 [ 1957.211625] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
 [ 1960.209306] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1961.460882] kwin_wayland[838]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
