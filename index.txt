@@ -22,3 +22,5 @@
 10-app-settings-later.png mean=0.115 visible same app 20s later
 10-app-prayer.png mean=0.093 visible mslm-app prayer run directly as muslim
 10-app-prayer-later.png mean=0.093 visible same app 20s later
+10-app-adhkar.png mean=0.083 visible mslm-app adhkar run directly as muslim
+10-app-adhkar-later.png mean=0.083 visible same app 20s later
