@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أوّاب — MSLM OS</title>
+<style>
+  html,body{margin:0;height:100%;font-family:system-ui,"Noto Naskh Arabic",Tahoma,sans-serif;background:#0a0d14;color:#fff}
+  #wrap{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:14px;text-align:center;padding:24px}
+  h1{font-size:26px;margin:0;font-weight:600}
+  p{margin:0;opacity:.75;font-size:15px;max-width:34ch;line-height:1.7}
+  button{margin-top:8px;padding:10px 22px;border-radius:12px;border:1px solid #ffffff33;background:#ffffff14;color:#fff;font-size:15px;cursor:pointer}
+  .spin{width:26px;height:26px;border:3px solid #ffffff26;border-top-color:#e6be46;border-radius:50%;animation:s 1s linear infinite}
+  @keyframes s{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <div class="spin" id="spin"></div>
+  <h1>أوّاب</h1>
+  <p id="msg">بنجهّز التطبيق…</p>
+  <button id="retry" hidden onclick="location.reload()">جرّب تاني</button>
+</div>
+<script>
+// Awwab is a web app. This page hands the window over to it: a local build when the image ships one
+// (awwab/app/, copied in at build time and served from this same module), otherwise the hosted app.
+// Nothing here talks to the network except the app itself.
+const HOSTED = "https://awwabapp.web.app";
+const msg = document.getElementById("msg");
+const retry = document.getElementById("retry");
+const spin = document.getElementById("spin");
+
+async function local() {
+  try {
+    const r = await fetch("./app/index.html", { method: "HEAD", cache: "no-store" });
+    return r.ok;
+  } catch (e) { return false; }
+}
+
+(async () => {
+  if (await local()) { location.replace("./app/index.html"); return; }
+  if (navigator.onLine === false) {
+    spin.hidden = true;
+    msg.textContent = "أوّاب محتاج إنترنت في النسخة دي. وصّل النت وجرّب تاني، أو استخدم نسخة مدمجة في النظام لما تتوفر.";
+    retry.hidden = false;
+    return;
+  }
+  msg.textContent = "بنجهّز أوّاب…";
+  location.replace(HOSTED);
+})();
+</script>
+</body>
+</html>
