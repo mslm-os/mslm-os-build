@@ -303,4 +303,779 @@ LISTEN 0      5          127.0.0.1:17878      0.0.0.0:*
 [WARN  glean_core::core] failed to clear internal client info storage: An Rkv error occurred: key/value pair not found
 -rw-r--r-- 1 muslim muslim 1249 ‏ديس ‏23 ‏21:‏26 /home/muslim/.local/share/mslm/profiles/store/user.js
 STORE_OUT_END
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004hpkill -u muslim firefox; pkill -u [31m[39m[31m[39me # pkill -u muslim firefox; pkill -u m                                       <   pkill -u muslim firefox; pkill -u muslim -f mslm-app; sleep 4; echo STORE_<lim -f mslm-app; sleep 4; echo STORE_K                                       <lim -f mslm-app; sleep 4; echo STORE_KILLED; pgrep -a firefox | cut -c1-80; e<LED; pgrep -a firefox | cut -c1-80; ec                                       <LED; pgrep -a firefox | cut -c1-80; echo STORE_KILLED_END[?2004l
+[1]  - 2379 exit 143   runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0    sh -c  
+runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0    sh -c    184.20s user 81.29s system 36% cpu 12:08.57 total
+[2]  + 3330 exit 143   runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0     store 
+runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0     store   97.42s user 26.14s system 47% cpu 4:19.88 total
+STORE_KILLED
+STORE_KILLED_END
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004hecho WINPROBE_LOG; cat /tmp/winpro[31m[39m[31m[39me # echo WINPROBE_LOG; cat /tmp/winprob                                       <   echo WINPROBE_LOG; cat /tmp/winprobe.log 2>&1 | cut -c1-200; echo WINPROBE<log 2>&1 | cut -c1-200; echo WINPROBE_                                       <log 2>&1 | cut -c1-200; echo WINPROBE_LOG_END[?2004l
+WINPROBE_LOG
+== awwab t+20
+--pgrep-firefox--
+2390 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/awwab --no-remote --new-window --name mslm-awwab --class msl
+2402 /usr/lib/firefox/crashhelper 2390 9 /tmp/ 11 20261221130345
+2496 /usr/lib/firefox/firefox -contentproc -ipcHandle 0 -signalPipe 1 -initialChannelId {db8e8770-2797-4170-ac71-c3637e64d711} -parentPid 23
+--kwin--
+Service 'org.kde.KWin' does not exist.
+--wmctrl--
+Cannot open display.
+--xdotool--
+== awwab t+40
+--pgrep-firefox--
+2390 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/awwab --no-remote --new-window --name mslm-awwab --class msl
+2402 /usr/lib/firefox/crashhelper 2390 9 /tmp/ 11 20261221130345
+2496 /usr/lib/firefox/firefox -contentproc -ipcHandle 0 -signalPipe 1 -initialChannelId {db8e8770-2797-4170-ac71-c3637e64d711} -parentPid 23
+2545 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:27464 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2551 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -prefsHandle 0:27464 -prefMapHandle 1:306931 -sandboxReporter 2 -ch
+2596 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:26854 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+--kwin--
+Service 'org.kde.KWin' does not exist.
+--wmctrl--
+Cannot open display.
+--xdotool--
+== awwab t+60
+--pgrep-firefox--
+2390 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/awwab --no-remote --new-window --name mslm-awwab --class msl
+2402 /usr/lib/firefox/crashhelper 2390 9 /tmp/ 11 20261221130345
+2496 /usr/lib/firefox/firefox -contentproc -ipcHandle 0 -signalPipe 1 -initialChannelId {db8e8770-2797-4170-ac71-c3637e64d711} -parentPid 23
+2545 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:27464 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2551 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -prefsHandle 0:27464 -prefMapHandle 1:306931 -sandboxReporter 2 -ch
+2596 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:26854 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+--kwin--
+Service 'org.kde.KWin' does not exist.
+--wmctrl--
+Cannot open display.
+--xdotool--
+== awwab t+80
+--pgrep-firefox--
+2390 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/awwab --no-remote --new-window --name mslm-awwab --class msl
+2402 /usr/lib/firefox/crashhelper 2390 9 /tmp/ 11 20261221130345
+2496 /usr/lib/firefox/firefox -contentproc -ipcHandle 0 -signalPipe 1 -initialChannelId {db8e8770-2797-4170-ac71-c3637e64d711} -parentPid 23
+2545 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:27464 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2551 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -prefsHandle 0:27464 -prefMapHandle 1:306931 -sandboxReporter 2 -ch
+2596 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:26854 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+--kwin--
+Service 'org.kde.KWin' does not exist.
+--wmctrl--
+Cannot open display.
+--xdotool--
+== awwab t+100
+--pgrep-firefox--
+2390 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/awwab --no-remote --new-window --name mslm-awwab --class msl
+2402 /usr/lib/firefox/crashhelper 2390 9 /tmp/ 11 20261221130345
+2496 /usr/lib/firefox/firefox -contentproc -ipcHandle 0 -signalPipe 1 -initialChannelId {db8e8770-2797-4170-ac71-c3637e64d711} -parentPid 23
+2545 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:27464 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2551 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -prefsHandle 0:27464 -prefMapHandle 1:306931 -sandboxReporter 2 -ch
+2596 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:26854 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2767 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2771 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2790 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47722 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+--kwin--
+Service 'org.kde.KWin' does not exist.
+--wmctrl--
+Cannot open display.
+--xdotool--
+== awwab t+120
+--pgrep-firefox--
+2390 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/awwab --no-remote --new-window --name mslm-awwab --class msl
+2402 /usr/lib/firefox/crashhelper 2390 9 /tmp/ 11 20261221130345
+2496 /usr/lib/firefox/firefox -contentproc -ipcHandle 0 -signalPipe 1 -initialChannelId {db8e8770-2797-4170-ac71-c3637e64d711} -parentPid 23
+2545 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:27464 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2551 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -prefsHandle 0:27464 -prefMapHandle 1:306931 -sandboxReporter 2 -ch
+2596 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:26854 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2767 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2771 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2790 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47722 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2878 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -sandboxingKind 0 -prefsHandle 0:50784 -prefMapHandle 1:306931 -san
+--kwin--
+Service 'org.kde.KWin' does not exist.
+--wmctrl--
+Cannot open display.
+--xdotool--
+== awwab t+140
+--pgrep-firefox--
+2390 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/awwab --no-remote --new-window --name mslm-awwab --class msl
+2402 /usr/lib/firefox/crashhelper 2390 9 /tmp/ 11 20261221130345
+2496 /usr/lib/firefox/firefox -contentproc -ipcHandle 0 -signalPipe 1 -initialChannelId {db8e8770-2797-4170-ac71-c3637e64d711} -parentPid 23
+2545 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:27464 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2551 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -prefsHandle 0:27464 -prefMapHandle 1:306931 -sandboxReporter 2 -ch
+2596 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:26854 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2767 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2771 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2790 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47722 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2878 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -sandboxingKind 0 -prefsHandle 0:50784 -prefMapHandle 1:306931 -san
+--kwin--
+Service 'org.kde.KWin' does not exist.
+--wmctrl--
+Cannot open display.
+--xdotool--
+== awwab t+160
+--pgrep-firefox--
+2390 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/awwab --no-remote --new-window --name mslm-awwab --class msl
+2402 /usr/lib/firefox/crashhelper 2390 9 /tmp/ 11 20261221130345
+2496 /usr/lib/firefox/firefox -contentproc -ipcHandle 0 -signalPipe 1 -initialChannelId {db8e8770-2797-4170-ac71-c3637e64d711} -parentPid 23
+2545 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:27464 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2551 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -prefsHandle 0:27464 -prefMapHandle 1:306931 -sandboxReporter 2 -ch
+2596 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:26854 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2767 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2771 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2790 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47722 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2878 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -sandboxingKind 0 -prefsHandle 0:50784 -prefMapHandle 1:306931 -san
+--kwin--
+Service 'org.kde.KWin' does not exist.
+--wmctrl--
+Cannot open display.
+--xdotool--
+== awwab t+180
+--pgrep-firefox--
+2390 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/awwab --no-remote --new-window --name mslm-awwab --class msl
+2402 /usr/lib/firefox/crashhelper 2390 9 /tmp/ 11 20261221130345
+2496 /usr/lib/firefox/firefox -contentproc -ipcHandle 0 -signalPipe 1 -initialChannelId {db8e8770-2797-4170-ac71-c3637e64d711} -parentPid 23
+2545 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:27464 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2551 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -prefsHandle 0:27464 -prefMapHandle 1:306931 -sandboxReporter 2 -ch
+2596 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:26854 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2767 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2771 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2790 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47722 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2878 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -sandboxingKind 0 -prefsHandle 0:50784 -prefMapHandle 1:306931 -san
+--kwin--
+Service 'org.kde.KWin' does not exist.
+--wmctrl--
+Cannot open display.
+--xdotool--
+== awwab t+200
+--pgrep-firefox--
+2390 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/awwab --no-remote --new-window --name mslm-awwab --class msl
+2402 /usr/lib/firefox/crashhelper 2390 9 /tmp/ 11 20261221130345
+2496 /usr/lib/firefox/firefox -contentproc -ipcHandle 0 -signalPipe 1 -initialChannelId {db8e8770-2797-4170-ac71-c3637e64d711} -parentPid 23
+2545 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:27464 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2551 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -prefsHandle 0:27464 -prefMapHandle 1:306931 -sandboxReporter 2 -ch
+2596 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:26854 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2767 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2771 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2790 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47722 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2878 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -sandboxingKind 0 -prefsHandle 0:50784 -prefMapHandle 1:306931 -san
+--kwin--
+Service 'org.kde.KWin' does not exist.
+--wmctrl--
+Cannot open display.
+--xdotool--
+== awwab t+220
+--pgrep-firefox--
+2390 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/awwab --no-remote --new-window --name mslm-awwab --class msl
+2402 /usr/lib/firefox/crashhelper 2390 9 /tmp/ 11 20261221130345
+2496 /usr/lib/firefox/firefox -contentproc -ipcHandle 0 -signalPipe 1 -initialChannelId {db8e8770-2797-4170-ac71-c3637e64d711} -parentPid 23
+2545 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:27464 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2551 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -prefsHandle 0:27464 -prefMapHandle 1:306931 -sandboxReporter 2 -ch
+2596 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:26854 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2767 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2771 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2790 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47722 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2878 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -sandboxingKind 0 -prefsHandle 0:50784 -prefMapHandle 1:306931 -san
+--kwin--
+Service 'org.kde.KWin' does not exist.
+--wmctrl--
+Cannot open display.
+--xdotool--
+== awwab t+240
+--pgrep-firefox--
+2390 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/awwab --no-remote --new-window --name mslm-awwab --class msl
+2402 /usr/lib/firefox/crashhelper 2390 9 /tmp/ 11 20261221130345
+2496 /usr/lib/firefox/firefox -contentproc -ipcHandle 0 -signalPipe 1 -initialChannelId {db8e8770-2797-4170-ac71-c3637e64d711} -parentPid 23
+2545 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:27464 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2551 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -prefsHandle 0:27464 -prefMapHandle 1:306931 -sandboxReporter 2 -ch
+2596 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:26854 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2767 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2771 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2790 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47722 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+2878 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -sandboxingKind 0 -prefsHandle 0:50784 -prefMapHandle 1:306931 -san
+--kwin--
+Service 'org.kde.KWin' does not exist.
+--wmctrl--
+Cannot open display.
+--xdotool--
+== store t+20
+--pgrep-firefox--
+2390 [firefox] <defunct>
+3335 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/store --no-remote --new-window --name mslm-store --class msl
+3345 /usr/lib/firefox/crashhelper 3335 9 /tmp/ 11 20261221130345
+3420 /usr/lib/firefox/firefox -contentproc -ipcHandle 0 -signalPipe 1 -initialChannelId {686583c0-812a-4aa8-a333-bf647db9ca2a} -parentPid 33
+--kwin--
+Service 'org.kde.KWin' does not exist.
+--wmctrl--
+Cannot open display.
+--xdotool--
+== store t+40
+--pgrep-firefox--
+2390 [firefox] <defunct>
+3335 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/store --no-remote --new-window --name mslm-store --class msl
+3345 /usr/lib/firefox/crashhelper 3335 9 /tmp/ 11 20261221130345
+3420 /usr/lib/firefox/firefox -contentproc -ipcHandle 0 -signalPipe 1 -initialChannelId {686583c0-812a-4aa8-a333-bf647db9ca2a} -parentPid 33
+3463 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:27464 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3470 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -prefsHandle 0:27464 -prefMapHandle 1:306931 -sandboxReporter 2 -ch
+3514 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:26854 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+--kwin--
+Service 'org.kde.KWin' does not exist.
+--wmctrl--
+Cannot open display.
+--xdotool--
+== store t+60
+--pgrep-firefox--
+3335 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/store --no-remote --new-window --name mslm-store --class msl
+3345 /usr/lib/firefox/crashhelper 3335 9 /tmp/ 11 20261221130345
+3420 /usr/lib/firefox/firefox -contentproc -ipcHandle 0 -signalPipe 1 -initialChannelId {686583c0-812a-4aa8-a333-bf647db9ca2a} -parentPid 33
+3463 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:27464 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3470 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -prefsHandle 0:27464 -prefMapHandle 1:306931 -sandboxReporter 2 -ch
+3514 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:26854 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3580 /usr/lib/firefox/crashreporter --ping-cleanup /home/muslim/.config/mozilla/firefox/Crash Reports /home/muslim/.local/share/mslm/profile
+--kwin--
+Service 'org.kde.KWin' does not exist.
+--wmctrl--
+Cannot open display.
+--xdotool--
+== store t+80
+--pgrep-firefox--
+3335 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/store --no-remote --new-window --name mslm-store --class msl
+3345 /usr/lib/firefox/crashhelper 3335 9 /tmp/ 11 20261221130345
+3420 /usr/lib/firefox/firefox -contentproc -ipcHandle 0 -signalPipe 1 -initialChannelId {686583c0-812a-4aa8-a333-bf647db9ca2a} -parentPid 33
+3463 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:27464 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3470 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -prefsHandle 0:27464 -prefMapHandle 1:306931 -sandboxReporter 2 -ch
+3514 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:26854 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3615 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3618 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3638 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47616 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+--kwin--
+Service 'org.kde.KWin' does not exist.
+--wmctrl--
+Cannot open display.
+--xdotool--
+== store t+100
+--pgrep-firefox--
+3335 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/store --no-remote --new-window --name mslm-store --class msl
+3345 /usr/lib/firefox/crashhelper 3335 9 /tmp/ 11 20261221130345
+3420 /usr/lib/firefox/firefox -contentproc -ipcHandle 0 -signalPipe 1 -initialChannelId {686583c0-812a-4aa8-a333-bf647db9ca2a} -parentPid 33
+3463 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:27464 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3470 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -prefsHandle 0:27464 -prefMapHandle 1:306931 -sandboxReporter 2 -ch
+3514 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:26854 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3615 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3618 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3638 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47616 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3711 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -sandboxingKind 0 -prefsHandle 0:50749 -prefMapHandle 1:306931 -san
+--kwin--
+Service 'org.kde.KWin' does not exist.
+--wmctrl--
+Cannot open display.
+--xdotool--
+== store t+120
+--pgrep-firefox--
+3335 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/store --no-remote --new-window --name mslm-store --class msl
+3345 /usr/lib/firefox/crashhelper 3335 9 /tmp/ 11 20261221130345
+3420 /usr/lib/firefox/firefox -contentproc -ipcHandle 0 -signalPipe 1 -initialChannelId {686583c0-812a-4aa8-a333-bf647db9ca2a} -parentPid 33
+3463 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:27464 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3470 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -prefsHandle 0:27464 -prefMapHandle 1:306931 -sandboxReporter 2 -ch
+3514 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:26854 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3615 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3618 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3638 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47616 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3711 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -sandboxingKind 0 -prefsHandle 0:50749 -prefMapHandle 1:306931 -san
+--kwin--
+Service 'org.kde.KWin' does not exist.
+--wmctrl--
+Cannot open display.
+--xdotool--
+== store t+140
+--pgrep-firefox--
+3335 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/store --no-remote --new-window --name mslm-store --class msl
+3345 /usr/lib/firefox/crashhelper 3335 9 /tmp/ 11 20261221130345
+3420 /usr/lib/firefox/firefox -contentproc -ipcHandle 0 -signalPipe 1 -initialChannelId {686583c0-812a-4aa8-a333-bf647db9ca2a} -parentPid 33
+3463 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:27464 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3470 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -prefsHandle 0:27464 -prefMapHandle 1:306931 -sandboxReporter 2 -ch
+3514 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:26854 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3615 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3618 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3638 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47616 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3711 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -sandboxingKind 0 -prefsHandle 0:50749 -prefMapHandle 1:306931 -san
+--kwin--
+Service 'org.kde.KWin' does not exist.
+--wmctrl--
+Cannot open display.
+--xdotool--
+== store t+160
+--pgrep-firefox--
+3335 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/store --no-remote --new-window --name mslm-store --class msl
+3345 /usr/lib/firefox/crashhelper 3335 9 /tmp/ 11 20261221130345
+3420 /usr/lib/firefox/firefox -contentproc -ipcHandle 0 -signalPipe 1 -initialChannelId {686583c0-812a-4aa8-a333-bf647db9ca2a} -parentPid 33
+3463 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:27464 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3470 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -prefsHandle 0:27464 -prefMapHandle 1:306931 -sandboxReporter 2 -ch
+3514 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:26854 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3615 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3618 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3638 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47616 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3711 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -sandboxingKind 0 -prefsHandle 0:50749 -prefMapHandle 1:306931 -san
+--kwin--
+Service 'org.kde.KWin' does not exist.
+--wmctrl--
+Cannot open display.
+--xdotool--
+== store t+180
+--pgrep-firefox--
+3335 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/store --no-remote --new-window --name mslm-store --class msl
+3345 /usr/lib/firefox/crashhelper 3335 9 /tmp/ 11 20261221130345
+3420 /usr/lib/firefox/firefox -contentproc -ipcHandle 0 -signalPipe 1 -initialChannelId {686583c0-812a-4aa8-a333-bf647db9ca2a} -parentPid 33
+3463 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:27464 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3470 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -prefsHandle 0:27464 -prefMapHandle 1:306931 -sandboxReporter 2 -ch
+3514 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:26854 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3615 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3618 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47509 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3638 /usr/lib/firefox/firefox -contentproc -isForBrowser -prefsHandle 0:47616 -prefMapHandle 1:306931 -jsInitHandle 2:161360 -parentBuildID 
+3711 /usr/lib/firefox/firefox -contentproc -parentBuildID 20261221130345 -sandboxingKind 0 -prefsHandle 0:50749 -prefMapHandle 1:306931 -san
+--kwin--
+Service 'org.kde.KWin' does not exist.
+--wmctrl--
+Cannot open display.
+--xdotool--
+WINPROBE_LOG_END
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004hecho APP1; grep -hE '^(Name|Exec|I[31m[39m[31m[39me # echo APP1; grep -hE '^(Name|Exec|Ic                                       <   echo APP1; grep -hE '^(Name|Exec|Icon)=' /usr/share/applications/mslm-awwa<)=' /usr/share/applications/mslm-awwab                                       <)=' /usr/share/applications/mslm-awwab.desktop /usr/share/applications/mslm-s<esktop /usr/share/applications/mslm-st                                       <esktop /usr/share/applications/mslm-store.desktop 2>&1; echo; ss -ltn 2>&1 | <e.desktop 2>&1; echo; ss -ltn 2>&1 | h                                       <e.desktop 2>&1; echo; ss -ltn 2>&1 | head -8; echo APP1_END[?2004l
+APP1
+Name=Awwab
+Exec=/usr/bin/mslm-app awwab
+Icon=mslm-awwab
+Name=Store
+Exec=/usr/bin/mslm-app store
+Icon=mslm-store
+
+State  Recv-Q Send-Q Local Address:Port Peer Address:Port
+LISTEN 0      4096   127.0.0.53%lo:53        0.0.0.0:*
+LISTEN 0      128          0.0.0.0:22        0.0.0.0:*
+LISTEN 0      4096      127.0.0.54:53        0.0.0.0:*
+LISTEN 0      4096         0.0.0.0:5355      0.0.0.0:*
+LISTEN 0      128             [::]:22           [::]:*
+LISTEN 0      4096            [::]:5355         [::]:*
+APP1_END
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004hecho AZ5F; journalctl -b -u plymou[31m[39m[31m[39me # echo AZ5F; journalctl -b -u plymout                                       <   echo AZ5F; journalctl -b -u plymouth-start --no-pager -o cat 2>&1 | tail -<start --no-pager -o cat 2>&1 | tail -6                                       <start --no-pager -o cat 2>&1 | tail -6; echo '--quit--'; journalctl -b -u ply<echo '--quit--'; journalctl -b -u plym                                       <echo '--quit--'; journalctl -b -u plymouth-quit --no-pager -o cat 2>&1 | tail<th-quit --no-pager -o cat 2>&1 | tail                                        <th-quit --no-pager -o cat 2>&1 | tail -6; echo '--errs--'; journalctl -b --no<; echo '--errs--'; journalctl -b --no-                                       <; echo '--errs--'; journalctl -b --no-pager 2>&1 | grep -iE 'plymouth' | grep<ger 2>&1 | grep -iE 'plymouth' | grep                                        <ger 2>&1 | grep -iE 'plymouth' | grep -iE 'error|fail|cannot|unable|not found<E 'error|fail|cannot|unable|not found|                                       <E 'error|fail|cannot|unable|not found|invalid|theme|no such' | tail -20; echo<valid|theme|no such' | tail -20; echo                                        <valid|theme|no such' | tail -20; echo AZ5F_END[?2004l
+AZ5F
+Starting Show Plymouth Boot Screen...
+Started Show Plymouth Boot Screen.
+--quit--
+Starting Terminate Plymouth Boot Screen...
+Finished Terminate Plymouth Boot Screen.
+--errs--
+AZ5F_END
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004hecho AZ6F; plymouth-set-default-th[31m[39m[31m[39me # echo AZ6F; plymouth-set-default-the                                       <   echo AZ6F; plymouth-set-default-theme -l 2>&1 | tr '\n' ' '; echo; cat /et< -l 2>&1 | tr '\n' ' '; echo; cat /etc                                       < -l 2>&1 | tr '\n' ' '; echo; cat /etc/plymouth/plymouthd.conf 2>&1; ls -la /<lymouth/plymouthd.conf 2>&1; ls -la /u                                       <lymouth/plymouthd.conf 2>&1; ls -la /usr/share/plymouth/themes/mslm-black 2>&</share/plymouth/themes/mslm-black 2>&1                                       </share/plymouth/themes/mslm-black 2>&1; echo AZ6F_END[?2004l
+AZ6F
+bgrt details fade-in glow mslm-black mslm-burgundy mslm-desert-dusk mslm-green-gold mslm-midnight-plum mslm-mono-ink mslm-nile-night mslm-oasis-light mslm-rose-marble mslm-saffron-souk mslm-violet mslm-white muslim script solar spinfinity spinner text tribar 
+[Daemon]
+Theme=mslm-black
+ShowDelay=0
+الإجمالي 151
+drwxr-xr-x  2 root root    140 ‏ديس ‏23 ‏20:‏27 [0m[01;34m.[0m
+drwxr-xr-x 25 root root    447 ‏ديس ‏23 ���20:‏27 [01;34m..[0m
+-rw-r--r--  1 root root  44340 ‏ديس ‏23 ‏20:‏27 [01;35mbg-1080p.png[0m
+-rw-r--r--  1 root root 105718 ���ديس ���23 ���20:‏27 [01;35mbg-2160p.png[0m
+-rw-r--r--  1 root root     77 ‏ديس ‏23 ���20:‏27 [01;35mfill.png[0m
+-rw-r--r--  1 root root    225 ‏د��س ‏23 ‏20:��27 mslm-black.plymouth
+-rw-r--r--  1 root root   2312 ‏ديس ‏23 ‏20:���27 mslm-black.script
+-rw-r--r--  1 root root     77 ‏ديس ‏23 ���20:‏27 [01;35mtrack.png[0m
+AZ6F_END
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004hecho AZ7F; for i in $(find /boot /[31m[39m[31m[39me # echo AZ7F; for i in $(find /boot /r                                       <   echo AZ7F; for i in $(find /boot /run/archiso/bootmnt/arch/boot/x86_64 -ma</archiso/bootmnt/arch/boot/x86_64 -max                                       </archiso/bootmnt/arch/boot/x86_64 -maxdepth 1 -name 'initramfs*.img' 2>/dev/n<pth 1 -name 'initramfs*.img' 2>/dev/nu                                       <pth 1 -name 'initramfs*.img' 2>/dev/null); do echo "FILE $i"; ls -l "$i"; com<); do echo "FILE $i"; ls -l "$i"; comm                                       <); do echo "FILE $i"; ls -l "$i"; command -v lsinitcpio >/dev/null && lsinitc<d -v lsinitcpio >/dev/null && lsinitcp                                       <d -v lsinitcpio >/dev/null && lsinitcpio -l "$i" 2>&1 | grep -iE 'plymouth|ms< -l "$i" 2>&1 | grep -iE 'plymouth|msl                                       < -l "$i" 2>&1 | grep -iE 'plymouth|mslm' | head -30 || echo NO_LSINITCPIO; do< | head -30 || echo NO_LSINITCPIO; don                                       < | head -30 || echo NO_LSINITCPIO; done; echo AZ7F_END[?2004l
+AZ7F
+FILE /run/archiso/bootmnt/arch/boot/x86_64/initramfs-linux.img
+-r--r--r-- 1 root root 81359220 ‏ديس ‏23 ‏20:‏30 /run/archiso/bootmnt/arch/boot/x86_64/initramfs-linux.img
+etc/plymouth/
+etc/plymouth/plymouthd.conf
+hooks/plymouth
+usr/bin/plymouth
+usr/bin/plymouthd
+usr/lib/plymouth/
+usr/lib/plymouth/details.so
+usr/lib/plymouth/label-freetype.so
+usr/lib/plymouth/renderers/
+usr/lib/plymouth/renderers/drm.so
+usr/lib/plymouth/renderers/frame-buffer.so
+usr/lib/plymouth/script.so
+usr/lib/plymouth/text.so
+usr/share/fonts/Plymouth-monospace-bold.ttf
+usr/share/fonts/Plymouth-monospace.ttf
+usr/share/fonts/Plymouth.ttf
+usr/share/plymouth/
+usr/share/plymouth/plymouthd.defaults
+usr/share/plymouth/themes/
+usr/share/plymouth/themes/details/
+usr/share/plymouth/themes/details/details.plymouth
+usr/share/plymouth/themes/mslm-black/
+usr/share/plymouth/themes/mslm-black/bg-1080p.png
+usr/share/plymouth/themes/mslm-black/bg-2160p.png
+usr/share/plymouth/themes/mslm-black/fill.png
+usr/share/plymouth/themes/mslm-black/mslm-black.plymouth
+usr/share/plymouth/themes/mslm-black/mslm-black.script
+usr/share/plymouth/themes/mslm-black/track.png
+usr/share/plymouth/themes/text/
+usr/share/plymouth/themes/text/text.plymouth
+lsinitcpio -l "$i" 2>&1  4.66s user 5.32s system 62% cpu 16.045 total
+grep --color=auto -iE 'plymouth|mslm'  0.01s user 0.03s system 0% cpu 16.046 total
+head -30  0.00s user 0.01s system 0% cpu 16.035 total
+AZ7F_END
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004hecho AZ8F; (runuser -u muslim -- e[31m[39m[31m[39me # echo AZ8F; (runuser -u muslim -- en                                       <   echo AZ8F; (runuser -u muslim -- env HOME=/home/muslim kreadconfig6 --file<HOME=/home/muslim kreadconfig6 --file                                        <HOME=/home/muslim kreadconfig6 --file kdeglobals --group Icons --key Theme 2><eglobals --group Icons --key Theme 2>/                                       <eglobals --group Icons --key Theme 2>/dev/null); echo '--system--'; (kreadcon<v/null); echo '--system--'; (kreadconf                                       <v/null); echo '--system--'; (kreadconfig6 --file /etc/xdg/kdeglobals --group <6 --file /etc/xdg/kdeglobals --group I                                       <6 --file /etc/xdg/kdeglobals --group Icons --key Theme 2>/dev/null); echo '--<ns --key Theme 2>/dev/null); echo '--e                                       <ns --key Theme 2>/dev/null); echo '--etc--'; cat /etc/xdg/kdeglobals 2>&1; ec<--'; cat /etc/xdg/kdeglobals 2>&1; ech                                       <--'; cat /etc/xdg/kdeglobals 2>&1; echo '--mslm--'; grep -E 'Inherits|Directo<'--mslm--'; grep -E 'Inherits|Director                                       <'--mslm--'; grep -E 'Inherits|Directories' /usr/share/icons/MSLM/index.theme <s' /usr/share/icons/MSLM/index.theme 2                                       <s' /usr/share/icons/MSLM/index.theme 2>&1 | head -4; find /usr/share/icons/MS<1 | head -4; find /usr/share/icons/MSL                                       <1 | head -4; find /usr/share/icons/MSLM -type f | wc -l; echo AZ8F_END[?2004l
+AZ8F
+breeze
+--system--
+breeze
+--etc--
+
+[Sounds]
+Enable=false
+Theme=none
+
+[KDE]
+LookAndFeelPackage=org.mslm.glass
+
+[Icons]
+Theme=breeze
+
+[General]
+font=DejaVu Sans,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+menuFont=DejaVu Sans,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+toolBarFont=DejaVu Sans,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+smallestReadableFont=DejaVu Sans,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+fixed=DejaVu Sans Mono,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+
+[WM]
+activeFont=DejaVu Sans,10,-1,5,700,0,0,0,0,0,0,0,0,0,0,1
+--mslm--
+Inherits=breeze,AdwaitaLegacy,Adwaita,hicolor
+Directories=scalable/apps,scalable/places,scalable/mimetypes
+44
+AZ8F_END
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004hecho AZ9F; journalctl -b --no-page[31m[39m[31m[39me # echo AZ9F; journalctl -b --no-pager                                       <   echo AZ9F; journalctl -b --no-pager 2>&1 | grep -iE 'icon' | grep -iE 'not<>&1 | grep -iE 'icon' | grep -iE 'not                                        <>&1 | grep -iE 'icon' | grep -iE 'not found|missing|no such|fallback|failed|c<und|missing|no such|fallback|failed|ca                                       <und|missing|no such|fallback|failed|cannot' | tail -20; echo '--plugins--'; g<ot' | tail -20; echo '--plugins--'; gr                                       <ot' | tail -20; echo '--plugins--'; grep -nE 'plugin=|^\[Applets\]\[' /home/m< -nE 'plugin=|^\[Applets\]\[' /home/mu                                       < -nE 'plugin=|^\[Applets\]\[' /home/muslim/.config/plasma-org.kde.plasma.desk<im/.config/plasma-org.kde.plasma.deskt                                       <im/.config/plasma-org.kde.plasma.desktop-appletsrc 2>&1 | head -40; echo AZ9F<-appletsrc 2>&1 | head -40; echo AZ9F_                                       <-appletsrc 2>&1 | head -40; echo AZ9F_END[?2004l
+AZ9F
+--plugins--
+15:plugin=org.kde.plasma.folder
+16:wallpaperplugin=org.kde.image
+27:plugin=org.kde.panel
+28:wallpaperplugin=org.kde.image
+32:plugin=org.kde.plasma.digitalclock
+43:plugin=org.kde.plasma.kickoff
+54:plugin=org.kde.plasma.icontasks
+62:plugin=org.kde.plasma.systemtray
+65:wallpaperplugin=org.kde.image
+69:plugin=org.kde.plasma.keyboardlayout
+73:plugin=org.kde.plasma.manage-inputmethod
+77:plugin=org.kde.plasma.networkmanagement
+81:plugin=org.kde.plasma.notifications
+85:plugin=org.kde.plasma.volume
+92:plugin=org.kde.plasma.battery
+96:plugin=org.kde.plasma.brightness
+100:plugin=org.kde.plasma.cameraindicator
+104:plugin=org.kde.plasma.clipboard
+108:plugin=org.kde.plasma.devicenotifier
+112:plugin=org.kde.plasma.dwellclicker
+AZ9F_END
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004hecho AZ11F; grep -nE '^\[Containme[31m[39m[31m[39me # echo AZ11F; grep -nE '^\[Containmen                                       <   echo AZ11F; grep -nE '^\[Containments\]|plugin=|geometry=|ItemGeometries|l<\]|plugin=|geometry=|ItemGeometries|lo                                       <\]|plugin=|geometry=|ItemGeometries|location=|formfactor=' /home/muslim/.conf<tion=|formfactor=' /home/muslim/.confi                                       <tion=|formfactor=' /home/muslim/.config/plasma-org.kde.plasma.desktop-applets<plasma-org.kde.plasma.desktop-appletsr                                       <plasma-org.kde.plasma.desktop-appletsrc 2>&1 | head -70; echo AZ11F_END[?2004l
+AZ11F
+7:[Containments][1]
+8:ItemGeometries-1280x800=
+9:ItemGeometriesHorizontal=
+11:formfactor=0
+14:location=0
+15:plugin=org.kde.plasma.folder
+16:wallpaperplugin=org.kde.image
+18:[Containments][1][Wallpaper][org.kde.image][General]
+21:[Containments][2]
+23:formfactor=2
+26:location=4
+27:plugin=org.kde.panel
+28:wallpaperplugin=org.kde.image
+30:[Containments][2][Applets][15]
+32:plugin=org.kde.plasma.digitalclock
+34:[Containments][2][Applets][15][Configuration]
+38:[Containments][2][Applets][15][Configuration][Appearance]
+41:[Containments][2][Applets][3]
+43:plugin=org.kde.plasma.kickoff
+45:[Containments][2][Applets][3][Configuration]
+49:[Containments][2][Applets][3][Configuration][General]
+52:[Containments][2][Applets][4]
+54:plugin=org.kde.plasma.icontasks
+56:[Containments][2][Applets][5]
+58:formfactor=0
+61:location=0
+62:plugin=org.kde.plasma.systemtray
+65:wallpaperplugin=org.kde.image
+67:[Containments][2][Applets][5][Applets][10]
+69:plugin=org.kde.plasma.keyboardlayout
+71:[Containments][2][Applets][5][Applets][11]
+73:plugin=org.kde.plasma.manage-inputmethod
+75:[Containments][2][Applets][5][Applets][12]
+77:plugin=org.kde.plasma.networkmanagement
+79:[Containments][2][Applets][5][Applets][13]
+81:plugin=org.kde.plasma.notifications
+83:[Containments][2][Applets][5][Applets][14]
+85:plugin=org.kde.plasma.volume
+87:[Containments][2][Applets][5][Applets][14][Configuration][General]
+90:[Containments][2][Applets][5][Applets][16]
+92:plugin=org.kde.plasma.battery
+94:[Containments][2][Applets][5][Applets][17]
+96:plugin=org.kde.plasma.brightness
+98:[Containments][2][Applets][5][Applets][6]
+100:plugin=org.kde.plasma.cameraindicator
+102:[Containments][2][Applets][5][Applets][7]
+104:plugin=org.kde.plasma.clipboard
+106:[Containments][2][Applets][5][Applets][8]
+108:plugin=org.kde.plasma.devicenotifier
+110:[Containments][2][Applets][5][Applets][9]
+112:plugin=org.kde.plasma.dwellclicker
+114:[Containments][2][Applets][5][General]
+118:[Containments][2][General]
+AZ11F_END
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004hecho AZ13; grep -nE 'extraItems|kn[31m[39m[31m[39me # echo AZ13; grep -nE 'extraItems|kno                                       <   echo AZ13; grep -nE 'extraItems|knownItems|shownItems' /home/muslim/.confi<Items|shownItems' /home/muslim/.config                                       <Items|shownItems' /home/muslim/.config/plasma-org.kde.plasma.desktop-appletsr<lasma-org.kde.plasma.desktop-appletsrc                                       <lasma-org.kde.plasma.desktop-appletsrc 2>&1 | head -20; echo '--tray-section-<>&1 | head -20; echo '--tray-section--                                       <>&1 | head -20; echo '--tray-section--'; awk '/plugin=org.kde.plasma.systemtr< awk '/plugin=org.kde.plasma.systemtra                                       < awk '/plugin=org.kde.plasma.systemtray/,/^$/' /home/muslim/.config/plasma-or<,/^$/' /home/muslim/.config/plasma-org                                       <,/^$/' /home/muslim/.config/plasma-org.kde.plasma.desktop-appletsrc 2>&1 | he<de.plasma.desktop-appletsrc 2>&1 | hea                                       <de.plasma.desktop-appletsrc 2>&1 | head -40; echo AZ13_END[?2004l
+AZ13
+115:extraItems=org.kde.plasma.battery,org.kde.plasma.brightness,org.kde.plasma.cameraindicator,org.kde.plasma.clipboard,org.kde.plasma.devicenotifier,org.kde.plasma.dwellclicker,org.kde.plasma.keyboardlayout,org.kde.plasma.manage-inputmethod,org.kde.plasma.mediacontroller,org.kde.plasma.networkmanagement,org.kde.plasma.notifications,org.kde.plasma.volume
+116:knownItems=org.kde.plasma.battery,org.kde.plasma.brightness,org.kde.plasma.cameraindicator,org.kde.plasma.clipboard,org.kde.plasma.devicenotifier,org.kde.plasma.dwellclicker,org.kde.plasma.keyboardlayout,org.kde.plasma.manage-inputmethod,org.kde.plasma.mediacontroller,org.kde.plasma.networkmanagement,org.kde.plasma.notifications,org.kde.plasma.volume
+--tray-section--
+plugin=org.kde.plasma.systemtray
+popupHeight=432
+popupWidth=432
+wallpaperplugin=org.kde.image
+
+AZ13_END
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004hecho SYSTRAY; echo '--sni-busctl--[31m[39m[31m[39me # echo SYSTRAY; echo '--sni-busctl--'                                       <   echo SYSTRAY; echo '--sni-busctl--'; busctl --user get-property org.kde.St<busctl --user get-property org.kde.Sta                                       <busctl --user get-property org.kde.StatusNotifierWatcher /StatusNotifierWatch<sNotifierWatcher /StatusNotifierWatche                                       <sNotifierWatcher /StatusNotifierWatcher org.kde.StatusNotifierWatcher Registe<org.kde.StatusNotifierWatcher Register                                       <org.kde.StatusNotifierWatcher RegisteredStatusNotifierItems 2>&1 | head -20; <StatusNotifierItems 2>&1 | head -20; e                                       <StatusNotifierItems 2>&1 | head -20; echo '--sni-qdbus6--'; qdbus6 org.kde.St<o '--sni-qdbus6--'; qdbus6 org.kde.Sta                                       <o '--sni-qdbus6--'; qdbus6 org.kde.StatusNotifierWatcher /StatusNotifierWatch<sNotifierWatcher /StatusNotifierWatche                                       <sNotifierWatcher /StatusNotifierWatcher org.kde.StatusNotifierWatcher.Registe<org.kde.StatusNotifierWatcher.Register                                       <org.kde.StatusNotifierWatcher.RegisteredStatusNotifierItems 2>&1 | head -20; <StatusNotifierItems 2>&1 | head -20; e                                       <StatusNotifierItems 2>&1 | head -20; echo '--applets-in-order--'; awk '/^\[Ap<o '--applets-in-order--'; awk '/^\[App                                       <o '--applets-in-order--'; awk '/^\[Applets/{sec=$0} /^(plugin|icon)=/{print s<ts/{sec=$0} /^(plugin|icon)=/{print se                                       <ts/{sec=$0} /^(plugin|icon)=/{print sec" || "$0}' /home/muslim/.config/plasma< || "$0}' /home/muslim/.config/plasma-                                       < || "$0}' /home/muslim/.config/plasma-org.kde.plasma.desktop-appletsrc 2>&1 |<g.kde.plasma.desktop-appletsrc 2>&1 |                                        <g.kde.plasma.desktop-appletsrc 2>&1 | head -80; echo SYSTRAY_END[?2004l
+SYSTRAY
+--sni-busctl--
+Failed to get property RegisteredStatusNotifierItems on interface org.kde.StatusNotifierWatcher: The name is not activatable
+--sni-qdbus6--
+Service 'org.kde.StatusNotifierWatcher' does not exist.
+--applets-in-order--
+ || plugin=org.kde.plasma.folder
+ || plugin=org.kde.panel
+ || plugin=org.kde.plasma.digitalclock
+ || plugin=org.kde.plasma.kickoff
+ || plugin=org.kde.plasma.icontasks
+ || plugin=org.kde.plasma.systemtray
+ || plugin=org.kde.plasma.keyboardlayout
+ || plugin=org.kde.plasma.manage-inputmethod
+ || plugin=org.kde.plasma.networkmanagement
+ || plugin=org.kde.plasma.notifications
+ || plugin=org.kde.plasma.volume
+ || plugin=org.kde.plasma.battery
+ || plugin=org.kde.plasma.brightness
+ || plugin=org.kde.plasma.cameraindicator
+ || plugin=org.kde.plasma.clipboard
+ || plugin=org.kde.plasma.devicenotifier
+ || plugin=org.kde.plasma.dwellclicker
+SYSTRAY_END
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004hecho AZ14; (kreadconfig6 --file kd[31m[39m[31m[39me # echo AZ14; (kreadconfig6 --file kde                                       <   echo AZ14; (kreadconfig6 --file kdeglobals --group Icons --key Theme 2>/de<obals --group Icons --key Theme 2>/dev                                       <obals --group Icons --key Theme 2>/dev/null || kreadconfig5 --file kdeglobals<ull || kreadconfig5 --file kdeglobals                                        <ull || kreadconfig5 --file kdeglobals --group Icons --key Theme 2>/dev/null);<group Icons --key Theme 2>/dev/null);                                        <group Icons --key Theme 2>/dev/null); echo '--icon-keys--'; grep -o 'icon=[^,<ho '--icon-keys--'; grep -o 'icon=[^,}                                       <ho '--icon-keys--'; grep -o 'icon=[^,}]*' /home/muslim/.config/plasma-org.kde<' /home/muslim/.config/plasma-org.kde.                                       <' /home/muslim/.config/plasma-org.kde.plasma.desktop-appletsrc | sort -u | he<asma.desktop-appletsrc | sort -u | hea                                       <asma.desktop-appletsrc | sort -u | head -30; echo '--plugin-keys--'; grep -o <-30; echo '--plugin-keys--'; grep -o '                                       <-30; echo '--plugin-keys--'; grep -o 'plugin=[^,}]*' /home/muslim/.config/pla<ugin=[^,}]*' /home/muslim/.config/plas                                       <ugin=[^,}]*' /home/muslim/.config/plasma-org.kde.plasma.desktop-appletsrc | s<-org.kde.plasma.desktop-appletsrc | so                                       <-org.kde.plasma.desktop-appletsrc | sort -u | head -30; echo AZ14_END[?2004l
+AZ14
+breeze
+--icon-keys--
+--plugin-keys--
+plugin=org.kde.image
+plugin=org.kde.panel
+plugin=org.kde.plasma.battery
+plugin=org.kde.plasma.brightness
+plugin=org.kde.plasma.cameraindicator
+plugin=org.kde.plasma.clipboard
+plugin=org.kde.plasma.devicenotifier
+plugin=org.kde.plasma.digitalclock
+plugin=org.kde.plasma.dwellclicker
+plugin=org.kde.plasma.folder
+plugin=org.kde.plasma.icontasks
+plugin=org.kde.plasma.keyboardlayout
+plugin=org.kde.plasma.kickoff
+plugin=org.kde.plasma.manage-inputmethod
+plugin=org.kde.plasma.networkmanagement
+plugin=org.kde.plasma.notifications
+plugin=org.kde.plasma.systemtray
+plugin=org.kde.plasma.volume
+AZ14_END
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004hecho AZ15; bash -lc 'N=$( { grep -[31m[39m[31m[39me # echo AZ15; bash -lc 'N=$( { grep -o                                       <   echo AZ15; bash -lc 'N=$( { grep -o "icon=[^,}]*" /home/muslim/.config/pla<icon=[^,}]*" /home/muslim/.config/plas                                       <icon=[^,}]*" /home/muslim/.config/plasma-org.kde.plasma.desktop-appletsrc | s<-org.kde.plasma.desktop-appletsrc | se                                       <-org.kde.plasma.desktop-appletsrc | sed s/^icon=// | sort -u; echo notificati<s/^icon=// | sort -u; echo notificatio                                       <s/^icon=// | sort -u; echo notifications notifier audio-volume-high audio-vol< notifier audio-volume-high audio-volu                                       < notifier audio-volume-high audio-volume-muted network-wireless network-wired<-muted network-wireless network-wired                                        <-muted network-wireless network-wired bluetooth bluetooth-active battery inpu<uetooth bluetooth-active battery input                                       <uetooth bluetooth-active battery input-keyboard clipboard edit-paste drive-ha<eyboard clipboard edit-paste drive-har                                       <eyboard clipboard edit-paste drive-harddisk media-eject system-software-updat<isk media-eject system-software-update                                       <isk media-eject system-software-update update-none kdeconnect dialog-error; }<pdate-none kdeconnect dialog-error; }                                        <pdate-none kdeconnect dialog-error; } | sort -u ); for n in $N; do m=$(find /<sort -u ); for n in $N; do m=$(find /u                                       <sort -u ); for n in $N; do m=$(find /usr/share/icons/MSLM \( -name "$n.*" -o </share/icons/MSLM \( -name "$n.*" -o -                                       </share/icons/MSLM \( -name "$n.*" -o -name "$n-symbolic.*" \) 2>/dev/null | h<me "$n-symbolic.*" \) 2>/dev/null | he                                       <me "$n-symbolic.*" \) 2>/dev/null | head -1); b=$(find /usr/share/icons/breez< -1); b=$(find /usr/share/icons/breeze                                       < -1); b=$(find /usr/share/icons/breeze \( -name "$n.*" -o -name "$n-symbolic.<( -name "$n.*" -o -name "$n-symbolic.*                                       <( -name "$n.*" -o -name "$n-symbolic.*" \) 2>/dev/null | head -1); a=$(find /<\) 2>/dev/null | head -1); a=$(find /u                                       <\) 2>/dev/null | head -1); a=$(find /usr/share/icons/Adwaita \( -name "$n.*" </share/icons/Adwaita \( -name "$n.*" -                                       </share/icons/Adwaita \( -name "$n.*" -o -name "$n-symbolic.*" \) 2>/dev/null <-name "$n-symbolic.*" \) 2>/dev/null |                                       <-name "$n-symbolic.*" \) 2>/dev/null | head -1); echo "$n MSLM=${m:-NONE} bre<ead -1); echo "$n MSLM=${m:-NONE} bree                                       <ead -1); echo "$n MSLM=${m:-NONE} breeze=${b:-NONE} Adwaita=${a:-NONE}"; done<=${b:-NONE} Adwaita=${a:-NONE}"; done'                                       <=${b:-NONE} Adwaita=${a:-NONE}"; done'; echo AZ15_END[?2004l
+AZ15
+notifications MSLM=NONE breeze=/usr/share/icons/breeze/actions/16/notifications-symbolic.svg Adwaita=NONE
+notifier MSLM=/usr/share/icons/MSLM/scalable/apps/notifier.svg breeze=NONE Adwaita=NONE
+audio-volume-high MSLM=NONE breeze=/usr/share/icons/breeze/status/16/audio-volume-high-symbolic.svg Adwaita=/usr/share/icons/Adwaita/symbolic/status/audio-volume-high-symbolic.svg
+audio-volume-muted MSLM=NONE breeze=/usr/share/icons/breeze/status/16/audio-volume-muted-symbolic.svg Adwaita=/usr/share/icons/Adwaita/symbolic/status/audio-volume-muted-symbolic.svg
+network-wireless MSLM=NONE breeze=/usr/share/icons/breeze/devices/16/network-wireless-symbolic.svg Adwaita=/usr/share/icons/Adwaita/symbolic/devices/network-wireless-symbolic.svg
+network-wired MSLM=NONE breeze=/usr/share/icons/breeze/devices/16/network-wired-symbolic.svg Adwaita=/usr/share/icons/Adwaita/symbolic/devices/network-wired-symbolic.svg
+bluetooth MSLM=NONE breeze=NONE Adwaita=/usr/share/icons/Adwaita/symbolic/devices/bluetooth-symbolic.svg
+bluetooth-active MSLM=NONE breeze=NONE Adwaita=/usr/share/icons/Adwaita/symbolic/status/bluetooth-active-symbolic.svg
+battery MSLM=NONE breeze=/usr/share/icons/breeze/devices/64/battery.svg Adwaita=/usr/share/icons/Adwaita/symbolic/devices/battery-symbolic.svg
+input-keyboard MSLM=NONE breeze=/usr/share/icons/breeze/devices/16/input-keyboard-symbolic.svg Adwaita=/usr/share/icons/Adwaita/scalable/devices/input-keyboard.svg
+clipboard MSLM=/usr/share/icons/MSLM/scalable/apps/clipboard.svg breeze=NONE Adwaita=NONE
+edit-paste MSLM=NONE breeze=/usr/share/icons/breeze/actions/16/edit-paste-symbolic.svg Adwaita=/usr/share/icons/Adwaita/symbolic/actions/edit-paste-symbolic.svg
+drive-harddisk MSLM=NONE breeze=/usr/share/icons/breeze/devices/16/drive-harddisk-symbolic.svg Adwaita=/usr/share/icons/Adwaita/scalable/devices/drive-harddisk.svg
+media-eject MSLM=NONE breeze=/usr/share/icons/breeze/actions/16/media-eject-symbolic.svg Adwaita=/usr/share/icons/Adwaita/symbolic/actions/media-eject-symbolic.svg
+system-software-update MSLM=NONE breeze=/usr/share/icons/breeze/apps/48/system-software-update.svg Adwaita=NONE
+update-none MSLM=NONE breeze=/usr/share/icons/breeze/status/22/update-none-symbolic.svg Adwaita=NONE
+kdeconnect MSLM=NONE breeze=/usr/share/icons/breeze/apps/16/kdeconnect-symbolic.svg Adwaita=NONE
+dialog-error MSLM=NONE breeze=/usr/share/icons/breeze/status/16/dialog-error.svg Adwaita=/usr/share/icons/Adwaita/symbolic/status/dialog-error-symbolic.svg
+bash -lc   3.12s user 5.76s system 61% cpu 14.546 total
+AZ15_END
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004hecho AZ16; journalctl -b --no-page[31m[39m[31m[39me # echo AZ16; journalctl -b --no-pager                                       <   echo AZ16; journalctl -b --no-pager 2>&1 | grep -iE 'icon.*(not found|miss<>&1 | grep -iE 'icon.*(not found|missi                                       <>&1 | grep -iE 'icon.*(not found|missing)' | tail -20; echo AZ16_END[?2004l
+AZ16
+AZ16_END
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004hecho AZ17; pgrep -a plymouthd | cu[31m[39m[31m[39me # echo AZ17; pgrep -a plymouthd | cut                                       <   echo AZ17; pgrep -a plymouthd | cut -c1-120; ls -l /run/plymouth/pid 2>&1;<c1-120; ls -l /run/plymouth/pid 2>&1;                                        <c1-120; ls -l /run/plymouth/pid 2>&1; cat /proc/cmdline; echo AZ17_PRE_END[?2004l
+AZ17
+ls: تعذر الوصول إلى '/run/plymouth/pid': لا يوجد ملف أو دليل بهذا الاسم
+archisobasedir=arch archisodevice=/dev/sr0 console=tty0 console=ttyS0,115200 splash systemd.show_status=1 systemd.journald.forward_to_console=1 loglevel=6 systemd.wants=serial-getty@ttyS1.service
+AZ17_PRE_END
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004hecho AZ17_LOG; (plymouthd --debug [31m[39m[31m[39me # echo AZ17_LOG; (plymouthd --debug -                                       <   echo AZ17_LOG; (plymouthd --debug --debug-file=/tmp/ply.log --no-daemon &)<ebug-file=/tmp/ply.log --no-daemon &)                                        <ebug-file=/tmp/ply.log --no-daemon &) ; sleep 2; plymouth show-splash; sleep <sleep 2; plymouth show-splash; sleep 3                                       <sleep 2; plymouth show-splash; sleep 3; plymouth quit; sleep 2; cat /tmp/ply.<plymouth quit; sleep 2; cat /tmp/ply.l                                       <plymouth quit; sleep 2; cat /tmp/ply.log 2>&1; echo AZ17_END[?2004l
+AZ17_LOG
+00:43:20.351 ../plymouth/src/libply/ply-utils.c:1231:ply_get_kernel_command: opening /proc/cmdline
+00:43:20.352 ../plymouth/src/libply/ply-utils.c:1239:ply_get_kernel_command: reading kernel command line
+00:43:20.353 ../plymouth/src/libply/ply-utils.c:1258:ply_get_kernel_command: Kernel command line is: 'archisobasedir=arch archisodevice=/dev/sr0 console=tty0 console=ttyS0,115200 splash systemd.show_status=1 systemd.journald.forward_to_console=1 loglevel=6 systemd.wants=serial-getty@ttyS1.service
+'
+00:43:20.353 ../plymouth/src/libply/ply-utils.c:1354:ply_get_primary_kernel: opening /proc/consoles
+00:43:20.355 ../plymouth/src/main.c:2131:initialize_environment            : initializing minimal work environment
+00:43:20.355 ../plymouth/src/main.c:2143:initialize_environment            : checking if '/dev/tty1' exists
+00:43:20.356 ../plymouth/src/main.c:1998:check_verbosity                   : checking if tracing should be enabled
+00:43:20.356 ../plymouth/src/main.c:2008:check_verbosity                   : tracing should be enabled!
+00:43:20.357 ../plymouth/src/main.c:2033:check_verbosity                   : redirecting debug output to /dev/tty1
+00:43:20.358 ../plymouth/src/main.c:2074:check_logging                     : checking if console messages should be redirected and logged
+00:43:20.359 ../plymouth/src/main.c:2086:check_logging                     : logging will be enabled!
+00:43:20.359 ../plymouth/src/main.c:2158:initialize_environment            : source built on Sep 24 2026
+00:43:20.360 ../plymouth/src/main.c:2168:initialize_environment            : Making sure /run/plymouth exists
+00:43:20.360 ../plymouth/src/libply/ply-utils.c:639:ply_create_directory   : directory '/run/plymouth' already exists
+00:43:20.360 ../plymouth/src/main.c:2172:initialize_environment            : initialized minimal work environment
+00:43:20.363 ../plymouth/src/main.c:740:get_cache_file_for_mode            : returning cache file '/var/lib/plymouth/boot-duration'
+00:43:20.365 ../plymouth/src/main.c:315:load_settings                      : Trying to load /etc/plymouth/plymouthd.conf
+00:43:20.367 ../plymouth/src/libply/ply-key-file.c:174:ply_key_file_load_gr: trying to load group Daemon
+00:43:20.368 ../plymouth/src/libply/ply-key-file.c:264:ply_key_file_load_gr: key file has no more groups
+00:43:20.369 ../plymouth/src/libply/ply-key-file.c:361:ply_key_file_get_raw: key file does not have entry for key 'ThemeDir'
+00:43:20.369 ../plymouth/src/main.c:298:get_theme_path                     : Theme /run/plymouth/themes//mslm-black/mslm-black.plymouth not found
+00:43:20.369 ../plymouth/src/main.c:295:get_theme_path                     : Theme is /usr/share/plymouth/themes//mslm-black/mslm-black.plymouth
+00:43:20.370 ../plymouth/src/main.c:333:load_settings                      : Splash delay is set to 0.000000
+00:43:20.370 ../plymouth/src/libply/ply-key-file.c:361:ply_key_file_get_raw: key file does not have entry for key 'DeviceTimeout'
+00:43:20.370 ../plymouth/src/main.c:338:load_settings                      : Device timeout is set to nan
+00:43:20.371 ../plymouth/src/libply/ply-key-file.c:361:ply_key_file_get_raw: key file does not have entry for key 'DeviceScale'
+00:43:20.371 ../plymouth/src/libply/ply-key-file.c:361:ply_key_file_get_raw: key file does not have entry for key 'XkbExtraEscButton'
+00:43:20.371 ../plymouth/src/libply/ply-key-file.c:361:ply_key_file_get_raw: key file does not have entry for key 'UseSimpledrm'
+00:43:20.371 ../plymouth/src/libply/ply-key-file.c:361:ply_key_file_get_raw: key file does not have entry for key 'UseSimpledrmNoLuks'
+00:43:20.372 ../plymouth/src/main.c:458:find_system_default_splash         : System configured theme file is '/usr/share/plymouth/themes//mslm-black/mslm-black.plymouth'
+00:43:20.372 ../plymouth/src/main.c:315:load_settings                      : Trying to load /run/plymouth/plymouthd.defaults
+00:43:20.373 ../plymouth/src/libply/ply-key-file.c:83:ply_key_file_open_fil: Failed to open key file /run/plymouth/plymouthd.defaults: لا يوجد م��ف أو دليل بهذا ��لاسم
+00:43:20.375 ../plymouth/src/main.c:468:find_distribution_default_splash   : failed to load /run/plymouth/plymouthd.defaults, trying /usr/share/plymouth/
+00:43:20.375 ../plymouth/src/main.c:315:load_settings                      : Trying to load /usr/share/plymouth/plymouthd.defaults
+00:43:20.542 ../plymouth/src/libply/ply-key-file.c:174:ply_key_file_load_gr: trying to load group Daemon
+00:43:20.542 ../plymouth/src/libply/ply-key-file.c:264:ply_key_file_load_gr: key file has no more groups
+00:43:20.543 ../plymouth/src/libply/ply-key-file.c:361:ply_key_file_get_raw: key file does not have entry for key 'ThemeDir'
+00:43:20.543 ../plymouth/src/main.c:298:get_theme_path                     : Theme /run/plymouth/themes//bgrt/bgrt.plymouth not found
+00:43:20.543 ../plymouth/src/main.c:295:get_theme_path                     : Theme is /usr/share/plymouth/themes//bgrt/bgrt.plymouth
+00:43:20.543 ../plymouth/src/main.c:338:load_settings                      : Device timeout is set to 8.000000
+00:43:20.543 ../plymouth/src/libply/ply-key-file.c:361:ply_key_file_get_raw: key file does not have entry for key 'DeviceScale'
+00:43:20.544 ../plymouth/src/libply/ply-key-file.c:361:ply_key_file_get_raw: key file does not have entry for key 'XkbExtraEscButton'
+00:43:20.544 ../plymouth/src/libply/ply-key-file.c:361:ply_key_file_get_raw: key file does not have entry for key 'UseSimpledrm'
+00:43:20.544 ../plymouth/src/libply/ply-key-file.c:361:ply_key_file_get_raw: key file does not have entry for key 'UseSimpledrmNoLuks'
+00:43:20.544 ../plymouth/src/main.c:476:find_distribution_default_splash   : Distribution default theme file is '/usr/share/plymouth/themes//bgrt/bgrt.plymouth'
+00:43:20.545 ../plymouth/src/main.c:932:plymouth_should_show_default_splash: checking if plymouth should show default splash
+00:43:20.546 ../plymouth/src/main.c:960:plymouth_should_show_default_splash: using default splash because kernel command line has option "splash"
+00:43:20.547 ../plymouth/src/libply/ply-key-file.c:174:ply_key_file_load_gr: trying to load group NONE
+00:43:20.547 ../plymouth/src/libply/ply-key-file.c:361:ply_key_file_get_raw: key file does not have entry for key 'KEYMAP'
+00:43:20.548 ../plymouth/src/libply/ply-key-file.c:361:ply_key_file_get_raw: key file does not have entry for key 'XKBLAYOUT'
+00:43:20.548 ../plymouth/src/libply/ply-key-file.c:361:ply_key_file_get_raw: key file does not have entry for key 'XKBMODEL'
+00:43:20.548 ../plymouth/src/libply/ply-key-file.c:361:ply_key_file_get_raw: key file does not have entry for key 'XKBVARIANT'
+00:43:20.548 ../plymouth/src/libply/ply-key-file.c:361:ply_key_file_get_raw: key file does not have entry for key 'XKBOPTIONS'
+00:43:20.548 ../plymouth/src/libply-splash-core/ply-device-manager.c:834:pa: KEYMAP: (null), XKBLAYOUT: (null), XKBMODEL (null), XKBVARIANT: (null), XKBOPTIONS: (null)
+
+00:43:20.622 ../plymouth/src/libply-splash-core/ply-terminal.c:650:ply_term: trying to open terminal '/dev/tty1'
+00:43:20.625 ../plymouth/src/libply-splash-core/ply-terminal.c:443:ply_term: looking up terminal text geometry
+00:43:20.625 ../plymouth/src/libply-splash-core/ply-terminal.c:455:ply_term: terminal is now 160x50 text cells
+00:43:20.627 ../plymouth/src/libply-splash-core/ply-terminal.c:493:get_acti: Remembering that initial vt is 1
+00:43:20.627 ../plymouth/src/libply-splash-core/ply-device-manager.c:1208:c: checking for consoles
+00:43:20.627 ../plymouth/src/libply-splash-core/ply-device-manager.c:949:ad: opening /sys/class/tty/console/active
+00:43:20.628 ../plymouth/src/libply-splash-core/ply-device-manager.c:957:ad: reading file
+00:43:20.629 ../plymouth/src/libply-splash-core/ply-device-manager.c:997:ad: console /dev/tty1 found!
+00:43:20.629 ../plymouth/src/libply-splash-core/ply-device-manager.c:997:ad: console /dev/ttyS0 found!
+00:43:20.629 ../plymouth/src/libply-splash-core/ply-device-manager.c:1218:c: serial consoles detected, managing them with details forced
+00:43:20.630 ../plymouth/src/libply-splash-core/ply-device-manager.c:1114:c: creating devices for  (renderer type: 4294967295) (terminal: /dev/ttyS0)
+00:43:20.630 ../plymouth/src/main.c:1105:on_keyboard_added                 : listening for keystrokes
+00:43:20.631 ../plymouth/src/main.c:1109:on_keyboard_added                 : listening for escape
+00:43:20.631 ../plymouth/src/main.c:1113:on_keyboard_added                 : listening for backspace
+00:43:20.631 ../plymouth/src/main.c:1117:on_keyboard_added                 : listening for enter
+00:43:20.632 ../plymouth/src/libply-splash-core/ply-terminal.c:650:ply_term: trying to open terminal '/dev/ttyS0'
+00:43:20.633 ../plymouth/src/libply-splash-core/ply-terminal.c:443:ply_term: looking up terminal text geometry
+00:43:20.633 ../plymouth/src/libply-splash-core/ply-terminal.c:455:ply_term: terminal is now 80x24 text cells
+00:43:20.633 ../plymouth/src/libply-splash-core/ply-device-manager.c:1058:c: adding text display for terminal /dev/ttyS0
+00:43:20.634 ../plymouth/src/libply-splash-core/ply-device-manager.c:1114:c: creating devices for  (renderer type: 4294967295) (terminal: /dev/tty1)
+00:43:20.634 ../plymouth/src/main.c:1105:on_keyboard_added                 : listening for keystrokes
+00:43:20.634 ../plymouth/src/main.c:1109:on_keyboard_added                 : listening for escape
+00:43:20.634 ../plymouth/src/main.c:1113:on_keyboard_added                 : listening for backspace
+00:43:20.634 ../plymouth/src/main.c:1117:on_keyboard_added                 : listening for enter
+00:43:20.634 ../plymouth/src/libply-splash-core/ply-device-manager.c:1058:c: adding text display for terminal /dev/tty1
+00:43:20.635 ../plymouth/src/main.c:2618:main                              : entering event loop
+00:43:22.071 ../plymouth/src/ply-boot-server.c:395:print_connection_process: connection is from pid 4259 (plymouth show-splash) with parent pid 872 (-zsh)
+00:43:22.072 ../plymouth/src/ply-boot-server.c:494:ply_boot_connection_on_r: got show splash request
+00:43:22.079 ../plymouth/src/main.c:887:plymouth_should_ignore_show_splash_: checking if plymouth should be running
+00:43:22.080 ../plymouth/src/main.c:1054:on_show_splash                    : at least one display already available, so loading splash
+00:43:22.080 ../plymouth/src/main.c:932:plymouth_should_show_default_splash: checking if plymouth should show default splash
+00:43:22.088 ../plymouth/src/libply/ply-event-loop.c:971:ply_event_loop_sto: no matching timeout found for removal
+00:43:22.088 ../plymouth/src/main.c:391:show_detailed_splash               : Showing detailed splash screen
+00:43:22.089 ../plymouth/src/main.c:1821:load_built_in_theme               : Loading built-in theme
+00:43:22.096 ../plymouth/src/plugins/splash/details/plugin.c:155:create_plu: creating plugin
+00:43:22.096 ../plymouth/src/main.c:1836:load_built_in_theme               : attaching plugin to event loop
+00:43:22.097 ../plymouth/src/main.c:1839:load_built_in_theme               : attaching progress to plugin
+00:43:22.104 ../plymouth/src/libply-splash-core/ply-boot-splash.c:184:ply_b: adding 80x24 text display
+00:43:22.104 ../plymouth/src/libply-splash-core/ply-terminal.c:646:ply_term: terminal /dev/ttyS0 is already open
+00:43:22.105 ../plymouth/src/libply-splash-core/ply-boot-splash.c:184:ply_b: adding 160x50 text display
+00:43:22.105 ../plymouth/src/libply-splash-core/ply-terminal.c:646:ply_term: terminal /dev/tty1 is already open
+00:43:22.113 ../plymouth/src/libply-splash-core/ply-boot-splash.c:547:ply_b: showing splash screen
+00:43:22.113 ../plymouth/src/libply/ply-utils.c:1144:ply_get_kmsg_log_level: opening /proc/sys/kernel/printk
+00:43:22.114 ../plymouth/src/libply/ply-utils.c:1152:ply_get_kmsg_log_level: reading kmsg log levels
+00:43:22.118 ../plymouth/src/libply-splash-core/ply-boot-splash.c:560:ply_b: (this is an initial showing)
+00:43:22.119 ../plymouth/src/libply-splash-core/ply-device-manager.c:1406:p: activating keyboards
+00:43:22.122 ../plymouth/src/libply-splash-core/ply-keyboard.c:440:ply_keyb: watching for keyboard input from terminal
+00:43:22.123 ../plymouth/src/libply-splash-core/ply-keyboard.c:440:ply_keyb: watching for keyboard input from terminal
+00:43:22.131 ../plymouth/src/libply/ply-event-loop.c:1142:ply_event_loop_fr: freeing destination (1, 0x5619708e6640, 0x5619708ea060) of fd 10
+00:43:25.245 ../plymouth/src/ply-boot-server.c:395:print_connection_process: connection is from pid 4262 (plymouth quit) with parent pid 872 (-zsh)
+00:43:25.252 ../plymouth/src/ply-boot-server.c:532:ply_boot_connection_on_r: got quit request
+00:43:25.252 ../plymouth/src/main.c:1459:on_quit                           : quitting (retain splash: false)
+00:43:25.253 ../plymouth/src/main.c:1476:on_quit                           : system not initialized so skipping saving boot-duration file
+00:43:25.260 ../plymouth/src/main.c:1481:on_quit                           : closing log
+00:43:25.260 ../plymouth/src/libply-splash-core/ply-device-manager.c:1428:p: deactivating keyboards
+00:43:25.260 ../plymouth/src/libply-splash-core/ply-keyboard.c:452:ply_keyb: no longer watching for keyboard input from terminal
+00:43:25.261 ../plymouth/src/libply-splash-core/ply-keyboard.c:452:ply_keyb: no longer watching for keyboard input from terminal
+00:43:25.267 ../plymouth/src/main.c:1487:on_quit                           : unloading splash
+00:43:25.268 ../plymouth/src/libply-splash-core/ply-boot-splash.c:801:ply_b: telling splash to become idle
+00:43:25.278 ../plymouth/src/main.c:1362:on_boot_splash_idle               : boot splash idle
+00:43:25.279 ../plymouth/src/main.c:1369:on_boot_splash_idle               : hiding splash
+00:43:25.279 ../plymouth/src/plugins/splash/details/plugin.c:348:hide_splas: hiding splash screen
+00:43:25.285 ../plymouth/src/plugins/splash/details/plugin.c:190:detach_fro: detaching from event loop
+00:43:25.346 ../plymouth/src/main.c:1373:on_boot_splash_idle               : quitting splash
+00:43:25.360 ../plymouth/src/main.c:1238:quit_splash                       : quitting splash
+00:43:25.368 ../plymouth/src/main.c:1240:quit_splash                       : freeing splash
+00:43:25.377 ../plymouth/src/libply-splash-core/ply-boot-splash.c:405:ply_b: freeing splash
+00:43:25.384 ../plymouth/src/libply-splash-core/ply-boot-splash.c:380:remov: removing text displays
+00:43:25.388 ../plymouth/src/libply-splash-core/ply-boot-splash.c:394:remov: Removing 80x24 text display
+00:43:25.398 ../plymouth/src/libply-splash-core/ply-boot-splash.c:394:remov: Removing 160x50 text display
+00:43:25.400 ../plymouth/src/plugins/splash/details/plugin.c:167:destroy_pl: destroying plugin
+00:43:25.403 ../plymouth/src/libply-splash-core/ply-device-manager.c:1428:p: deactivating keyboards
+00:43:25.406 ../plymouth/src/main.c:1249:quit_splash                       : Not retaining splash, so deallocating VT
+00:43:25.409 ../plymouth/src/libply-splash-core/ply-terminal.c:986:ply_term: can't deactivate initial VT
+00:43:25.411 ../plymouth/src/libply-splash-core/ply-terminal.c:719:ply_term: restoring color palette
+00:43:25.413 ../plymouth/src/libply-splash-core/ply-terminal.c:723:ply_term: stop watching tty fd
+00:43:25.416 ../plymouth/src/libply/ply-event-loop.c:765:ply_event_loop_sto: stopping watching fd 8
+00:43:25.419 ../plymouth/src/libply/ply-event-loop.c:781:ply_event_loop_sto: removing destination for fd 8
+00:43:25.421 ../plymouth/src/libply/ply-event-loop.c:790:ply_event_loop_sto: no more destinations remaing for fd 8, removing source
+00:43:25.423 ../plymouth/src/libply-splash-core/ply-terminal.c:729:ply_term: stop watching SIGWINCH signal
+00:43:25.425 ../plymouth/src/libply-splash-core/ply-terminal.c:733:ply_term: setting buffered input
+00:43:25.426 ../plymouth/src/main.c:1375:on_boot_splash_idle               : quitting program
+00:43:25.429 ../plymouth/src/main.c:1304:quit_program                      : cleaning up devices
+00:43:25.432 ../plymouth/src/libply-splash-core/ply-device-manager.c:901:pl: freeing device manager
+00:43:25.434 ../plymouth/src/libply-splash-core/ply-terminal.c:719:ply_term: restoring color palette
+00:43:25.435 ../plymouth/src/libply-splash-core/ply-terminal.c:723:ply_term: stop watching tty fd
+00:43:25.437 ../plymouth/src/libply/ply-event-loop.c:765:ply_event_loop_sto: stopping watching fd 9
+00:43:25.438 ../plymouth/src/libply/ply-event-loop.c:781:ply_event_loop_sto: removing destination for fd 9
+00:43:25.439 ../plymouth/src/libply/ply-event-loop.c:790:ply_event_loop_sto: no more destinations remaing for fd 9, removing source
+00:43:25.440 ../plymouth/src/libply-splash-core/ply-terminal.c:729:ply_term: stop watching SIGWINCH signal
+00:43:25.443 ../plymouth/src/libply-splash-core/ply-terminal.c:733:ply_term: setting buffered input
+00:43:25.448 ../plymouth/src/libply/ply-event-loop.c:971:ply_event_loop_sto: no matching timeout found for removal
+00:43:25.449 ../plymouth/src/main.c:1307:quit_program                      : exiting event loop
+00:43:25.451 ../plymouth/src/ply-boot-server.c:349:ply_boot_connection_on_q: quit complete
+00:43:25.459 ../plymouth/src/main.c:2620:main                              : exited event loop
+00:43:25.463 ../plymouth/src/libply-splash-core/ply-boot-splash.c:405:ply_b: freeing splash
+00:43:25.473 ../plymouth/src/main.c:2630:main                              : freeing terminal session
+00:43:25.490 ../plymouth/src/main.c:2636:main                              : exiting with code 0
+AZ17_END
+#                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004hpkill -f calamares; sleep 5; P=$(p[31m[39m[31m[39me # pkill -f calamares; sleep 5; P=$(pg                                       <   pkill -f calamares; sleep 5; P=$(pgrep calamares); if [ -n "$P" ]; then ki<p calamares); if [ -n "$P" ]; then kil                                       <p calamares); if [ -n "$P" ]; then kill -9 $P; fi; sleep 3; echo PRE_APPS_KIL<-9 $P; fi; sleep 3; echo PRE_APPS_KILL                                       <-9 $P; fi; sleep 3; echo PRE_APPS_KILL; pgrep -a calamares | cut -c1-80; echo<pgrep -a calamares | cut -c1-80; echo                                        <pgrep -a calamares | cut -c1-80; echo PRE_APPS_KILL_END[?2004l
+PRE_APPS_KILL
+PRE_APPS_KILL_END
 #                                                                               [31m[39m[31mroot[39m@mslm /usr/share/mslm/firefox-profile # [?2004h
