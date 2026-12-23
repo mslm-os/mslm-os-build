@@ -19,3 +19,5 @@
 10-app-store-later.png mean=0.167 visible same app 20s later
 10-app-welcome.png mean=0.901 visible mslm-app welcome run directly as muslim
 10-app-welcome-later.png mean=0.901 visible same app 20s later
+10-app-settings.png mean=0.168 visible mslm-app settings run directly as muslim
+10-app-settings-later.png mean=0.114 visible same app 20s later

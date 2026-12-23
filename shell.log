@@ -167,4 +167,25 @@ CHK_END
 #                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 3; echo CAL2_welcome; pgrep -a calamar<; echo CAL2_welcome; pgrep -a calamare                                       <; echo CAL2_welcome; pgrep -a calamares | cut -c1-120; echo CAL2_END[?2004l
 CAL2_welcome
 CAL2_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -u muslim -f mslm-app; pkill -u muslim firefox; sleep 4; e<; pkill -u muslim firefox; sleep 4; ec                                       <; pkill -u muslim firefox; sleep 4; echo CLEAN_settings[?2004l
+CLEAN_settings
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004h(runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY<DG_RUNTIME_DIR=/run/user/1000 DISPLAY=                                       <DG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 WAYLAND_DISPLAY=$(basename $(ls /run< WAYLAND_DISPLAY=$(basename $(ls /run/                                       < WAYLAND_DISPLAY=$(basename $(ls /run/user/1000/wayland-? 2>/dev/null | head <er/1000/wayland-? 2>/dev/null | head -                                       <er/1000/wayland-? 2>/dev/null | head -1)) DBUS_SESSION_BUS_ADDRESS=unix:path=<) DBUS_SESSION_BUS_ADDRESS=unix:path=/                                       <) DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus QT_QPA_PLATFORM=wayla<n/user/1000/bus QT_QPA_PLATFORM=waylan                                       <n/user/1000/bus QT_QPA_PLATFORM=wayland /usr/bin/mslm-app settings >/tmp/sett</usr/bin/mslm-app settings >/tmp/setti                                       </usr/bin/mslm-app settings >/tmp/settings.out 2>/tmp/settings.err &) ; echo L<s.out 2>/tmp/settings.err &) ; echo LA                                       <s.out 2>/tmp/settings.err &) ; echo LAUNCHED_settings[?2004l
+LAUNCHED_settings
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 4; echo CAL_settings; pgrep -a calamar<; echo CAL_settings; pgrep -a calamare                                       <; echo CAL_settings; pgrep -a calamares | cut -c1-120; echo CAL_END[?2004l
+CAL_settings
+CAL_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 4; echo CAL_settings; pgrep -a calamar<; echo CAL_settings; pgrep -a calamare                                       <; echo CAL_settings; pgrep -a calamares | cut -c1-120; echo CAL_END[?2004l
+CAL_settings
+CAL_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hecho CHK_settings; pgrep -a firefox | cut -c1-200; pgrep -af msl< firefox | cut -c1-200; pgrep -af mslm                                       < firefox | cut -c1-200; pgrep -af mslm-app | cut -c1-200; ss -ltn | grep 1787<pp | cut -c1-200; ss -ltn | grep 17878                                       <pp | cut -c1-200; ss -ltn | grep 17878; echo OUT; cat /tmp/settings.out /tmp/<echo OUT; cat /tmp/settings.out /tmp/s                                       <echo OUT; cat /tmp/settings.out /tmp/settings.err | head -15 | cut -c1-220; e<tings.err | head -15 | cut -c1-220; ec                                       <tings.err | head -15 | cut -c1-220; echo CHK_END[?2004l
+CHK_settings
+2857 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/settings --no-remote --new-window --name mslm-settings --class mslm-settings http://127.0.0.1:17878/settings/index.html
+2847 runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 WAYLAND_DISPLAY=wayland-1 DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus QT_QPA_PLATFORM=wayland /usr/bin/mslm-app settin
+2856 python3 /usr/bin/mslm-app settings
+LISTEN 0      5          127.0.0.1:17878      0.0.0.0:*
+OUT
+CHK_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 3; echo CAL2_settings; pgrep -a calama<; echo CAL2_settings; pgrep -a calamar                                       <; echo CAL2_settings; pgrep -a calamares | cut -c1-120; echo CAL2_END[?2004l
+CAL2_settings
+CAL2_END
 #                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004h
