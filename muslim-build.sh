@@ -1082,6 +1082,23 @@ cp rafiq/index.html $M/modules/rafiq/index.html
 cp rafiq/manifest.json $M/modules/rafiq/manifest.json
 cp rafiq/icon.svg $M/modules/rafiq/icon.svg
 python3 /tmp/rafiq_patch.py $M/modules/rafiq/index.html || echo 'rafiq gemini patch skipped'
+
+# Awwab module: ships from awwab/ in this repo and is served by mslm-app exactly like the store and Rafiq, so it
+# gets a panel entry, an applications entry and its own window. awwab/app/ is optional: when a Flutter web build is
+# committed there it is copied in and the app works offline; without it the module hands the window to the hosted app.
+if [ -f awwab/index.html ] && [ -f awwab/manifest.json ]; then
+  mkdir -p $M/modules/awwab
+  cp awwab/index.html awwab/manifest.json $M/modules/awwab/
+  [ -f awwab/icon.svg ] && cp awwab/icon.svg $M/modules/awwab/icon.svg
+  if [ -f awwab/app/index.html ]; then
+    rm -rf $M/modules/awwab/app; cp -r awwab/app $M/modules/awwab/app
+    echo "MSLM AWWAB: bundled web build copied, the module works offline"
+  else
+    echo "MSLM AWWAB: no local web build (awwab/app/), the module opens the hosted app"
+  fi
+else
+  echo "MSLM AWWAB: awwab/index.html or awwab/manifest.json missing, module not installed"
+fi
 [ -d "$MSLM_SRC/design" ] && { rm -rf /tmp/mslm-design; cp -r "$MSLM_SRC/design" /tmp/mslm-design; } || true   # branding pack source, applied below
 rm -rf "$MSLM_SRC"   # the credential sits in .git/config: never leave the clone inside the image
 rm -f "$MSLM_KEY"    # and never leave the deploy key in the image
@@ -1256,7 +1273,7 @@ for mid in sorted(os.listdir(src)):
     print('desktop',mid)
 PYEOF
 # every module icon must have a page behind it: a module with no index.html is a dead icon in the panel
-for id in adhkar prayer qibla quran settings welcome store rafiq; do
+for id in adhkar prayer qibla quran settings welcome store rafiq awwab; do
   [ -f "$M/modules/$id/index.html" ] || { echo "MSLM: module $id has no index.html under $M/modules, the icon would be dead" >&2; exit 1; }
 done
 # launcher: tiny local server + browser window; the page gets window.mslm.run / logout
