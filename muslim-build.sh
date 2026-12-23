@@ -1222,10 +1222,19 @@ for d in $M/modules/*/; do
     # directory would ignore that size and fall back to a generic icon
     install -Dm644 "$d/icon.png" "$A/usr/share/icons/hicolor/256x256/apps/mslm-$id.png"
     install -Dm644 "$d/icon.png" "$A/usr/share/icons/hicolor/512x512/apps/mslm-$id.png"
+    # /usr/share/pixmaps is the oldest fallback there is; a file there is found even when the theme cache is stale
+    install -Dm644 "$d/icon.png" "$A/usr/share/pixmaps/mslm-$id.png"
   elif [ -f "$d/icon.svg" ]; then
     rsvg-convert -w 256 -h 256 "$d/icon.svg" -o "$A/usr/share/icons/hicolor/256x256/apps/mslm-$id.png" && cp "$A/usr/share/icons/hicolor/256x256/apps/mslm-$id.png" "$d/icon.png"
   fi
 done
+# the hicolor cache is built when the packages install; our mslm-* icons land after that, so a stale cache can
+# hide them from KIconLoader. Rebuild it, then print what is actually on disk so a boot is not needed to tell.
+for t in hicolor breeze breeze-dark; do
+  [ -d "$A/usr/share/icons/$t" ] && gtk-update-icon-cache -f -t -q "$A/usr/share/icons/$t" 2>/dev/null || true
+done
+echo "MSLM MODULE ICONS: $(find $A/usr/share/icons/hicolor -name 'mslm-*.png' 2>/dev/null | wc -l) in hicolor, $(find $A/usr/share/pixmaps -name 'mslm-*.png' 2>/dev/null | wc -l) in pixmaps"
+find "$A/usr/share/icons/hicolor" "$A/usr/share/pixmaps" -name 'mslm-*.png' 2>/dev/null | sed "s|^$A||" | sort | head -20
 # .desktop files from manifest.json
 python3 - "$M/modules" "$A/usr/share/applications" <<'PYEOF'
 import json,os,sys
