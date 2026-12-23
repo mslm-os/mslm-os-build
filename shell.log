@@ -227,4 +227,25 @@ CHK_END
 #                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 3; echo CAL2_adhkar; pgrep -a calamare<; echo CAL2_adhkar; pgrep -a calamares                                       <; echo CAL2_adhkar; pgrep -a calamares | cut -c1-120; echo CAL2_END[?2004l
 CAL2_adhkar
 CAL2_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -u muslim -f mslm-app; pkill -u muslim firefox; sleep 4; e<; pkill -u muslim firefox; sleep 4; ec                                       <; pkill -u muslim firefox; sleep 4; echo CLEAN_qibla[?2004l
+CLEAN_qibla
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004h(runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY<DG_RUNTIME_DIR=/run/user/1000 DISPLAY=                                       <DG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 WAYLAND_DISPLAY=$(basename $(ls /run< WAYLAND_DISPLAY=$(basename $(ls /run/                                       < WAYLAND_DISPLAY=$(basename $(ls /run/user/1000/wayland-? 2>/dev/null | head <er/1000/wayland-? 2>/dev/null | head -                                       <er/1000/wayland-? 2>/dev/null | head -1)) DBUS_SESSION_BUS_ADDRESS=unix:path=<) DBUS_SESSION_BUS_ADDRESS=unix:path=/                                       <) DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus QT_QPA_PLATFORM=wayla<n/user/1000/bus QT_QPA_PLATFORM=waylan                                       <n/user/1000/bus QT_QPA_PLATFORM=wayland /usr/bin/mslm-app qibla >/tmp/qibla.o</usr/bin/mslm-app qibla >/tmp/qibla.ou                                       </usr/bin/mslm-app qibla >/tmp/qibla.out 2>/tmp/qibla.err &) ; echo LAUNCHED_q<2>/tmp/qibla.err &) ; echo LAUNCHED_qi                                       <2>/tmp/qibla.err &) ; echo LAUNCHED_qibla[?2004l
+LAUNCHED_qibla
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 4; echo CAL_qibla; pgrep -a calamares <; echo CAL_qibla; pgrep -a calamares |                                       <; echo CAL_qibla; pgrep -a calamares | cut -c1-120; echo CAL_END[?2004l
+CAL_qibla
+CAL_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 4; echo CAL_qibla; pgrep -a calamares <; echo CAL_qibla; pgrep -a calamares |                                       <; echo CAL_qibla; pgrep -a calamares | cut -c1-120; echo CAL_END[?2004l
+CAL_qibla
+CAL_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hecho CHK_qibla; pgrep -a firefox | cut -c1-200; pgrep -af mslm-a<refox | cut -c1-200; pgrep -af mslm-ap                                       <refox | cut -c1-200; pgrep -af mslm-app | cut -c1-200; ss -ltn | grep 17878; <| cut -c1-200; ss -ltn | grep 17878; e                                       <| cut -c1-200; ss -ltn | grep 17878; echo OUT; cat /tmp/qibla.out /tmp/qibla.<o OUT; cat /tmp/qibla.out /tmp/qibla.e                                       <o OUT; cat /tmp/qibla.out /tmp/qibla.err | head -15 | cut -c1-220; echo CHK_E< | head -15 | cut -c1-220; echo CHK_EN                                       < | head -15 | cut -c1-220; echo CHK_END[?2004l
+CHK_qibla
+4016 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/qibla --no-remote --new-window --name mslm-qibla --class mslm-qibla http://127.0.0.1:17878/qibla/index.html
+4006 runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 WAYLAND_DISPLAY=wayland-1 DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus QT_QPA_PLATFORM=wayland /usr/bin/mslm-app qibla
+4013 python3 /usr/bin/mslm-app qibla
+LISTEN 0      5          127.0.0.1:17878      0.0.0.0:*
+OUT
+CHK_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 3; echo CAL2_qibla; pgrep -a calamares<; echo CAL2_qibla; pgrep -a calamares                                        <; echo CAL2_qibla; pgrep -a calamares | cut -c1-120; echo CAL2_END[?2004l
+CAL2_qibla
+CAL2_END
 #                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004h
