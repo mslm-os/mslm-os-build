@@ -1224,6 +1224,14 @@ for d in $M/modules/*/; do
     install -Dm644 "$d/icon.png" "$A/usr/share/icons/hicolor/512x512/apps/mslm-$id.png"
     # /usr/share/pixmaps is the oldest fallback there is; a file there is found even when the theme cache is stale
     install -Dm644 "$d/icon.png" "$A/usr/share/pixmaps/mslm-$id.png"
+    # Breeze is the theme that actually resolves on a boot, so the mark also goes into every size directory
+    # Breeze itself declares. Only existing directories are used: a directory the theme does not list is ignored.
+    for t in breeze breeze-dark; do
+      [ -d "$A/usr/share/icons/$t" ] || continue
+      for sz in 16 22 24 32 48 64 128 256; do
+        [ -d "$A/usr/share/icons/$t/apps/$sz" ] && install -Dm644 "$d/icon.png" "$A/usr/share/icons/$t/apps/$sz/mslm-$id.png"
+      done
+    done
   elif [ -f "$d/icon.svg" ]; then
     rsvg-convert -w 256 -h 256 "$d/icon.svg" -o "$A/usr/share/icons/hicolor/256x256/apps/mslm-$id.png" && cp "$A/usr/share/icons/hicolor/256x256/apps/mslm-$id.png" "$d/icon.png"
   fi
@@ -1234,7 +1242,8 @@ for t in hicolor breeze breeze-dark; do
   [ -d "$A/usr/share/icons/$t" ] && gtk-update-icon-cache -f -t -q "$A/usr/share/icons/$t" 2>/dev/null || true
 done
 echo "MSLM MODULE ICONS: $(find $A/usr/share/icons/hicolor -name 'mslm-*.png' 2>/dev/null | wc -l) in hicolor, $(find $A/usr/share/pixmaps -name 'mslm-*.png' 2>/dev/null | wc -l) in pixmaps"
-find "$A/usr/share/icons/hicolor" "$A/usr/share/pixmaps" -name 'mslm-*.png' 2>/dev/null | sed "s|^$A||" | sort | head -20
+find "$A/usr/share/icons/hicolor" "$A/usr/share/pixmaps" "$A/usr/share/icons/breeze" "$A/usr/share/icons/breeze-dark" -name 'mslm-*.png' 2>/dev/null | sed "s|^$A||" | sort | head -40
+echo "AWWAB ICON CHECK: $(find $A/usr/share/icons $A/usr/share/pixmaps -name 'mslm-awwab.png' 2>/dev/null | sed "s|^$A||" | tr '\n' ' ')"
 # .desktop files from manifest.json
 python3 - "$M/modules" "$A/usr/share/applications" <<'PYEOF'
 import json,os,sys
