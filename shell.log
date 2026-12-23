@@ -178,4 +178,25 @@ CHK_END
 #                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 3; echo CAL2_settings; pgrep -a calama<; echo CAL2_settings; pgrep -a calamar                                       <; echo CAL2_settings; pgrep -a calamares | cut -c1-120; echo CAL2_END[?2004l
 CAL2_settings
 CAL2_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -u muslim -f mslm-app; pkill -u muslim firefox; sleep 4; e<; pkill -u muslim firefox; sleep 4; ec                                       <; pkill -u muslim firefox; sleep 4; echo CLEAN_prayer[?2004l
+CLEAN_prayer
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004h(runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY<DG_RUNTIME_DIR=/run/user/1000 DISPLAY=                                       <DG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 WAYLAND_DISPLAY=$(basename $(ls /run< WAYLAND_DISPLAY=$(basename $(ls /run/                                       < WAYLAND_DISPLAY=$(basename $(ls /run/user/1000/wayland-? 2>/dev/null | head <er/1000/wayland-? 2>/dev/null | head -                                       <er/1000/wayland-? 2>/dev/null | head -1)) DBUS_SESSION_BUS_ADDRESS=unix:path=<) DBUS_SESSION_BUS_ADDRESS=unix:path=/                                       <) DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus QT_QPA_PLATFORM=wayla<n/user/1000/bus QT_QPA_PLATFORM=waylan                                       <n/user/1000/bus QT_QPA_PLATFORM=wayland /usr/bin/mslm-app prayer >/tmp/prayer</usr/bin/mslm-app prayer >/tmp/prayer.                                       </usr/bin/mslm-app prayer >/tmp/prayer.out 2>/tmp/prayer.err &) ; echo LAUNCHE<t 2>/tmp/prayer.err &) ; echo LAUNCHED                                       <t 2>/tmp/prayer.err &) ; echo LAUNCHED_prayer[?2004l
+LAUNCHED_prayer
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 4; echo CAL_prayer; pgrep -a calamares<; echo CAL_prayer; pgrep -a calamares                                        <; echo CAL_prayer; pgrep -a calamares | cut -c1-120; echo CAL_END[?2004l
+CAL_prayer
+CAL_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 4; echo CAL_prayer; pgrep -a calamares<; echo CAL_prayer; pgrep -a calamares                                        <; echo CAL_prayer; pgrep -a calamares | cut -c1-120; echo CAL_END[?2004l
+CAL_prayer
+CAL_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hecho CHK_prayer; pgrep -a firefox | cut -c1-200; pgrep -af mslm-<irefox | cut -c1-200; pgrep -af mslm-a                                       <irefox | cut -c1-200; pgrep -af mslm-app | cut -c1-200; ss -ltn | grep 17878;< | cut -c1-200; ss -ltn | grep 17878;                                        < | cut -c1-200; ss -ltn | grep 17878; echo OUT; cat /tmp/prayer.out /tmp/pray<ho OUT; cat /tmp/prayer.out /tmp/praye                                       <ho OUT; cat /tmp/prayer.out /tmp/prayer.err | head -15 | cut -c1-220; echo CH<err | head -15 | cut -c1-220; echo CHK                                       <err | head -15 | cut -c1-220; echo CHK_END[?2004l
+CHK_prayer
+3427 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/prayer --no-remote --new-window --name mslm-prayer --class mslm-prayer http://127.0.0.1:17878/prayer/index.html
+3421 runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 WAYLAND_DISPLAY=wayland-1 DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus QT_QPA_PLATFORM=wayland /usr/bin/mslm-app prayer
+3426 python3 /usr/bin/mslm-app prayer
+LISTEN 0      5          127.0.0.1:17878      0.0.0.0:*
+OUT
+CHK_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 3; echo CAL2_prayer; pgrep -a calamare<; echo CAL2_prayer; pgrep -a calamares                                       <; echo CAL2_prayer; pgrep -a calamares | cut -c1-120; echo CAL2_END[?2004l
+CAL2_prayer
+CAL2_END
 #                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004h
