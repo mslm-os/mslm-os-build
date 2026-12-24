@@ -24,3 +24,5 @@
 10-app-adhkar-later.png mean=0.103 visible same app 20s later
 10-app-qibla.png mean=0.118 visible mslm-app qibla run directly as muslim
 10-app-qibla-later.png mean=0.118 visible same app 20s later
+10-app-quran.png mean=0.107 visible mslm-app quran run directly as muslim
+10-app-quran-later.png mean=0.107 visible same app 20s later
