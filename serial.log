@@ -1679,3 +1679,36 @@ qrc:/qt/qml/plasma/applet/org/kde/plasma/systemtray/main.qml:236:17[0m
 [ 1413.608465] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
 [ 1415.465783] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
 [ 1417.355015] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1419.154148] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1420.035937][   T38] audit: type=1106 audit(1798074631.933:247): pid=2682 uid=0 auid=1000 ses=6 msg='op=PAM:session_close grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 1420.011634] runuser[2682]: pam_unix(runuser:session): session closed for user muslim
+[ 1420.055241][   T38] audit: type=1104 audit(1798074631.954:248): pid=2682 uid=0 auid=1000 ses=6 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 1420.932861] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1428.060727][   T38] audit: type=1103 audit(1798074639.959:249): pid=3074 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 1428.063734][   T38] audit: type=1006 audit(1798074639.963:250): pid=3074 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=7 res=1
+[ 1428.064749][   T38] audit: type=1300 audit(1798074639.963:250): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7ffe5d6d94a0 a2=4 a3=0 items=0 ppid=1 pid=3074 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=7 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 1428.065857][   T38] audit: type=1327 audit(1798074639.963:250): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 1428.077259] runuser[3074]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 1428.219262][   T38] audit: type=1105 audit(1798074640.118:251): pid=3074 uid=0 auid=1000 ses=7 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 1436.212451][   T38] audit: type=1334 audit(1798074648.112:252): prog-id=106 op=LOAD
+[ 1436.215283][   T38] audit: type=1334 audit(1798074648.115:253): prog-id=107 op=LOAD
+[ 1436.219081][   T38] audit: type=1334 audit(1798074648.119:254): prog-id=108 op=LOAD
+[ 1436.220736] systemd[1]: Starting Time & Date Service...
+[ 1436.979407] systemd[1]: Started Time & Date Service.
+[ 1437.012498][   T38] audit: type=1130 audit(1798074648.912:255): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-timedated comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 1467.352765][   T38] audit: type=1334 audit(1798074679.247:256): prog-id=106 op=UNLOAD
+[ 1467.363719][   T38] audit: type=1131 audit(1798074679.259:257): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-timedated comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 1467.328583] systemd[1]: systemd-timedated.service: Deactivated successfully.
+[ 1467.467381][   T38] audit: type=1334 audit(1798074679.367:258): prog-id=108 op=UNLOAD
+[ 1467.470701][   T38] audit: type=1334 audit(1798074679.371:259): prog-id=107 op=UNLOAD
+[ 1467.736299] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1469.908284] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1471.962982] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1474.035876] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1477.687324] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1479.688878] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1480.966508] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1482.938873] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1485.030602] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1496.689715] pkexec[3349]: [0;1;33m[0;1;38:5:185mmuslim: Error executing command as another user: Not authorized [USER=root] [TTY=unknown] [CWD=/root] [COMMAND=/usr/bin/mslm-locale list-languages][0m
+[ 1497.866547] pkexec[3358]: [0;1;33m[0;1;38:5:185mmuslim: Error executing command as another user: Not authorized [USER=root] [TTY=unknown] [CWD=/root] [COMMAND=/usr/bin/mslm-locale list-timezones][0m
