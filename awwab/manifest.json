@@ -2,12 +2,15 @@
   "id": "awwab",
   "name_ar": "أوّاب",
   "name_en": "Awwab",
-  "description_ar": "تطبيق أوّاب: قرآن وتدبّر ومتابعة يومية",
-  "description_en": "Awwab: Quran, reflection and daily tracking",
+  "description_ar": "رفيقك في الصلاة والأذكار",
+  "description_en": "Awwab: your companion in prayer and adhkar",
   "version": "0.1.0",
   "entry": "index.html",
-  "icon": "icon.svg",
+  "icon": "icon.png",
   "category": "utility",
-  "window": { "width": 1000, "height": 720 },
+  "window": {
+    "width": 1000,
+    "height": 720
+  },
   "hosted_url": "https://awwabapp.web.app"
 }

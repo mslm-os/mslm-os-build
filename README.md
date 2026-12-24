@@ -12,7 +12,8 @@ clones it at the pinned commit in `MSLM_COMMIT`.
 | Path | What it is |
 | --- | --- |
 | `muslim-build.sh` | The whole build: archiso profile, packages, Calamares, the MSLM packages, the modules, the look. |
-| `rafiq/` | Rafiq's page and manifest, copied into the image as `/usr/share/mslm/modules/rafiq`. |
+| `awwab/` | The Awwab module (manifest, page, icon), copied into the image as `/usr/share/mslm/modules/awwab`. |
+| `legacy/rafiq/` | The retired Rafiq page, kept for reference only. It is **not** installed: no build step copies it. |
 | `mslm-*.tar.xz`, `mslm-*.jpg` | Branding, the 12 themes, the wallpaper sources. |
 | `scripts/ui_tour.py` | Boots an ISO under QEMU and captures real screenshots of the live session. |
 | `.github/workflows/` | `build-iso` and the test workflows. |

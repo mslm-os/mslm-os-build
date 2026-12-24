@@ -178,62 +178,26 @@ for t in 1 2 3; do
 done
 if [ ! -f "$HOME/.muslim-done" ]; then
   touch "$HOME/.muslim-done"
-  # the survey hands over to http://127.0.0.1:17878/rafiq/index.html, so the module server starts first
-  /usr/bin/mslm-app --serve rafiq >/dev/null 2>&1 &
+  # the survey hands over to http://127.0.0.1:17878/awwab/index.html, so the module server starts first
+  /usr/bin/mslm-app --serve awwab >/dev/null 2>&1 &
   firefox --new-window file:///usr/share/muslim/survey.html >/dev/null 2>&1 &
 fi
 EOF
 printf '[Desktop Entry]\nType=Application\nName=Muslim first run\nExec=/usr/local/bin/muslim-first-run\nX-KDE-autostart-after=panel\n' > $A/etc/xdg/autostart/muslim-first-run.desktop
 
-# Rafiq and survey. The rafiq page ships from rafiq/ in this repo (copied into $M/modules below and served by
-# mslm-app like the store), so nothing is downloaded at build time. The Gemini-mode patch below is applied to
-# that module file instead of to a downloaded copy.
-# Rafiq: optional Gemini mode (user pastes own free key with /key, kept in the browser on this PC only; offline keyword fallback)
-cat > /tmp/rafiq_patch.py <<'MSLMRAFIQEOF'
-import sys
-p=sys.argv[1]; s=open(p,encoding='utf-8').read()
-old="""const ask=q=>{add(q,1);const d=el('<div class="dots"><i></i><i></i><i></i></div>');M.append(d);setTimeout(()=>{d.remove();add(reply(q))},700)};"""
-assert s.count(old)==1, 'ask() not found'
-new = r"""const LS=window.localStorage,SYS='أنت رفيق، المساعد الذكي داخل نظام MSLM OS. رد بالعربية المصرية البسيطة وبشكل قصير ومفيد. ساعد في الدراسة والبرمجة واستخدام الجهاز. في الأمور الدينية لا تفتي، انصح بسؤال أهل العلم. لا تطلب بيانات شخصية.',H=[];
-const gem=async q=>{const k=LS.getItem('rafiq.key'),m=LS.getItem('rafiq.model')||'gemini-3.5-flash-lite',B=LS.getItem('rafiq.base')||'https://generativelanguage.googleapis.com';
- H.push({role:'user',parts:[{text:q}]});if(H.length>12)H.splice(0,H.length-12);
- const r=await fetch(B+'/v1beta/models/'+encodeURIComponent(m)+':generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':k},body:JSON.stringify({systemInstruction:{parts:[{text:SYS}]},contents:H})});
- if(!r.ok){H.pop();throw new Error('HTTP '+r.status)}
- const j=await r.json();const t=(((j.candidates||[])[0]||{}).content||{}).parts;const a=t&&t.map(x=>x.text||'').join('').trim();if(!a){H.pop();throw new Error('empty')}
- H.push({role:'model',parts:[{text:a}]});return a};
-const ask=q=>{add(q,1);
- const c=q.match(/^\/(key|مفتاح|model|موديل|off|ايقاف)\s*(.*)$/i);
- if(c){const w=c[1].toLowerCase(),v=c[2].trim();
-  if(w==='key'||w==='مفتاح'){if(v){LS.setItem('rafiq.key',v);add('تم حفظ المفتاح على جهازك بس. أسئلتك هتتبعت لجوجل (Gemini) لما يكون في نت. مش بيتحفظ في النظام ولا في أي ملف مشترك. لمسحه اكتب /off')}else add('اكتب /key ثم المفتاح من Google AI Studio. المفتاح مجاني ومش بيتكتب في النظام.')}
-  else if(w==='model'||w==='موديل'){if(v){LS.setItem('rafiq.model',v);add('اتغير الموديل إلى '+v)}else add('الموديل الحالي: '+(LS.getItem('rafiq.model')||'gemini-3.5-flash-lite'))}
-  else{LS.removeItem('rafiq.key');H.length=0;add('اتمسح المفتاح. رجعت للردود البسيطة بدون نت.')}
-  return}
- const d=el('<div class="dots"><i></i><i></i><i></i></div>');M.append(d);
- const kw=()=>{d.remove();add(reply(q))};
- if(!LS.getItem('rafiq.key')||navigator.onLine===false){setTimeout(kw,700);return}
- gem(q).then(a=>{d.remove();add(a)}).catch(e=>{d.remove();add('مقدرتش أوصل لجوجل ('+e.message+'). دي إجابة بسيطة بدون نت:');add(reply(q))})};"""
-s=s.replace(old,new)
-open(p,'w',encoding='utf-8').write(s)
-MSLMRAFIQEOF
+# First-run survey. It writes the three answers to localStorage.muslim and hands the window to the Awwab module,
+# which mslm-app is already serving (started just above).
 cat > $S/survey.html <<'EOF'
 <!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><title>أهلا بك في MSLM OS</title>
 <body style="margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:sans-serif;color:#fff;background:linear-gradient(135deg,#0b2a20,#07130f)">
-<form style="width:min(420px,92vw);padding:24px;border-radius:22px;background:rgba(255,255,255,.12);border:1px solid #fff4" onsubmit="localStorage.muslim=JSON.stringify({n:n.value,g:g.value,t:t.value});location='http://127.0.0.1:17878/rafiq/index.html';return false">
-<h1 style="margin:0 0 6px;text-align:center">أهلا بك</h1><h2>السلام عليكم، أنا رفيق</h2><p>خمس ثواني نعرفك:</p>
+<form style="width:min(420px,92vw);padding:24px;border-radius:22px;background:rgba(255,255,255,.12);border:1px solid #fff4" onsubmit="localStorage.muslim=JSON.stringify({n:n.value,g:g.value,t:t.value});location='http://127.0.0.1:17878/awwab/index.html';return false">
+<h1 style="margin:0 0 6px;text-align:center">أهلا بك في MSLM OS</h1><p>خمس ثواني نعرفك:</p>
 <p>اسمك<br><input id="n" required style="width:100%;padding:8px"></p>
 <p>السنة<br><select id="g" style="width:100%;padding:8px"><option>أولى ثانوي</option><option>تانية ثانوي</option><option>تالتة ثانوي</option><option>جامعة</option><option>غير ذلك</option></select></p>
 <p>اهتمامك<br><select id="t" style="width:100%;padding:8px"><option>مذاكرة</option><option>برمجة</option><option>قرآن وأذكار</option><option>استخدام عادي</option></select></p>
 <button style="width:100%;padding:10px;border:0;border-radius:12px;background:#d4a24c;color:#1a1306;font-size:16px">ابدأ</button></form></body></html>
 EOF
-# Rafiq icon: the ر mark on a cream tile, rasterized from rafiq.svg at the sizes Plasma asks for
-convert -background none rafiq.svg -resize 1024x1024 /tmp/rafiq-1024.png
-for s in 32 48 64 128 256; do
-  mkdir -p $A/usr/share/icons/hicolor/${s}x${s}/apps
-  convert /tmp/rafiq-1024.png -resize ${s}x${s} $A/usr/share/icons/hicolor/${s}x${s}/apps/rafiq.png
-done
-mkdir -p $A/usr/share/icons/hicolor/scalable/apps
-cp rafiq.svg $A/usr/share/icons/hicolor/scalable/apps/rafiq.svg
-# ---- app-window look for the browser modules (رفيق, the store, the rest)
+# ---- app-window look for the browser modules (أوّاب, the store, the rest)
 # Firefox 161 ignores --app, so a module otherwise opens as a normal window with a tab strip and an address bar.
 # Each module gets its own profile copied from a read-only template on first launch: --no-remote makes each launch a
 # separate process, so two modules can be open at once, and userChrome.css collapses the browser chrome inside the
@@ -326,25 +290,25 @@ EOF
 chmod 755 $A/usr/local/bin/mslm-webapp
 sed -i 's|^file_permissions=(|file_permissions=(\n  ["/usr/local/bin/mslm-webapp"]="0:0:755"|' profile/profiledef.sh
 
-# rafiq.desktop in /usr/share/applications is generated from the module manifest (Exec=/usr/bin/mslm-app rafiq,
+# awwab.desktop in /usr/share/applications is generated from the module manifest (Exec=/usr/bin/mslm-app awwab,
 # the same route the store takes). This is the copy on the user's Desktop, which Plasma only trusts when it is
 # root-owned and executable, so it is written here too.
-cat > $A/home/muslim/Desktop/rafiq.desktop <<'EOF'
+cat > $A/home/muslim/Desktop/awwab.desktop <<'EOF'
 [Desktop Entry]
 Type=Application
-Name=رفيق
-Exec=/usr/bin/mslm-app rafiq
-Icon=rafiq
-StartupWMClass=mslm-rafiq
+Name=أوّاب
+Exec=/usr/bin/mslm-app awwab
+Icon=mslm-awwab
+StartupWMClass=mslm-awwab
 StartupNotify=true
 Categories=Utility;
 EOF
-chmod +x $A/home/muslim/Desktop/rafiq.desktop
+chmod +x $A/home/muslim/Desktop/awwab.desktop
 # Plasma only trusts a .desktop file outside the XDG applications dirs when it is executable or owned by root
 # (KDesktopFile::isAuthorizedDesktopFile). mkarchiso copies airootfs without its modes (so 0755 arrives as 0644) and
 # chowns the user's home to 1000:1000, so these launchers ended up non-executable and not root-owned and Plasma
 # badged them untrusted. file_permissions is applied after that copy, so this is what reaches the image.
-sed -i 's|^file_permissions=(|file_permissions=(\n  ["/home/muslim/Desktop/rafiq.desktop"]="0:0:755"|' profile/profiledef.sh
+sed -i 's|^file_permissions=(|file_permissions=(\n  ["/home/muslim/Desktop/awwab.desktop"]="0:0:755"|' profile/profiledef.sh
 
 # ---- boot menu look (syslinux + grub): MSLM OS glass/dark, not Arch-looking
 convert -size 640x480 radial-gradient:'#17402f-#050d0a' -fill 'rgba(255,255,255,0.07)' -draw 'roundrectangle 70,90 570,400 22,22' -stroke 'rgba(212,162,76,0.65)' -fill none -draw 'roundrectangle 70,90 570,400 22,22' profile/syslinux/splash.png || true
@@ -600,7 +564,7 @@ Presentation {
       text: "أهلا بك في MSLM OS\nنظام سريع وجميل بشكل زجاجي" } } }
   Slide { Rectangle { anchors.fill: parent; color: "#16202f"
     Text { anchors.centerIn: parent; color: "white"; font.pixelSize: 30; horizontalAlignment: Text.AlignHCenter
-      text: "رفيق معاك في كل خطوة\nومواقيت الصلاة والمصحف والأذكار جوه النظام" } } }
+      text: "أوّاب معاك في كل خطوة\nومواقيت الصلاة والمصحف والأذكار جوه النظام" } } }
 }
 XEOF
 printf '[Daemon]\nAutolock=false\nLockOnResume=false\n' > $A/etc/xdg/kscreenlockerrc
@@ -1075,23 +1039,20 @@ else
   echo "MSLM: mslm-os clone failed, falling back to mslm-snapshot.tar.xz"
   tail -n 5 /tmp/mslm-clone.log || true
 fi
-# Rafiq module: ships from this repo (rafiq/), not from a download. mslm-app serves it on 127.0.0.1:17878
-# exactly like the store, and the launcher below opens it through mslm-app.
-mkdir -p $M/modules/rafiq
-cp rafiq/index.html $M/modules/rafiq/index.html
-cp rafiq/manifest.json $M/modules/rafiq/manifest.json
-cp rafiq/icon.svg $M/modules/rafiq/icon.svg
-python3 /tmp/rafiq_patch.py $M/modules/rafiq/index.html || echo 'rafiq gemini patch skipped'
 
-# Awwab module: ships from awwab/ in this repo and is served by mslm-app exactly like the store and Rafiq, so it
+# Awwab module: ships from awwab/ in this repo and is served by mslm-app exactly like the store, so it
 # gets a panel entry, an applications entry and its own window. awwab/app/ is optional: when a Flutter web build is
 # committed there it is copied in and the app works offline; without it the module hands the window to the hosted app.
 if [ -f awwab/index.html ] && [ -f awwab/manifest.json ]; then
   mkdir -p $M/modules/awwab
   cp awwab/index.html awwab/manifest.json $M/modules/awwab/
-  [ -f awwab/icon.svg ] && cp awwab/icon.svg $M/modules/awwab/icon.svg
+  for f in icon.svg icon.png; do [ -f "awwab/$f" ] && cp "awwab/$f" "$M/modules/awwab/$f"; done
   if [ -f awwab/app/index.html ]; then
     rm -rf $M/modules/awwab/app; cp -r awwab/app $M/modules/awwab/app
+    # flutter build web writes <base href="/">, which points every asset at the module server root. The app is
+    # served from /awwab/app/, so the base has to name that path or nothing loads.
+    sed -i 's|<base href="/">|<base href="/awwab/app/">|' $M/modules/awwab/app/index.html
+    grep -q '<base href="/awwab/app/">' $M/modules/awwab/app/index.html || { echo "MSLM AWWAB FAILED: could not set the base href"; exit 1; }
     echo "MSLM AWWAB: bundled web build copied, the module works offline"
   else
     echo "MSLM AWWAB: no local web build (awwab/app/), the module opens the hosted app"
@@ -1255,8 +1216,34 @@ SETEOF
 # icons: icon.png from icon.svg (rsvg handles fill-opacity)
 for d in $M/modules/*/; do
   id=$(basename "$d")
-  [ -f "$d/icon.svg" ] && rsvg-convert -w 256 -h 256 "$d/icon.svg" -o "$A/usr/share/icons/hicolor/256x256/apps/mslm-$id.png" && cp "$A/usr/share/icons/hicolor/256x256/apps/mslm-$id.png" "$d/icon.png"
+  # a module that ships a ready raster mark (icon.png) is installed as is; anything else is rendered from its SVG
+  if [ -f "$d/icon.png" ]; then
+    # 256 as well as 512: every other module lands in 256x256, and a theme that does not list a 512x512
+    # directory would ignore that size and fall back to a generic icon
+    install -Dm644 "$d/icon.png" "$A/usr/share/icons/hicolor/256x256/apps/mslm-$id.png"
+    install -Dm644 "$d/icon.png" "$A/usr/share/icons/hicolor/512x512/apps/mslm-$id.png"
+    # /usr/share/pixmaps is the oldest fallback there is; a file there is found even when the theme cache is stale
+    install -Dm644 "$d/icon.png" "$A/usr/share/pixmaps/mslm-$id.png"
+    # Breeze is the theme that actually resolves on a boot, so the mark also goes into every size directory
+    # Breeze itself declares. Only existing directories are used: a directory the theme does not list is ignored.
+    for t in breeze breeze-dark; do
+      [ -d "$A/usr/share/icons/$t" ] || continue
+      for sz in 16 22 24 32 48 64 128 256; do
+        [ -d "$A/usr/share/icons/$t/apps/$sz" ] && install -Dm644 "$d/icon.png" "$A/usr/share/icons/$t/apps/$sz/mslm-$id.png"
+      done
+    done
+  elif [ -f "$d/icon.svg" ]; then
+    rsvg-convert -w 256 -h 256 "$d/icon.svg" -o "$A/usr/share/icons/hicolor/256x256/apps/mslm-$id.png" && cp "$A/usr/share/icons/hicolor/256x256/apps/mslm-$id.png" "$d/icon.png"
+  fi
 done
+# the hicolor cache is built when the packages install; our mslm-* icons land after that, so a stale cache can
+# hide them from KIconLoader. Rebuild it, then print what is actually on disk so a boot is not needed to tell.
+for t in hicolor breeze breeze-dark; do
+  [ -d "$A/usr/share/icons/$t" ] && gtk-update-icon-cache -f -t -q "$A/usr/share/icons/$t" 2>/dev/null || true
+done
+echo "MSLM MODULE ICONS: $(find $A/usr/share/icons/hicolor -name 'mslm-*.png' 2>/dev/null | wc -l) in hicolor, $(find $A/usr/share/pixmaps -name 'mslm-*.png' 2>/dev/null | wc -l) in pixmaps"
+{ find "$A/usr/share/icons" "$A/usr/share/pixmaps" -name 'mslm-*.png' 2>/dev/null || true; } | sed "s|^$A||" | sort | head -40
+echo "AWWAB ICON CHECK: $( { find "$A/usr/share/icons" "$A/usr/share/pixmaps" -name 'mslm-awwab.png' 2>/dev/null || true; } | sed "s|^$A||" | tr '\n' ' ')"
 # .desktop files from manifest.json
 python3 - "$M/modules" "$A/usr/share/applications" <<'PYEOF'
 import json,os,sys
@@ -1273,7 +1260,7 @@ for mid in sorted(os.listdir(src)):
     print('desktop',mid)
 PYEOF
 # every module icon must have a page behind it: a module with no index.html is a dead icon in the panel
-for id in adhkar prayer qibla quran settings welcome store rafiq awwab; do
+for id in adhkar prayer qibla quran settings welcome store awwab; do
   [ -f "$M/modules/$id/index.html" ] || { echo "MSLM: module $id has no index.html under $M/modules, the icon would be dead" >&2; exit 1; }
 done
 # launcher: tiny local server + browser window; the page gets window.mslm.run / logout
@@ -1952,7 +1939,7 @@ ColorScheme=MSLMGreenGold
 [kdeglobals][KDE]
 widgetStyle=Breeze
 [kdeglobals][Icons]
-Theme=MSLM
+Theme=breeze
 [plasmarc][Theme]
 name=mslm-glass
 XEOF
@@ -1980,14 +1967,17 @@ cat >> $A/etc/xdg/kdeglobals <<'XEOF'
 LookAndFeelPackage=org.mslm.glass
 
 [Icons]
-Theme=MSLM
+Theme=breeze
 XEOF
-# MSLM is the active icon theme for Qt and GTK; index.theme inherits breeze,hicolor so undrawn names still resolve
+# Breeze is the active icon theme for Qt and GTK. The MSLM theme stays installed (44 drawn icons) but is not
+# the default: on a real boot with Theme=MSLM every icon came out as a generic page, including names that
+# Breeze definitely has, so the inherit chain did not resolve. Breeze + hicolor does, and our mslm-* icons
+# are in hicolor, so they still show.
 mkdir -p $A/etc/gtk-3.0 $A/etc/gtk-4.0 $A/home/muslim/.config/gtk-3.0 $A/home/muslim/.config/gtk-4.0
-printf '[Settings]\ngtk-icon-theme-name=MSLM\n' > $A/etc/gtk-3.0/settings.ini
-printf '[Settings]\ngtk-icon-theme-name=MSLM\n' > $A/etc/gtk-4.0/settings.ini
-printf '[Settings]\ngtk-icon-theme-name=MSLM\n' > $A/home/muslim/.config/gtk-3.0/settings.ini
-printf '[Settings]\ngtk-icon-theme-name=MSLM\n' > $A/home/muslim/.config/gtk-4.0/settings.ini
+printf '[Settings]\ngtk-icon-theme-name=breeze\n' > $A/etc/gtk-3.0/settings.ini
+printf '[Settings]\ngtk-icon-theme-name=breeze\n' > $A/etc/gtk-4.0/settings.ini
+printf '[Settings]\ngtk-icon-theme-name=breeze\n' > $A/home/muslim/.config/gtk-3.0/settings.ini
+printf '[Settings]\ngtk-icon-theme-name=breeze\n' > $A/home/muslim/.config/gtk-4.0/settings.ini
 # ---- Fonts per Azure's font note (FORK BRANCH, UNTESTED, additive): DejaVu Sans 10 pt UI, DejaVu Sans Mono, window titles bold,
 # Arabic text prefers Noto Sans Arabic (both from ttf-dejavu / noto-fonts, already installed above). Never checked on a real display.
 cat >> $A/etc/xdg/kdeglobals <<'FEOF'
@@ -2014,7 +2004,7 @@ cat > $A/etc/fonts/conf.d/61-mslm-arabic.conf <<'FEOF'
   <alias><family>monospace</family><prefer><family>DejaVu Sans Mono</family></prefer></alias>
 </fontconfig>
 FEOF
-grep -q '^Theme=MSLM$' $A/etc/xdg/kdeglobals && echo "MSLM ICONS: kdeglobals Theme=MSLM, gtk3+gtk4 set, $(find $A/usr/share/icons/MSLM -type f | wc -l) files, inherits $(sed -n 's/^Inherits=//p' $A/usr/share/icons/MSLM/index.theme)"
+grep -q '^Theme=breeze$' $A/etc/xdg/kdeglobals && echo "MSLM ICONS: kdeglobals Theme=breeze, gtk3+gtk4 set, MSLM theme installed with $(find $A/usr/share/icons/MSLM -type f | wc -l) drawn icons (not the default), mslm-* icons in hicolor: $(find $A/usr/share/icons/hicolor -name 'mslm-*\.png' | wc -l)"
 printf '[Theme]\nname=mslm-glass\n' > $A/etc/xdg/plasmarc
 # KWin: blur on, compositing on (glass profile script adjusts per machine)
 cat > $A/etc/xdg/kwinrc <<'XEOF'

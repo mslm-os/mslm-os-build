@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <base href="/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="أوّاب — رفيقك في الصلاة والأذكار والمهام اليومية.">
+  <meta name="theme-color" content="#F7F1E7">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="أوّاب">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>أوّاب</title>
+  <link rel="manifest" href="manifest.json">
+
+  <!-- شاشة تحميل بسيطة: بتظهر فورًا بدل الصفحة البيضا، وتتشال أول ما أول فريم يرسم -->
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background: #F7F1E7;
+    }
+    #splash {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      background: #F7F1E7;
+      color: #6E5A4B;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      z-index: 9999;
+      transition: opacity 220ms ease-out;
+    }
+    #splash .mark {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: #F0E7DA;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #splash .ring {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      border: 3px solid #E6DAC9;
+      border-top-color: #8A6A4F;
+      animation: splash-spin 900ms linear infinite;
+    }
+    #splash h1 {
+      margin: 0;
+      font-size: 26px;
+      font-weight: 700;
+      color: #2A1B12;
+    }
+    #splash p {
+      margin: 0;
+      font-size: 13px;
+      opacity: 0.7;
+    }
+    #splash.gone {
+      opacity: 0;
+      pointer-events: none;
+    }
+    @keyframes splash-spin {
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <div id="splash">
+    <div class="mark"><div class="ring"></div></div>
+    <h1>أوّاب</h1>
+    <p>بيتجهّز…</p>
+  </div>
+
+  <script>
+    // تنزيل نسخة الأندرويد: بنجيب الملف من نفس الموقع ونحفظه باسم awwab.apk
+    window.awwabDownload = async function (url, filename) {
+      try {
+        const res = await fetch(url, { cache: 'no-store' });
+        const blob = await res.blob();
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(function () { URL.revokeObjectURL(a.href); }, 30000);
+      } catch (e) {
+        window.open(url, '_blank');
+      }
+    };
+    // موقع الجهاز (بيتسأل مرة واحدة، وبإذن المتصفح) — بيرجع "lat,lon" أو "ERR:..".
+    window.awwabGeo = function () {
+      return new Promise(function (resolve) {
+        if (!navigator.geolocation) { resolve('ERR:unsupported'); return; }
+        navigator.geolocation.getCurrentPosition(
+          function (p) { resolve(p.coords.latitude + ',' + p.coords.longitude); },
+          function (e) { resolve('ERR:' + (e && e.code ? e.code : 'unknown')); },
+          { enableHighAccuracy: false, timeout: 15000, maximumAge: 600000 }
+        );
+      });
+    };
+  </script>
+  <script src="flutter_bootstrap.js?v=1797240375" async></script>
+  <script>
+    (function () {
+      var splash = document.getElementById('splash');
+      if (!splash) return;
+      function hide() {
+        if (!splash || splash.classList.contains('gone')) return;
+        splash.classList.add('gone');
+        setTimeout(function () {
+          if (splash && splash.parentNode) splash.parentNode.removeChild(splash);
+        }, 260);
+      }
+      window.addEventListener('flutter-first-frame', hide);
+      // احتياطي: لو الحدث ما وصلش لأي سبب، نشيل الشاشة بعد أول فريم تقريبًا.
+      var tries = 0;
+      var timer = setInterval(function () {
+        tries += 1;
+        if (document.querySelector('flt-glass-pane, flutter-view, flt-scene-host')) {
+          hide();
+          clearInterval(timer);
+        } else if (tries > 400) {
+          clearInterval(timer);
+        }
+      }, 100);
+    })();
+  </script>
+  <script>
+    // دخول جوجل على الويب: بنستخدم Firebase JS SDK مباشرة.
+    (function () {
+      var cfg = {
+        apiKey: 'AIzaSyDNBn4sxVQ_sv34G9jiZwAUDekwFuYdBx8',
+        authDomain: 'awwabapp.web.app',
+        projectId: 'awwab-52e3e',
+        storageBucket: 'awwab-52e3e.firebasestorage.app',
+        messagingSenderId: '564374810604',
+        appId: '1:564374810604:web:1cd10877515c983b6f5ac9'
+      };
+      var V = '10.12.5';
+      var auth = null;
+      var ready = import('https://www.gstatic.com/firebasejs/' + V + '/firebase-app.js').then(function (appMod) {
+        return import('https://www.gstatic.com/firebasejs/' + V + '/firebase-auth.js').then(function (authMod) {
+          var app = appMod.getApps().length ? appMod.getApp() : appMod.initializeApp(cfg);
+          auth = authMod.getAuth(app);
+          try { authMod.setPersistence(auth, authMod.browserLocalPersistence); } catch (e) {}
+          return authMod;
+        });
+      });
+      // الدخول: تحويل كامل للصفحة (الطريق اللي اتأكد إنه بيعمل جلسة فعلاً).
+      // لو المتصفح قال إن التحويل مش مدعوم، بنجرّب نافذة منبثقة كخطة ب.
+      // الدخول: نافذة (popup) الأول. التحويل (redirect) بيتأثر بتقسيم التخزين
+      // لما الـauthDomain يكون أصل تاني غير الصفحة، فبنستخدمه كخطة ب بس.
+      window.awwabSignInStart = function () {
+        try { localStorage.setItem('awwab.signin.pending', '1'); } catch (e) {}
+        return ready.then(function (m) {
+          var provider = new m.GoogleAuthProvider();
+          return m.signInWithPopup(auth, provider).then(function (res) {
+            try { localStorage.removeItem('awwab.signin.pending'); } catch (err) {}
+            var c = res.credential || {};
+            return JSON.stringify({
+              uid: res.user.uid || '',
+              idToken: c.idToken || '',
+              accessToken: c.accessToken || ''
+            });
+          }).catch(function (e) {
+            var code = (e && (e.code || e.message)) || 'unknown';
+            // النافذة اتمنعت أو مش مدعومة؟ نرجع للتحويل الكامل.
+            if (code === 'auth/popup-blocked' || code === 'auth/operation-not-supported-in-this-environment' || code === 'auth/cancelled-popup-request') {
+              return m.signInWithRedirect(auth, provider).then(function () { return 'started'; })
+                .catch(function (e3) { return 'ERR:' + ((e3 && (e3.code || e3.message)) || 'unknown'); });
+            }
+            return 'ERR:' + code;
+          });
+        }).catch(function (e) {
+          return 'ERR:' + ((e && (e.code || e.message)) || 'unknown');
+        });
+      };
+
+      window.awwabSignInResult = function () {
+        // مفيش حالة تصحيح ظاهرة ولا طبع لنتيجة الدخول على الكونسول:
+        // النتيجة ممكن تحتوي توكن أو بيانات حساب.
+        return ready.then(function (m) { return m.getRedirectResult(auth); })
+          .then(function (res) {
+            var pending = false;
+            try { pending = localStorage.getItem('awwab.signin.pending') === '1'; } catch (e) {}
+            if (!res || !res.user) {
+              // مفيش نتيجة تحويل. لو فيه جلسة قائمة (دخول بنافذة popup مثلاً)
+              // بنستخدمها بدل ما نقول للمستخدم «سجل» وهو مسجل.
+              var u = auth.currentUser;
+              if (!u) {
+                try { localStorage.removeItem('awwab.signin.pending'); } catch (e) {}
+                return pending ? 'NORESULT' : '';
+              }
+              return u.getIdToken().then(function (tok) {
+                try { localStorage.removeItem('awwab.signin.pending'); } catch (e) {}
+                return JSON.stringify({ uid: u.uid || '', idToken: tok || '', accessToken: '' });
+              });
+            }
+            try { localStorage.removeItem('awwab.signin.pending'); } catch (e) {}
+            var c = res.credential || {};
+            return JSON.stringify({
+              uid: res.user.uid || '',
+              idToken: c.idToken || '',
+              accessToken: c.accessToken || ''
+            });
+          })
+          .catch(function (e) { return 'ERR:' + ((e && (e.code || e.message)) || 'unknown'); });
+      };
+    })();
+  </script>
+</body>
+</html>
