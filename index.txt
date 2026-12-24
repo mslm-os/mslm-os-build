@@ -1,0 +1,14 @@
+01-boot-menu.png mean=0.205 visible syslinux/BIOS menu 25 s after power on
+01b-boot-menu.png mean=0.205 visible 35 s
+02-boot-00.png mean=0.064 visible boot, t+20s
+02-boot-01.png mean=0.042 visible boot, t+80s
+02-boot-02.png mean=0.000 BLACK boot, t+140s
+03-desktop-t01.png mean=0.000 BLACK 1 min after marker
+03-desktop-t02.png mean=0.000 BLACK 2 min after marker
+03-desktop-t03.png mean=0.000 BLACK 3 min after marker
+03-desktop-t04.png mean=0.179 visible 4 min after marker
+# serial shell on ttyS1 ok=True
+03-desktop-final.png mean=0.179 visible desktop before launching apps
+# calamares never appeared inside the 12 min watch window that started when the desktop came up
+04-desktop-icons.png mean=0.000 BLACK desktop with its launchers
+08-desktop-clean.png mean=0.053 visible desktop with no browser window
