@@ -91,4 +91,48 @@ muslim:muslim 755 /home/muslim/Desktop/mslm-install.desktop
 DESKSTAT_END
 #                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -u muslim firefox; sleep 3; echo FF_CLOSED[?2004l
 FF_CLOSED
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hecho V1; head -3 /etc/os-release; ls /usr/share/mslm/modules; ls<lease; ls /usr/share/mslm/modules; ls                                        <lease; ls /usr/share/mslm/modules; ls /home/muslim/Desktop; echo V1_END[?2004l
+V1
+NAME="MSLM OS"
+PRETTY_NAME="MSLM OS"
+ID=mslm
+CREDITS.md  [0m[01;34madhkar[0m  [01;34mawwab[0m  [01;34mprayer[0m  [01;34mqibla[0m  [01;34mquran[0m  [01;34msettings[0m  [01;34mstore[0m  [01;34mwelcome[0m
+[0m[01;32mawwab.desktop[0m  [01;32mmslm-install.desktop[0m
+V1_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hecho SRC1; grep -rhoiE '<title>[^<]*</title>' /usr/share/mslm/mo<tle>[^<]*</title>' /usr/share/mslm/mod                                       <tle>[^<]*</title>' /usr/share/mslm/modules/welcome | head -5; grep -rniE 'doc<es/welcome | head -5; grep -rniE 'docu                                       <es/welcome | head -5; grep -rniE 'document\.title' /usr/share/mslm/modules/we<nt\.title' /usr/share/mslm/modules/wel                                       <nt\.title' /usr/share/mslm/modules/welcome | head -8 | cut -c1-200; echo SRC2<me | head -8 | cut -c1-200; echo SRC2;                                       <me | head -8 | cut -c1-200; echo SRC2; grep -rniE 'blur' /usr/share/mslm/modu<rep -rniE 'blur' /usr/share/mslm/modul                                       <rep -rniE 'blur' /usr/share/mslm/modules/settings | head -12 | cut -c1-220; e</settings | head -12 | cut -c1-220; ec                                       </settings | head -12 | cut -c1-220; echo SRC_END[?2004l
+SRC1
+<title>MSLM OS</title>
+SRC2
+/usr/share/mslm/modules/settings/index.html:5::root{--bg:#051A12;--sf:#0F3D2B;--pr:#1FA568;--ac:#E6BE46;--fg:#EEF3F1;--dim:#9db1a9;--fill:.55;--blur:40px;--bd:rgba(255,255,255,.18)}
+/usr/share/mslm/modules/settings/index.html:9:.win{width:min(960px,100%);height:min(600px,calc(100vh - 40px));display:flex;border-radius:18px;border:1px solid var(--bd);overflow:hidden;background:color-mix(in srgb,var(--
+/usr/share/mslm/modules/settings/index.html:36:<div class="row"><label data-t="blur"></label><input type="range" id="blur" min="0" max="80" step="2"><span class="v" id="blurv"></span></div>
+/usr/share/mslm/modules/settings/index.html:50:const T={ar:{theme:'ال��مة',theme_s:'اختر ��ظهر MSLM OS',blur:'ضبابية ��لزجاج',opacity:'شف��فية ا��زجاج',display:'العرض',display_s:'مظهر الزجاج واتجاه الواجهة',profile:'ملف الزجا
+/usr/share/mslm/modules/settings/index.html:53:en:{theme:'Theme',theme_s:'Choose how MSLM OS looks',blur:'Glass blur',opacity:'Glass opacity',display:'Display',display_s:'Glass profile and layout direction',profile:'Glas
+/usr/share/mslm/modules/settings/index.html:57:let lang=ls.get('mslm-lang')||'ar',dirpref=ls.get('mslm-dir')||'auto',THEMES=[],cur='black',tune={blur_px:40,fill:.55},sec=0,prof=ls.get('mslm-glass')||'auto';
+/usr/share/mslm/modules/settings/index.html:61:function paint(){const t=THEMES.find(x=>x.id===cur);if(!t)return;const r=document.documentElement.style;r.setProperty('--bg',t.bg);r.setProperty('--sf',t.sf);r.setProperty('
+/usr/share/mslm/modules/settings/index.html:68: $('blur').value=tune.blur_px;$('blurv').textContent='\u2066'+tune.blur_px+' px\u2069';$('fill').value=Math.round(tune.fill*100);$('fillv').textContent=Math.round(tune.fill*
+/usr/share/mslm/modules/settings/index.html:74:let tt;function tuneNow(){tune.blur_px=+$('blur').value;tune.fill=$('fill').value/100;$('blurv').textContent='\u2066'+tune.blur_px+' px\u2069';$('fillv').textContent=$('fill
+/usr/share/mslm/modules/settings/index.html:75:$('blur').oninput=tuneNow;$('fill').oninput=tuneNow;
+SRC_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -u muslim -f mslm-app; pkill -u muslim firefox; sleep 4; e<; pkill -u muslim firefox; sleep 4; ec                                       <; pkill -u muslim firefox; sleep 4; echo CLEAN_store[?2004l
+CLEAN_store
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004h(runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY<DG_RUNTIME_DIR=/run/user/1000 DISPLAY=                                       <DG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 WAYLAND_DISPLAY=$(basename $(ls /run< WAYLAND_DISPLAY=$(basename $(ls /run/                                       < WAYLAND_DISPLAY=$(basename $(ls /run/user/1000/wayland-? 2>/dev/null | head <er/1000/wayland-? 2>/dev/null | head -                                       <er/1000/wayland-? 2>/dev/null | head -1)) DBUS_SESSION_BUS_ADDRESS=unix:path=<) DBUS_SESSION_BUS_ADDRESS=unix:path=/                                       <) DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus QT_QPA_PLATFORM=wayla<n/user/1000/bus QT_QPA_PLATFORM=waylan                                       <n/user/1000/bus QT_QPA_PLATFORM=wayland /usr/bin/mslm-app store >/tmp/store.o</usr/bin/mslm-app store >/tmp/store.ou                                       </usr/bin/mslm-app store >/tmp/store.out 2>/tmp/store.err &) ; echo LAUNCHED_s<2>/tmp/store.err &) ; echo LAUNCHED_st                                       <2>/tmp/store.err &) ; echo LAUNCHED_store[?2004l
+LAUNCHED_store
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 4; echo CAL_store; pgrep -a calamares <; echo CAL_store; pgrep -a calamares |                                       <; echo CAL_store; pgrep -a calamares | cut -c1-120; echo CAL_END[?2004l
+CAL_store
+CAL_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 4; echo CAL_store; pgrep -a calamares <; echo CAL_store; pgrep -a calamares |                                       <; echo CAL_store; pgrep -a calamares | cut -c1-120; echo CAL_END[?2004l
+CAL_store
+CAL_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hecho CHK_store; pgrep -a firefox | cut -c1-200; pgrep -af mslm-a<refox | cut -c1-200; pgrep -af mslm-ap                                       <refox | cut -c1-200; pgrep -af mslm-app | cut -c1-200; ss -ltn | grep 17878; <| cut -c1-200; ss -ltn | grep 17878; e                                       <| cut -c1-200; ss -ltn | grep 17878; echo OUT; cat /tmp/store.out /tmp/store.<o OUT; cat /tmp/store.out /tmp/store.e                                       <o OUT; cat /tmp/store.out /tmp/store.err | head -15 | cut -c1-220; echo CHK_E< | head -15 | cut -c1-220; echo CHK_EN                                       < | head -15 | cut -c1-220; echo CHK_END[?2004l
+CHK_store
+2279 /usr/lib/firefox/firefox --profile /home/muslim/.local/share/mslm/profiles/store --no-remote --new-window --name mslm-store --class mslm-store http://127.0.0.1:17878/store/index.html
+2273 runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 WAYLAND_DISPLAY=wayland-1 DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus QT_QPA_PLATFORM=wayland /usr/bin/mslm-app store
+2278 python3 /usr/bin/mslm-app store
+LISTEN 0      5          127.0.0.1:17878      0.0.0.0:*
+OUT
+CHK_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 3; echo CAL2_store; pgrep -a calamares<; echo CAL2_store; pgrep -a calamares                                        <; echo CAL2_store; pgrep -a calamares | cut -c1-120; echo CAL2_END[?2004l
+CAL2_store
+CAL2_END
 #                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004h

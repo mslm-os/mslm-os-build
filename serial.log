@@ -1559,3 +1559,62 @@ qrc:/qt/qml/plasma/applet/org/kde/plasma/systemtray/main.qml:236:17[0m
 [ 1160.892981] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
 [ 1162.731564] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
 [ 1164.569458] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1166.457283] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1168.440634] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1180.794916] systemd[789]: [0;1;39mapp-muslim\x2dfirst\x2drun@autostart.service: Consumed 4min 45.383s CPU time over 15min 45.936s wall clock time, 953.5M memory peak, 1M memory swap peak.[0m
+[ 1189.509635][   T38] audit: type=1103 audit(1798074401.411:215): pid=2273 uid=0 auid=0 ses=3 msg='op=PAM:setcred grantors=pam_rootok acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 1189.512851][   T38] audit: type=1006 audit(1798074401.414:216): pid=2273 uid=0 old-auid=0 auid=1000 tty=ttyS1 old-ses=3 ses=5 res=1
+[ 1189.513435][   T38] audit: type=1300 audit(1798074401.414:216): arch=c000003e syscall=1 success=yes exit=4 a0=3 a1=7ffce57fcda0 a2=4 a3=0 items=0 ppid=1 pid=2273 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=ttyS1 ses=5 comm="runuser" exe="/usr/bin/runuser" key=(null)
+[ 1189.515080][   T38] audit: type=1327 audit(1798074401.414:216): proctitle=72756E75736572002D75006D75736C696D002D2D00656E76005844475F52554E54494D455F4449523D2F72756E2F757365722F3130303000444953504C41593D3A30005741594C414E445F444953504C41593D7761796C616E642D3100444255535F53455353494F4E5F4255535F414444524553533D756E69783A706174683D
+[ 1189.576509] runuser[2273]: pam_unix(runuser:session): session opened for user muslim(uid=1000) by muslim(uid=0)
+[ 1189.746728][   T38] audit: type=1105 audit(1798074401.648:217): pid=2273 uid=0 auid=1000 ses=5 msg='op=PAM:session_open grantors=pam_loginuid,pam_keyinit,pam_systemd_home,pam_limits,pam_unix,pam_permit,pam_lastlog2,pam_mail,pam_umask,pam_systemd,pam_env acct="muslim" exe="/usr/bin/runuser" hostname=? addr=? terminal=? res=success'
+[ 1205.917135][   T38] audit: type=1334 audit(1798074417.812:218): prog-id=97 op=LOAD
+[ 1205.926696][   T38] audit: type=1334 audit(1798074417.826:219): prog-id=98 op=LOAD
+[ 1205.930036][   T38] audit: type=1334 audit(1798074417.832:220): prog-id=99 op=LOAD
+[ 1206.057402] systemd[1]: Starting Time & Date Service...
+[ 1207.171386] systemd[1]: Started Time & Date Service.
+[ 1207.208491][   T38] audit: type=1130 audit(1798074419.107:221): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-timedated comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 1228.770997] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1230.794878] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1232.811408] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1234.795920] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1236.839874] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1237.472232] systemd[1]: systemd-timedated.service: Deactivated successfully.
+[ 1237.505370][   T38] audit: type=1334 audit(1798074449.406:222): prog-id=97 op=UNLOAD
+[ 1237.510617][   T38] audit: type=1131 audit(1798074449.409:223): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-timedated comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 1237.553493][   T38] audit: type=1334 audit(1798074449.454:224): prog-id=99 op=UNLOAD
+[ 1237.553827][   T38] audit: type=1334 audit(1798074449.454:225): prog-id=98 op=UNLOAD
+[ 1238.743321] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1240.717490] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1242.648534] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1244.624864] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1246.726374] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1250.110893] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1252.064539] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1254.123883] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1256.184343] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1258.277692] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1260.301719] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1262.316986] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1264.411851] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1266.416337] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1268.413767] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1270.660695] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1272.840444] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1274.691485] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1278.139646] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1280.206375] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1281.219606][   T38] audit: type=1334 audit(1798074493.119:226): prog-id=100 op=LOAD
+[ 1281.224310][   T38] audit: type=1334 audit(1798074493.125:227): prog-id=101 op=LOAD
+[ 1281.226270][   T38] audit: type=1334 audit(1798074493.127:228): prog-id=102 op=LOAD
+[ 1281.238589] systemd[1]: Starting Time & Date Service...
+[ 1282.006786] systemd[1]: Started Time & Date Service.
+[ 1282.041665][   T38] audit: type=1130 audit(1798074493.943:229): pid=1 uid=0 auid=4294967295 ses=4294967295 msg='unit=systemd-timedated comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[ 1282.612942] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1284.672514] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1287.093412] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1288.893684] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1290.556781] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1292.293300] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1294.054895] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
+[ 1297.261852] kwin_wayland[836]: [0;1;33m[0;1;38:5:185mThe main thread was hanging temporarily![0m
