@@ -261,4 +261,14 @@ CHK_END
 #                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -f calamares; sleep 3; echo CAL2_quran; pgrep -a calamares<; echo CAL2_quran; pgrep -a calamares                                        <; echo CAL2_quran; pgrep -a calamares | cut -c1-120; echo CAL2_END[?2004l
 CAL2_quran
 CAL2_END
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hpkill -u muslim -f mslm-app; pkill -u muslim firefox; sleep 3; e<; pkill -u muslim firefox; sleep 3; ec                                       <; pkill -u muslim firefox; sleep 3; echo AWWAB_TRY[?2004l
+AWWAB_TRY
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004h(runuser -u muslim -- env XDG_RUNTIME_DIR=/run/user/1000 DISPLAY<DG_RUNTIME_DIR=/run/user/1000 DISPLAY=                                       <DG_RUNTIME_DIR=/run/user/1000 DISPLAY=:0 WAYLAND_DISPLAY=$(basename $(ls /run< WAYLAND_DISPLAY=$(basename $(ls /run/                                       < WAYLAND_DISPLAY=$(basename $(ls /run/user/1000/wayland-? 2>/dev/null | head <er/1000/wayland-? 2>/dev/null | head -                                       <er/1000/wayland-? 2>/dev/null | head -1)) DBUS_SESSION_BUS_ADDRESS=unix:path=<) DBUS_SESSION_BUS_ADDRESS=unix:path=/                                       <) DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus QT_QPA_PLATFORM=wayla<n/user/1000/bus QT_QPA_PLATFORM=waylan                                       <n/user/1000/bus QT_QPA_PLATFORM=wayland kioclient6 exec /home/muslim/Desktop/<kioclient6 exec /home/muslim/Desktop/a                                       <kioclient6 exec /home/muslim/Desktop/awwab.desktop >/tmp/awwab.out 2>&1 &) ; <ab.desktop >/tmp/awwab.out 2>&1 &) ; e                                       <ab.desktop >/tmp/awwab.out 2>&1 &) ; echo LAUNCHED_awwab[?2004l
+LAUNCHED_awwab
+#                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004hecho CHK_awwab; grep -E '^(Exec|Icon)' /home/muslim/Desktop/awwa<Exec|Icon)' /home/muslim/Desktop/awwab                                       <Exec|Icon)' /home/muslim/Desktop/awwab.desktop; pgrep -a firefox | cut -c1-20<esktop; pgrep -a firefox | cut -c1-200                                       <esktop; pgrep -a firefox | cut -c1-200; cat /tmp/awwab.out | head -10; echo C<cat /tmp/awwab.out | head -10; echo CH                                       <cat /tmp/awwab.out | head -10; echo CHK_END[?2004l
+CHK_awwab
+Exec=/usr/bin/mslm-app awwab
+Icon=mslm-awwab
+env: «kioclient6»: لا يوجد ملف أو دليل بهذا الاسم
+CHK_END
 #                                                                               [31m[39m[31mroot[39m@mslm ~ # [?2004h
